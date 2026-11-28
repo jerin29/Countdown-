@@ -198,8 +198,8 @@ def teaser_card():
     en = lambda w, sz: ImageFont.truetype(F_IN.format(w), sz)
     d.text((540, 760), 'ഒരു റിപ്ലൈ', font=ml('Bold', 150), fill=(250, 236, 210, 255), anchor='mm')
     d.text((540, 920), 'ടൈറ്റിൽ സോങ്', font=ml('Regular', 60), fill=(235, 225, 210, 255), anchor='mm')
-    d.text((540, 1010), 'December 31 · 9 PM', font=en('SemiBold', 52), fill=(245, 205, 140, 255), anchor='mm')
-    d.text((540, 1120), 'എപ്പിസോഡ് 1 · January 1', font=ml('Regular', 46), fill=(210, 204, 192, 255), anchor='mm')
+    d.text((540, 1010), os.environ.get('TEASER_SONG_DATE', 'December 31 · 9 PM'), font=en('SemiBold', 52), fill=(245, 205, 140, 255), anchor='mm')
+    d.text((540, 1120), os.environ.get('TEASER_EP1', 'എപ്പിസോഡ് 1 · January 1'), font=ml('Regular', 46), fill=(210, 204, 192, 255), anchor='mm')
     return np.asarray(im, np.float32) / 255
 
 
