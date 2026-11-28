@@ -64,3 +64,4 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
   - Ep6 call: **morning, 8–9 AM**, Pappa at home (sit-out / yard), back shot, phone to his ear: "എത്തിയോ? കളിക്കാൻ ഇറങ്ങിയോ?" Intercut with Aadhi at the venue.
   - Ep6 sit-out bench: from behind both of them on the bench, or a close-up of Pappa's hand holding Aadhi's. His voice carries the scene.
   - Ep1: Pappa also only from behind (reading the newspaper on the sit-out); his silence is the reaction, no face.
+- **Release moved (28 Nov):** COUNTDOWN S2 now runs 1–15 Jan, so AGAIN launches after it: song/teaser ~17 Jan, Ep1 ~19 Jan, Ep13 ~31 Jan.

@@ -123,3 +123,9 @@ Approved file: `trial/out/ONE_REPLY_trial_ep01_ml_9x16_v9.mp4` (score `trial/aud
 - Malayalam only for now (COUNTDOWN and One Reply). Hindi and Tamil are paused because they get no reach; pick them back up once the ML page reaches a good audience.
 - Covers: `tools/covers.py` makes `covers/ONE_REPLY_cover_{song,ep01,ep02,ep03}.jpg` (title text kept inside the 3:4 grid crop).
 - Heroine name: the creator confirmed (27 Nov) to keep **Manjusha**, knowing it matches the real person's name.
+
+## RESCHEDULED (28 Nov, creator approved) — One Reply moves to December
+- 5 Dec teaser (new video `trial/out/ONE_REPLY_title_song_teaser60_dec8_ml_9x16.mp4`, upload 230742cd-…, font bug fixed) · 8 Dec title song · 9–17 Dec Ep1–9 · **18 Dec Ep10 finale** (to be made with the clip once new credits arrive; backup no-clip version in ep10/out).
+- COUNTDOWN S2: teaser 26 Dec (caption → ജനുവരി 1), title song 31 Dec, Ep1–15 1–15 Jan.
+- Captions changed: teaser dates, title song (Ep1 നാളെ ഡിസംബർ 9; "Happy New Year in advance" removed), Ep1 ("Happy New Year" removed), S2 teaser (ജനുവരി 1).
+- Same postIds as before; full list in schedule/reschedule_2026-11-28.tsv.
