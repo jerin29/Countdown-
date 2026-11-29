@@ -163,7 +163,7 @@ Release: title song 31 Dec · Ep1 1 Jan · Ep2–Ep10 2–10 Jan, 9 PM.
 
 ---
 
-## Episode 10 · ഒരു റിപ്ലൈ മതി (One Reply Is Enough) — finale, ending A
+## Episode 10 · ഒരു റിപ്ലൈ മതി (One Reply Is Enough) — finale, ending A ✅ (made, with clip)
 **Hook:** the notification: *"manjusha.dances liked your reel."*
 | Time | Picture | Voice / sound |
 |---|---|---|
