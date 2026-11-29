@@ -12,7 +12,7 @@ OUT = f'{ROOT}/schedule/fillers/out'
 TEASE = f'{ROOT}/horror-series/video/teasers/COUNTDOWN_ep{{:02d}}_teaser_ml.mp4'
 LS = f'{ROOT}/love-story'
 OR_EP = [f'{LS}/trial/out/ONE_REPLY_ep01_anime_ml_9x16.mp4'] + [f'{LS}/ep{n:02d}/out/ONE_REPLY_ep{n:02d}_anime_ml_9x16.mp4' for n in range(2, 10)] + \
-        [f'{LS}/ep10/out/ONE_REPLY_ep10_backup_noclip_ml_9x16.mp4']
+        [f'{LS}/ep10/out/ONE_REPLY_ep10_anime_ml_9x16.mp4']
 OR_SONG = f'{LS}/song/oru-reply-ml_master.mp3'
 OR_SONGVID = f'{LS}/trial/out/ONE_REPLY_title_song_v1_ml_9x16.mp4'
 AG_SONGVID = f'{ROOT}/next-series/out/AGAIN_title_song_v1_ml_9x16.mp4'
