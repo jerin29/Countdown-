@@ -102,6 +102,16 @@ def endcard_ui(stage):
 def blank(): return np.zeros((H, W, 3), np.float32)
 
 
+CLIP = os.path.join(AN, 'e10_terrace.mp4')
+
+
+@functools.lru_cache(maxsize=1)
+def clip_frames():
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', CLIP, '-vf', f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=24',
+                        '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.uint8).reshape(-1, H, W, 3)
+
+
 def montage_reply(t):
     return over(blank(), E4.chat_ui(int(30 * seg(t, 17.6, 21)), True, False, False))
 
@@ -127,14 +137,17 @@ def frame(t):
     elif t < 48.0:
         fr = still('e9_proud', t, 42.0, 48.0, 1.2, 1.05, .5, .55)
     elif t < 60.0:
-        fr = still('e8_dawn', t, 48.0, 60.0, 1.15, 1.0, .5, .45)
+        fr = still('e10_window', t, 48.0, 60.0, 1.15, 1.0, .5, .42)
         fr = fr * (1 + .12 * seg(t, 52, 56))
-    elif t < 64.5:
-        fr = still('manjusha_sunrise', t, 60.0, 64.5, 1.25, 1.05, .6, .5)
-    elif t < 70.0:
-        fr = still('manjusha_reading', t, 64.5, 70.0, 1.0, 1.2, .5, .42)
+    elif t < 63.0:
+        fr = still('e10_terrace', t, 60.0, 63.0, 1.2, 1.05, .5, .4)
+    elif t < 70.0:      # her smile, animated (5 s clip played over 7 s)
+        if os.path.exists(CLIP):
+            F = clip_frames(); fr = F[min(len(F) - 1, int((t - 63.0) / 7.0 * len(F)))].astype(np.float32) / 255
+        else:
+            fr = still('e10_terrace', t, 63.0, 70.0, 1.05, 1.2, .5, .38)
     elif t < 78.0:
-        fr = still('e8_record', t, 70.0, 78.0, 1.6, 1.3, .5, .2)
+        fr = still('e10_sky', t, 70.0, 78.0, 1.12, 1.0, .5, .42)
         k = ease(seg(t, 70.6, 71.6)); fr = fr * (1 - k) + over(fr, sky_title(0)) * k
         if t > 73.6: k = ease(seg(t, 73.6, 74.6)); fr = fr * (1 - k) + over(fr, sky_title(1)) * k
         fr = fr * (1 - .7 * seg(t, 77.3, 78.0))
