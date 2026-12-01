@@ -39,6 +39,14 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
 - v2 (high-energy, 136 BPM, long intro) kept as an alternative: `song/again-ml-v2_master.mp3`.
 - Timings in v1: chorus 0:44 · bench verse 1:04 · mirror bridge 1:36 · final chorus 2:20.
 
+## Animation and budget (agreed 1 Dec)
+- **2 animated clips per episode** (5 s each, vidIQ video, 40 credits): (1) the opening hook, (2) the cliffhanger at the end. 26 clips in all.
+- Pictures: about 9 per episode at 12 credits; reuse the court, home, bench and character references where possible.
+- vidIQ estimate: ~2,300 credits in all (song video upgrade ~150 + Ep1–13). Split across two refills:
+  - **21 Dec refill (2,000):** title song video upgrade + Ep1–10.
+  - **21 Jan refill:** Ep11–13 (they air later, no delay).
+- ElevenLabs: ~7,500–8,000 characters (voices + sound effects). Music reuses the AGAIN title song, so no new music cost. Allowance resets 27 Dec (1,946 left until then; keep for fixes).
+
 ## Release plan (agreed 27 Nov)
 - 21 Dec: vidIQ refill → make One Reply Ep10 (finale) → user approves → schedule 10 Jan 9 PM IST.
 - ~12–13 Jan: AGAIN teaser with title song v1.
