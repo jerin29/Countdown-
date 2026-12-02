@@ -53,6 +53,13 @@ def make(key):
     bf = ml('Bold', 44); bw = d.textlength(badge, font=bf) + 70
     d.rounded_rectangle([(W - bw) / 2, 330, (W + bw) / 2, 410], 40, fill=(200, 60, 90, 235))
     d.text((W / 2, 370), badge, font=bf, fill=(255, 255, 255, 255), anchor='mm')
+    # presenter credit under the badge
+    pr = [((W / 2, 478), 'K I L I   P O Y I   P R O D U C T I O N S', E.font('SemiBold', 30), (246, 236, 220)),
+          ((W / 2, 522), 'presents', E.font('Regular', 30), (240, 205, 150))]
+    ps = Image.new('RGBA', (W, H)); pd = ImageDraw.Draw(ps)
+    for xy, t, f, c in pr: pd.text((xy[0] + 2, xy[1] + 3), t, font=f, fill=(0, 0, 0, 220), anchor='mm')
+    base.alpha_composite(ps.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(base)
+    for xy, t, f, c in pr: d.text(xy, t, font=f, fill=c + (255,), anchor='mm')
     # series name, heart, episode title, hook line — stacked above the bottom of the safe band
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh)
     tf = fit(d, title, (lambda z: E.font('Bold', z)) if title.isascii() else (lambda z: ml('Bold', z)), 150, W - 120)
