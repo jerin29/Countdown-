@@ -6,7 +6,10 @@ Names of schools, coaches and teammates are changed. No school name, crest or pl
 
 ---
 
-## Episode 1 · പന്ത് (The Ball) — draft v3 (real: he watched them train, then simply asked the sir)
+## Episode 1 · പന്ത് (The Ball) — ✅ MADE 2 Dec (next-series/out/AGAIN_ep01_ml_9x16.mp4, 84 s; builder tools/again_ep01.py)
+Made with: animated hook (bench, 23 jersey) + animated cliffhanger (first jump shot, freeze). Amma/Pappa and coach as in the draft below (creator's answers still welcome for later episodes). Sir's throw line recorded as "ഗോളിലേക്ക് എറിഞ്ഞോ." Credits used: 84 (7 pictures) + 80 (2 clips) vidIQ; ~620 ElevenLabs characters.
+
+### Draft v3 (real: he watched them train, then simply asked the sir)
 **Hook (flash-forward):** a big indoor court, crowd noise, a whistle — a boy in a team jersey sits on the bench, fists clenched, watching others play. Freeze.
 
 | Time | Picture | Voice / sound |
