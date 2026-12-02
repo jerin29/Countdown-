@@ -47,6 +47,10 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
   - **21 Jan refill:** Ep11–13 (they air later, no delay).
 - ElevenLabs: ~7,500–8,000 characters (voices + sound effects). Music reuses the AGAIN title song, so no new music cost. Allowance resets 27 Dec (1,946 left until then; keep for fixes).
 
+## Ep1 upgrade after the 21 Dec refill (creator asked 2 Dec: "after refill we make it more better")
+- Ep1 v1 is made (2 Dec). With the refill: more animation and more pictures, then re-render.
+- Ideas: animate the "asking sir" moment and the seniors laughing; a proper 5:40 AM shot (shoes, dark room) instead of the text card; a wider rainy first-day shot; real Amma/Pappa/coach details once the creator shares them.
+
 ## Release plan (agreed 27 Nov)
 - 21 Dec: vidIQ refill → make One Reply Ep10 (finale) → user approves → schedule 10 Jan 9 PM IST.
 - ~12–13 Jan: AGAIN teaser with title song v1.
