@@ -30,3 +30,10 @@ Cost estimate: ~6 pictures + 2 clips per part ≈ 150 vidIQ each → ~450 + cove
 
 ## Route (creator, 3 Dec)
 - After the handover the RIGHT stairs are quicker, but they go LEFT: fewer cameras, the special batch area. Round the long way up to the TOP floor (their floor), then sneak it into the room. Part 2 draft: specials/porotta-heist-part2.md
+
+## Real location reference (creator, 3 Dec)
+- The creator studied at Kristu Jyoti Secondary School and stayed at Vidya Jyoti Hostel. Their photos can be used as a VISUAL reference for the buildings: the basketball court, the stairs, the corridors and the top floor.
+- Use the look only. Do NOT show the school or hostel name, logos, signboards or crests on screen.
+- Best source: the creator's own photos in Drive. Otherwise, public photos used only as a reference for the AI pictures, never posted as they are.
+- Do this when POROTTA HEIST is made (January refill).
+- Do NOT use this real hostel's look for NOT ON CCTV: dark occult fiction must not point at a real school.
