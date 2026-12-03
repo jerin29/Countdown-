@@ -106,7 +106,7 @@ def build(name, tmp):
     elif name == 'or_cover_reveal':
         im = Image.open(f'{LS}/covers/ONE_REPLY_cover_song.jpg').convert('RGBA'); d = ImageDraw.Draw(im)
         d.rounded_rectangle([190, 1690, 890, 1800], 55, fill=(200, 60, 90, 235))
-        d.text((540, 1745), 'ഡിസംബർ 8, രാത്രി 9 മണി', font=mlfont('Bold', 50), fill=(255, 255, 255, 255), anchor='mm')
+        d.text((540, 1745), 'DECEMBER 8  |  9 PM', font=E.font('Bold', 50), fill=(255, 255, 255, 255), anchor='mm')
         im.convert('RGB').save(T('cov.jpg'))
         v = kb_still(T('cov.jpg'), 12.0, T('cov.mp4'), 1.0, 1.08)
         concat([v], f'{OUT}/{name}.mp4', music=OR_SONG, m_ss=45.3, m_db=0, keep_db=-60)
