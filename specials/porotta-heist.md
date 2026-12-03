@@ -13,6 +13,10 @@ Names changed on screen: the friends (incl. "Arjun"), the assistant warden pries
 - But he tells the main warden priest, who calls everyone's homes. At his home they said: "ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ, വിട്ടുകള." Nothing more happened.
 - Comedy ending: they smuggled it in again later.
 
+## More details (creator, 3 Dec)
+- The hostel team was 12 boys in all. Day scholars: "14" as he said it (check: likely the 2 who did the run). The two day scholars who brought the food: Rahul and Philip (names to be changed on screen).
+- Title chosen: POROTTA HEIST (പൊറോട്ട ഹീസ്റ്റ്). Tagline: "53 ക്യാമറകൾ. ഒരു പൊറോട്ട. ഒരു മിഷൻ."
+
 ## Plan (proposed 3 Dec): 3 parts, ~85 s each
 1. പ്ലാൻ — craving, "53 ക്യാമറകൾ", the team, the map, the day-scholar deal; cliff: handover at the basketball court, a torch light swings towards them.
 2. മിഷൻ — lookouts, past the warden, the room with 3 cameras, the blanket-fort feast, "മിഷൻ കംപ്ലീറ്റ്"; cliff: the forgotten waste bag under the bed.
