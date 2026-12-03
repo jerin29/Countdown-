@@ -37,3 +37,7 @@ Cost estimate: ~6 pictures + 2 clips per part ≈ 150 vidIQ each → ~450 + cove
 - Best source: the creator's own photos in Drive. Otherwise, public photos used only as a reference for the AI pictures, never posted as they are.
 - Do this when POROTTA HEIST is made (January refill).
 - Do NOT use this real hostel's look for NOT ON CCTV: dark occult fiction must not point at a real school.
+
+## DECISION (creator, 3 Dec): short and high quality
+- Keep it at 3 parts, no longer. Spend the credits on quality, not on more length.
+- End card: the viewer-story call to action (see below).

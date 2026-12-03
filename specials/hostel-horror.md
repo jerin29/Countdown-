@@ -81,3 +81,10 @@ Episodes 7–15 are dark fiction:
 
 ## Status (3 Dec)
 - Outline v1 is a draft only. The creator will send more of the real story when Abin tells it; develop the outline from that before scripting.
+
+## DECISION (creator, 3 Dec, after the analyst review): short and high quality
+- NOT ON CCTV is now **6 episodes**: the TRUE story only (the old Ep 1–6), each about 85 s, made at full quality.
+- It ends as an open mystery: "അവൻ ആരായിരുന്നു? നിങ്ങൾ എന്ത് വിചാരിക്കുന്നു? കമന്റ് ചെയ്യൂ."
+- The 15-episode dark-fiction outline above is PARKED. Use it only as a possible separate Season 2 if Season 1 does well; it would be labelled "Inspired by".
+- The cover badge "A TRUE HOSTEL HORROR" stays (Season 1 is all true).
+- End card: the viewer-story call to action (see below).
