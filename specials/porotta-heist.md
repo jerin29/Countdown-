@@ -1,0 +1,21 @@
+# POROTTA HEIST (പൊറോട്ട ഹീസ്റ്റ്) — special mini-series (creator's real +2 hostel story)
+
+Agreed 3 Dec: Option A, a standalone special (not part of AGAIN). Same anime look; same hero Aadhi (+2, hostel).
+Names changed on screen: the friends (incl. "Arjun"), the assistant warden priest and the main warden priest. No school/hostel name readable.
+
+## Real events (creator, 3 Dec)
+- +2, hostel. Craving porotta and beef. The hostel has 53 cameras.
+- Plan: two day scholars buy porotta, beef and cola, bring them in their bags, hand them over at the basketball court.
+- Two friends (one was Arjun, as he remembers) collect it; the rest stand at different spots watching the cameras and giving the all-clear.
+- They sneak past the warden (a priest, the parish assistant), go up to the room. The room has 3 cameras.
+- In the corner bed, under a blanket, they eat. 
+- They FORGOT to throw away the waste. One day the warden priest finds it. He says: "കുഴപ്പമില്ല, വിട്ടേക്കുന്നു."
+- But he tells the main warden priest, who calls everyone's homes. At his home they said: "ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ, വിട്ടുകള." Nothing more happened.
+- Comedy ending: they smuggled it in again later.
+
+## Plan (proposed 3 Dec): 3 parts, ~85 s each
+1. പ്ലാൻ — craving, "53 ക്യാമറകൾ", the team, the map, the day-scholar deal; cliff: handover at the basketball court, a torch light swings towards them.
+2. മിഷൻ — lookouts, past the warden, the room with 3 cameras, the blanket-fort feast, "മിഷൻ കംപ്ലീറ്റ്"; cliff: the forgotten waste bag under the bed.
+3. പിടി — the warden finds it, lets it go, tells the main warden, calls home, "ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ"; twist: a week later, a bag at the basketball court again.
+Style: original heist-movie feel (plans, countdowns, lookout signals) but NOT a copy of any heist show (no red jumpsuits, masks or its music).
+Cost estimate: ~6 pictures + 2 clips per part ≈ 150 vidIQ each → ~450 + cover ~12–24 + optional theme music 25 → ~500 vidIQ; ElevenLabs ~1,500 characters.
