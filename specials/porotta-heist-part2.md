@@ -1,0 +1,91 @@
+# POROTTA HEIST — Part 2: മിഷൻ (draft script v1, 3 Dec)
+
+Route from the creator (3 Dec): after the handover, the RIGHT stairs are the short way to the room, but they take the LEFT way: fewer cameras, through the special batch's area. They go all the way round, up to the TOP floor (their floor), and from there they sneak the food into the room.
+
+On-screen names (changed from the real ones):
+- Aadhi: hero, narrator
+- Appu (real: Arjun): carries the bag
+- Kunjan: the "camera expert" lookout
+- Tony: lookout, always hungry
+- Rinu and Pinto (real: Rahul and Philip): the day scholars, from Part 1
+- Fr. Jojo (real: the assistant warden priest)
+
+Length is about 85 s. Each line gives the time, the visual, then the VO or caption.
+
+## Script
+
+### 0–6 s, HOOK
+- **Visual:** close-up of a big black bag in Appu's arms, in the dark. The steam smell is drawn as a wavy line coming out of the zip.
+- **Caption:** "കയ്യിൽ പൊറോട്ട. മുന്നിൽ 53 ക്യാമറ."
+- **Aadhi (VO):** "ബാഗ് കയ്യിൽ കിട്ടി. ഇനിയാണ് ശരിക്കുള്ള മിഷൻ."
+
+### 6–18 s, THE MAP (flashback to the planning on a notebook page)
+- **Visual:** a hand-drawn map. Two arrows from the basketball court. Each arrow has a label:
+  - RIGHT: "2 മിനിറ്റ് · 📷 11"
+  - LEFT: "7 മിനിറ്റ് · 📷 3"
+- **Kunjan:** "റൈറ്റ് വഴി പോയാൽ രണ്ട് മിനിറ്റ്. പക്ഷേ പതിനൊന്ന് ക്യാമറ."
+- **Tony:** "രണ്ട് മിനിറ്റോ! അത് മതി, വിശക്കുന്നു!"
+- **Kunjan** (slaps the map): "ലെഫ്റ്റ്. സ്പെഷ്യൽ ബാച്ചിന്റെ ഏരിയ. ക്യാമറ മൂന്നേ ഉള്ളൂ."
+- **Aadhi (VO):** "ഷോർട്ട്കട്ട് എടുക്കുന്നവനല്ല ഹീസ്റ്റ് ജയിക്കുന്നത്."
+
+### 18–24 s, THE TURN
+- **Visual:** back to the present. At the junction, the right stairs are brightly lit with a camera's red dot blinking. The whole gang turns LEFT together, in slow motion.
+- **SFX:** a "whoosh" and a bass hit.
+- **Caption:** "ROUTE: LEFT"
+
+### 24–40 s, THE SPECIAL BATCH AREA (the fun middle)
+- **Visual:** a long, dim corridor. They walk in a line, crouched, like a train. Kunjan holds up fingers for the signals: ✌️ = go, ✊ = stop.
+- A door is half open, and a special batch boy is studying late under a table lamp. He looks up. The whole gang FREEZES mid-step, one leg in the air.
+- **Tony** (whisper, panicking): "എന്തു ചെയ്യും?"
+- **Appu** (straight face, to the boy): "…ഉറക്കത്തിൽ നടക്കുവാ. ഗുഡ് നൈറ്റ്."
+- The boy blinks, shrugs and goes back to his book.
+- **Aadhi (VO):** "ആ രാത്രി ഞങ്ങൾ പതിനാല് പേരും sleepwalkers ആയി."
+- **SFX:** a soft comedic "boing" on the freeze, and the lamp's buzz.
+
+### 40–52 s, ROUND AND UP
+- **Visual:** a quick montage of the long way round.
+  - Stairs, a turn, more stairs.
+  - The bag passes hand to hand up the stairwell like a relay.
+  - A floor sign counts up: 1, 2, 3, then "TOP".
+  - Tony's stomach growls loudly, and everyone glares at him.
+- **Caption** (corner timer counting up): "07:00"
+- **Aadhi (VO):** "ഏഴ് മിനിറ്റ്. ജീവിതത്തിലെ ഏറ്റവും നീളമുള്ള ഏഴ് മിനിറ്റ്."
+
+### 52–64 s, TOP FLOOR: THE SNEAK-IN
+- **Visual:** the top-floor corridor. Fr. Jojo's room has its light on, and his shadow moves behind the frosted glass.
+- Kunjan counts the seconds as the shadow turns away: "3… 2… 1…"
+- Appu slides the bag along the floor like a carrom striker. It glides past the warden's door and stops exactly at their room's door. The others tiptoe after it.
+- **SFX:** a long smooth slide, then a soft "tok".
+- **Aadhi (VO):** "അവിടുന്നാണ് ഞങ്ങൾ വെട്ടിച്ച് കയറ്റിയത്."
+
+### 64–76 s, THE FEAST
+- **Visual:** the room has three cameras, all circled in red. The corner bed is the blind spot.
+- Under one big blanket, fourteen faces are lit by a single phone torch. Porotta is torn, beef is shared and a cola can opens.
+- **SFX:** "pssht", then muffled laughing.
+- **Tony** (eyes closed, emotional): "ഇതാണ് സ്വർഗം."
+- **Caption:** "MISSION COMPLETE ✅"
+
+### 76–85 s, CLIFFHANGER
+- **Visual:** morning. Everyone is asleep, smiling. Slow push under the corner bed: a greasy bag with porotta pieces and an empty cola can… forgotten.
+- **SFX:** heartbeat. Footsteps in the corridor. The door handle turns.
+- **Aadhi (VO):** "ഒരു കാര്യം മാത്രം ഞങ്ങൾ മറന്നു…"
+- **End card:** "PART 3: പിടി · തുടരും…"
+- **Credit:** "Story: Jerin Joseph Sebastian | @kili_poyi_ai"
+
+## Pictures needed
+
+Six pictures:
+1. The map
+2. The left turn
+3. The special batch freeze
+4. The stairs relay
+5. The bag slide past the warden's door
+6. The blanket feast
+
+Two clips:
+- The freeze gag
+- The bag slide
+
+## Notes
+- No real names, school name or hostel name on screen. The warden is never a villain; he is only a shadow here.
+- The "sleepwalking" line and the bag slide are invented fun beats. The creator can cut them if they never happened.

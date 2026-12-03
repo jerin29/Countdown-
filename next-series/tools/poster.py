@@ -13,7 +13,7 @@ font, mlfont = E.font, E.mlfont
 RED, GOLD, CREAM = (214, 40, 52), (246, 196, 92), (250, 244, 232)
 
 
-def make(art, out, where='bottom'):
+def make(art, out, where='bottom', en=False):
     im = cv2.imread(art); im = cv2.resize(im, (W, H), interpolation=cv2.INTER_CUBIC)
     base = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)).convert('RGBA')
     # big translucent 23 behind everything in the title zone
@@ -31,8 +31,13 @@ def make(art, out, where='bottom'):
     sub_y = ty + 290 if where == 'bottom' else H - 300     # tagline: under the title (bottom) or near the foot (top)
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh)
     items = [((W / 2, ty), 'AGAIN', font('Bold', 230), CREAM),
-             ((W / 2, ty + 170), 'വീണ്ടും', mlfont('Bold', 74), GOLD),
-             ((W / 2, sub_y), 'ഇത് അവസാനമല്ല… എല്ലാത്തിനും തുടക്കമാണ്', mlfont('Regular', 44), (235, 228, 214))]
+             ((W / 2, ty + 170), 'ONE MORE SHOT' if en else 'വീണ്ടും', (font if en else mlfont)('Bold', 64 if en else 74), GOLD),
+             ((W / 2, sub_y), 'This is not the end. It is where everything begins.' if en else 'ഇത് അവസാനമല്ല… എല്ലാത്തിനും തുടക്കമാണ്',
+              (font if en else mlfont)('Regular', 40 if en else 44), (235, 228, 214))]
+    if en:   # presenter credit near the top (English covers, like ONE REPLY)
+        pt = ty - 175 if where == 'bottom' else ty + 232
+        items += [((W / 2, pt), 'K I L I   P O Y I   P R O D U C T I O N S', font('SemiBold', 30), CREAM),
+                  ((W / 2, pt + 42), 'presents', font('Regular', 30), GOLD)]
     for xy, t, f, c in items: sd.text((xy[0] + 4, xy[1] + 6), t, font=f, fill=(0, 0, 0, 210), anchor='mm')
     base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
     d = ImageDraw.Draw(base)
@@ -49,4 +54,5 @@ def make(art, out, where='bottom'):
 
 
 if __name__ == '__main__':
-    make(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else 'bottom')
+    en = '--en' in sys.argv; a = [x for x in sys.argv[1:] if x != '--en']
+    make(a[0], a[1], a[2] if len(a) > 2 else 'bottom', en=en)

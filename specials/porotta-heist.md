@@ -27,3 +27,6 @@ Cost estimate: ~6 pictures + 2 clips per part ≈ 150 vidIQ each → ~450 + cove
 ## Decisions (3 Dec)
 - Cover: the ALL-ENGLISH version (specials/cover/POROTTA_HEIST_cover.jpg + _4x5). Tagline "53 CAMERAS. 1 POROTTA. 1 MISSION."
 - Timing: make it AFTER AGAIN (credits from the January refill), post ~early February.
+
+## Route (creator, 3 Dec)
+- After the handover the RIGHT stairs are quicker, but they go LEFT: fewer cameras, the special batch area. Round the long way up to the TOP floor (their floor), then sneak it into the room. Part 2 draft: specials/porotta-heist-part2.md

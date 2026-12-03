@@ -68,6 +68,7 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
   - Ep12: team bonding: the new team crammed around one phone watching a movie after practice.
 - **Aadhi's jersey number: 23** (the creator's real number). Use it on every jersey (school and college), in the Ep5 bench close-up, and on the AGAIN poster/cover.
 - **Posters (27 Nov, creator's choice):** Poster A (jump shot, `poster/AGAIN_poster_A_jump.jpg`) = **title song cover**. Poster B (dawn, `poster/AGAIN_poster_B_dawn.jpg`) = **episode cover style** (each episode's cover uses B's look: same title block, episode number and name).
+- **English covers (3 Dec):** `poster/AGAIN_poster_A_jump_EN.jpg` and `poster/AGAIN_poster_B_dawn_EN.jpg` (+ _4x5): AGAIN / ONE MORE SHOT, English tagline, "Kili Poyi Productions presents". Made with `poster.py ART OUT [top] --en`.
 - **The two mirrors (real, 27 Nov):** Ep5, at the venue, he looks into a mirror and hides the truth from Pappa ("ഇറങ്ങാൻ പോവാ പപ്പാ"). Ep6, at home, he looks into a mirror and tells himself the truth ("ഇത് എന്റെ അവസാനമല്ല, എല്ലാത്തിനും തുടക്കമാണ്"). Same framing for both shots. 2019 details: Samsung keypad phone, no internet, the old ringtone.
 - He calls his father **Pappa** (use "പപ്പ" everywhere, not "Achan").
 - **The two benches (real, 27 Nov):** Ep5, alone on the Malappuram bench, nobody beside him. Ep6, the home sit-out bench, Pappa beside him holding his hand. Frame them the same way; the second one has someone in the empty seat.
