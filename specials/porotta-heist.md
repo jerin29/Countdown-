@@ -23,3 +23,7 @@ Names changed on screen: the friends (incl. "Arjun"), the assistant warden pries
 3. പിടി — the warden finds it, lets it go, tells the main warden, calls home, "ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ"; twist: a week later, a bag at the basketball court again.
 Style: original heist-movie feel (plans, countdowns, lookout signals) but NOT a copy of any heist show (no red jumpsuits, masks or its music).
 Cost estimate: ~6 pictures + 2 clips per part ≈ 150 vidIQ each → ~450 + cover ~12–24 + optional theme music 25 → ~500 vidIQ; ElevenLabs ~1,500 characters.
+
+## Decisions (3 Dec)
+- Cover: the ALL-ENGLISH version (specials/cover/POROTTA_HEIST_cover.jpg + _4x5). Tagline "53 CAMERAS. 1 POROTTA. 1 MISSION."
+- Timing: make it AFTER AGAIN (credits from the January refill), post ~early February.
