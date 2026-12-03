@@ -26,7 +26,7 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
 | 9 | Again | old 13 | Finale: leaving college, juniors join, 5 AM run, mirror callback, AGAIN card, viewer-story CTA |
 
 Budget for 9 episodes: about 1,500 vidIQ (pictures + 3 clips per episode for the big episodes 3, 4, 6 and 9; 2 for the others) plus the song video upgrade. Make it all from the 21 Dec refill, so January credits go to POROTTA HEIST.
-ElevenLabs: about 5,500 characters (after the 27 Dec reset).
+ElevenLabs: about 5,500 characters. Now on the Creator plan (3 Dec, ~122,663 credits a month, resets 3 Jan), so voices can be recorded any time.
 
 ## OLD season plan: 13 episodes (replaced 3 Dec, kept for reference)
 | # | Title idea | Beat |
