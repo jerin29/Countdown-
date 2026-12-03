@@ -78,3 +78,6 @@ Episodes 7–15 are dark fiction:
   - Jan refill: AGAIN end + POROTTA HEIST
   - Feb refill: NOT ON CCTV Ep1–8
   - Mar refill: NOT ON CCTV Ep9–15
+
+## Status (3 Dec)
+- Outline v1 is a draft only. The creator will send more of the real story when Abin tells it; develop the outline from that before scripting.
