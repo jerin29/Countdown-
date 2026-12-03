@@ -1,47 +1,58 @@
-# POROTTA HEIST — title song (Malayalam), v1
+# POROTTA HEIST — title song (Malayalam), v2 (feel-good)
 
-Fun heist/caper groove with Kerala flavour · young Malayali male lead + boys' gang shouts on the hook · slap bass, finger snaps, spy guitar, pizzicato strings, brass stabs, chenda rolls, whistle · ~112 BPM · ~2:30
+Timeline from the creator (3 Dec): the food comes in at **4–5 PM** (after class, at the basketball court), and they eat at **8–9 PM**, while everyone else is in the mess for dinner.
+
+Style for the music prompt: a warm, feel-good friendship groove. It is still a fun heist, but the heart is the gang.
+- Young Malayali male lead, with a boys' gang singing along on the hook.
+- Instruments: acoustic guitar strums, finger snaps, light funky bass, claps, whistle, soft brass, light chenda.
+- About 108 BPM, about 2:30.
+- Feels like evening sunlight and laughing with friends.
+
+v1 (night-time, more "spy") is in porotta-heist-lyrics-v1.md, with its song porotta-heist-title-song.mp3.
 
 [Intro]
-(Porotta! Heist!)
-(Porotta! Heist!)
+(Porotta! Heist!) (ഹേയ്!)
+(Porotta! Heist!) (ഹേയ്!)
 
 [Verse 1]
-രാത്രി പത്തു മണി, ഹോസ്റ്റൽ ഉറങ്ങി
-വയറിനുള്ളിൽ ഒരു മോഹം ഉണർന്നു
+നാലര മണി, ബെല്ലടിച്ചു
+ക്ലാസ്സ് കഴിഞ്ഞു, സൂര്യൻ ചിരിച്ചു
 മെസ്സിലെ ചോറും പരിപ്പും മടുത്തു
 പൊറോട്ടയും ബീഫും മനസ്സിൽ നിറഞ്ഞു
 
 [Pre-Chorus]
-അമ്പത്തിമൂന്ന് ക്യാമറ നോക്കുന്നു
-പതിനാല് പേരുടെ പ്ലാൻ തുടങ്ങുന്നു
-ശ്ശ്… ശബ്ദമില്ലാതെ, പതുക്കെ പതുക്കെ
-ഇന്നാണ് മിഷൻ, ഇന്നാണ് രാത്രി
+ബാസ്കറ്റ്ബോൾ കോർട്ടിൽ സ്വർണ്ണ വെയില്
+ഡേ സ്കോളർ ചങ്കുകൾ ബാഗുമായ് വന്നു
+അമ്പത്തിമൂന്ന് ക്യാമറ നോക്കുമ്പോ
+പതിനാല് ചങ്കുകൾ ഒന്നായി നിന്നു
 
 [Chorus]
 പൊറോട്ട ഹീസ്റ്റ്! (ഹേയ്!)
-ബീഫിന്റെ മണം, കോളയുടെ ഗ്യാസ്
+ചങ്കുകൾ കൂടെ ഉണ്ടെങ്കിൽ എന്തും നടക്കും
 പൊറോട്ട ഹീസ്റ്റ്! (ഹേയ്!)
-അച്ചൻ വരും മുമ്പേ കഴിച്ചു തീർക്കണം
+ഒരു പൊറോട്ട പതിനാല് പേർക്ക് പങ്കിടും
 പൊറോട്ട ഹീസ്റ്റ്! (Porotta Heist!)
 ഹോസ്റ്റലിന്റെ ഹീറോസ് ഞങ്ങൾ
 
 [Verse 2]
-ബാസ്കറ്റ്ബോൾ കോർട്ടിൽ ബാഗ് മാറുന്നു
-ഡേ സ്കോളർ ചങ്കുകൾ കണ്ണിറുക്കുന്നു
-കോണിപ്പടിയിൽ ടോർച്ചിന്റെ വെട്ടം
-ശ്വാസം പിടിച്ച് ചുവരോട് ചേർന്നു
+റൈറ്റ് വഴി ഷോർട്ട്, പക്ഷേ ക്യാമറ കൂടുതൽ
+ലെഫ്റ്റ് വഴി ചുറ്റി, ഞങ്ങൾ മുകളിലെത്തി
+ബാഗ് ഒളിപ്പിച്ചു, ചിരി അടക്കി
+എട്ടു മണിയാകാൻ കാത്തിരുന്നു
 
 [Bridge]
-പുതപ്പിനുള്ളിൽ ഒരു സദ്യ
-മൂന്ന് ക്യാമറ, പതിനാല് വയറ്
-വേസ്റ്റ് കളയാൻ മാത്രം മറന്നു
-(അയ്യോ!)
+മെസ്സിൽ ബെല്ലടിച്ചു, എല്ലാരും താഴേക്ക്
+ഞങ്ങൾ മാത്രം മുറിയിൽ, ലൈറ്റ് ഓഫ്
+പുതപ്പിനുള്ളിൽ ഒരു ചെറിയ സദ്യ
+ആ ചൂടും മണവും… ഇന്നും ഓർമ്മയിൽ
 
 [Final Chorus]
 പൊറോട്ട ഹീസ്റ്റ്! (ഹേയ്!)
-വീട്ടിൽ വിളിച്ചു, അമ്മ ചിരിച്ചു
+വേസ്റ്റ് മറന്നു, പിടിയും വീണു
 പൊറോട്ട ഹീസ്റ്റ്! (ഹേയ്!)
-ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ
+വീട്ടിൽ വിളിച്ചു, "ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ"
 പൊറോട്ട ഹീസ്റ്റ്! (Porotta Heist!)
-അടുത്ത ആഴ്ച… വീണ്ടും മിഷൻ!
+ചങ്കുകൾ ഉണ്ടെങ്കിൽ… വീണ്ടും മിഷൻ!
+
+[Outro]
+(ഹോസ്റ്റൽ ഓർമ്മകൾ… ഹേയ്!)

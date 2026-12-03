@@ -1,5 +1,7 @@
 # POROTTA HEIST — Part 2: മിഷൻ (draft script v1, 3 Dec)
 
+Timeline from the creator (3 Dec): the food comes in at 4–5 PM, and they eat at 8–9 PM while everyone is at mess dinner.
+
 Route from the creator (3 Dec): after the handover, the RIGHT stairs are the short way to the room, but they take the LEFT way: fewer cameras, through the special batch's area. They go all the way round, up to the TOP floor (their floor), and from there they sneak the food into the room.
 
 On-screen names (changed from the real ones):
@@ -15,7 +17,7 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 ## Script
 
 ### 0–6 s, HOOK
-- **Visual:** close-up of a big black bag in Appu's arms, in the dark. The steam smell is drawn as a wavy line coming out of the zip.
+- **Visual:** 4:40 PM, golden evening light. Close-up of a big black bag in Appu's arms. The steam smell is drawn as a wavy line coming out of the zip.
 - **Caption:** "കയ്യിൽ പൊറോട്ട. മുന്നിൽ 53 ക്യാമറ."
 - **Aadhi (VO):** "ബാഗ് കയ്യിൽ കിട്ടി. ഇനിയാണ് ശരിക്കുള്ള മിഷൻ."
 
@@ -34,8 +36,8 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 - **Caption:** "ROUTE: LEFT"
 
 ### 24–40 s, THE SPECIAL BATCH AREA (the fun middle)
-- **Visual:** a long, dim corridor. They walk in a line, crouched, like a train. Kunjan holds up fingers for the signals: ✌️ = go, ✊ = stop.
-- A door is half open, and a special batch boy is studying late under a table lamp. He looks up. The whole gang FREEZES mid-step, one leg in the air.
+- **Visual:** a long, quiet corridor in the evening light. They walk in a line, crouched, like a train. Kunjan holds up fingers for the signals: ✌️ = go, ✊ = stop.
+- A door is half open, and a special batch boy is studying at his desk. He looks up. The whole gang FREEZES mid-step, one leg in the air.
 - **Tony** (whisper, panicking): "എന്തു ചെയ്യും?"
 - **Appu** (straight face, to the boy): "…ഉറക്കത്തിൽ നടക്കുവാ. ഗുഡ് നൈറ്റ്."
 - The boy blinks, shrugs and goes back to his book.
@@ -55,6 +57,7 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 - **Visual:** the top-floor corridor. Fr. Jojo's room has its light on, and his shadow moves behind the frosted glass.
 - Kunjan counts the seconds as the shadow turns away: "3… 2… 1…"
 - Appu slides the bag along the floor like a carrom striker. It glides past the warden's door and stops exactly at their room's door. The others tiptoe after it.
+- They hide the bag in the corner locker. A clock shows 5:10, then a quick time-lapse to 8:00. The mess bell rings, and everyone else runs downstairs.
 - **SFX:** a long smooth slide, then a soft "tok".
 - **Aadhi (VO):** "അവിടുന്നാണ് ഞങ്ങൾ വെട്ടിച്ച് കയറ്റിയത്."
 
@@ -63,6 +66,7 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 - Under one big blanket, fourteen faces are lit by a single phone torch. Porotta is torn, beef is shared and a cola can opens.
 - **SFX:** "pssht", then muffled laughing.
 - **Tony** (eyes closed, emotional): "ഇതാണ് സ്വർഗം."
+- **Aadhi (VO):** "ഹോസ്റ്റൽ മുഴുവൻ മെസ്സിൽ. ഞങ്ങൾ പതിനാലു പേർ… ഒരു പുതപ്പിനുള്ളിൽ."
 - **Caption:** "MISSION COMPLETE ✅"
 
 ### 76–85 s, CLIFFHANGER
