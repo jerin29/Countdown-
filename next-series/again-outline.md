@@ -78,3 +78,6 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
   - Ep6 sit-out bench: from behind both of them on the bench, or a close-up of Pappa's hand holding Aadhi's. His voice carries the scene.
   - Ep1: Pappa also only from behind (reading the newspaper on the sit-out); his silence is the reaction, no face.
 - **Release moved (28 Nov):** COUNTDOWN S2 now runs 1–15 Jan, so AGAIN launches after it: song/teaser ~17 Jan, Ep1 ~19 Jan, Ep13 ~31 Jan.
+
+## Rule (3 Dec): fewer episodes, top quality
+At the 21 Dec refill, before making Ep2+, propose a tighter 8–10 episode version to the creator (merge slow episodes; best scene first). Do not cut without their OK.
