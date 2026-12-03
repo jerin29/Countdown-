@@ -98,3 +98,4 @@ Source: `specials/source/NOT_ON_CCTV_ch1.pdf` (Manglish script; the writers are 
 - Mathew zips the kitten in an abandoned laundry bag (zip left a little open), hides it in the furniture.
 - After the bath they sneak a cooled tumbler of 5:45 milk out of the mess; Hari from their batch notices and joins (4 boys).
 - The bag is still zipped and not torn, but the kitten is gone. They call "Samjy" in the rain. Chapter ends: "ഞങ്ങളുടെ Samjy ഞങ്ങളെ വിട്ട് എങ്ങോട്ടോ പോയി."
+- Confirmed (3 Dec): AJO in the script = Abin Abraham, the storyteller and narrator ("me"). Narration is in Abin's first person; the credit stays "Story by Abin Abraham". Alen, Mathew and Hari still need screen names; the kitten's name "Samjy" (the rector's real name) must change on screen.
