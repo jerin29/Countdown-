@@ -14,7 +14,7 @@ Names changed on screen: the friends (incl. "Arjun"), the assistant warden pries
 - Comedy ending: they smuggled it in again later.
 
 ## More details (creator, 3 Dec)
-- The hostel team was 12 boys in all. Day scholars: "14" as he said it (check: likely the 2 who did the run). The two day scholars who brought the food: Rahul and Philip (names to be changed on screen).
+- Team of 14 in all: 12 hostel boys + 2 day scholars (Rahul and Philip, who bought and brought the food; names to be changed on screen).
 - Title chosen: POROTTA HEIST (പൊറോട്ട ഹീസ്റ്റ്). Tagline: "53 ക്യാമറകൾ. ഒരു പൊറോട്ട. ഒരു മിഷൻ."
 
 ## Plan (proposed 3 Dec): 3 parts, ~85 s each
