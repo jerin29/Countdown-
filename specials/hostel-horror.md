@@ -38,3 +38,43 @@ Source: a voice note from the creator's Drive ("Audio from jerin_chronicles_", 4
   3. Not on CCTV
 - Cover is all English: specials/cover/NOT_ON_CCTV_cover.jpg (+ _4x5), made with tools/cctv_cover.py; the art is art/cctv_cover_art.jpg.
 - Credit on the cover and end cards: "Story by Abin Abraham".
+
+## Creator update (3 Dec): make it a 15-episode DARK HORROR series
+- True answers:
+  - The kitten was never found.
+  - When surrounded, the boy said he was reading the Bible.
+- Direction: push it into dark horror (black mass, "കറുത്തച്ചൻ" lore) and make about 15 episodes.
+- Rule for the fiction:
+  - Episodes 1–6 stay close to the true story. From Ep7 on it is FICTION, and the series says "Inspired by a true story" (not "a true story").
+  - The hooded boy gets a different name and look. In the finale there is "no record" of him, so no real student is shown as doing anything dark.
+  - Priests and the Brother are never the villains. The good warden priest helps them. The evil is an old legend, not the school or the faith.
+- Key idea: the boy said he was reading the Bible, and the book really IS a Bible, but written BACKWARDS. That is why nobody could read the language. A mirror shows the verses.
+
+## 15-episode outline (draft v1)
+Episodes 1–6 are the true story:
+1. **The Kitten**: rain, the black kitten under the laundry bag, the saved milk, the kitten is gone and the sky turns.
+2. **Lights Off**: break time, "lights off, everyone down", the senior walks alone into the drying area. Cliff: the hooded boy, the purple torch, the old book.
+3. **The Purple Torch**: the CCTV replay through the night, hours of footage, the torch as the only clue.
+4. **Basement**: "whose torch is this?", the shortlist, the special batch dorms; someone points him out in the basement study hall.
+5. **Surrounded**: they wait outside his dorm and surround him at the water filter. He calmly says: "ഞാൻ ബൈബിൾ വായിക്കുകയായിരുന്നു." (comedy beat, then a chill)
+6. **Not on CCTV**: the right time frame, but no hooded boy on any camera. Frame by frame… one frame, the grille's shadow moves.
+
+Episodes 7–15 are dark fiction:
+7. **The Backward Book**: a torn page left in the drying area. Strange letters… a mirror shows Bible verses written backwards.
+8. **Milk for the Dark**: every Friday, saucers of milk appear in three corners of the hostel. Black kittens. His bed is empty at night.
+9. **The Old Watchman**: the night watchman tells the "കറുത്തച്ചൻ" legend: decades ago, a man who did black masses in the old basement chapel and vanished.
+10. **The Locked Chapel**: under the basement study hall, a locked old chapel. Candle wax, scraped marks, a smell of burnt milk.
+11. **Thirteen Names**: a list of 13 names in the backward book, and their friends' names are on it. Boys start sleepwalking to the drying area.
+12. **New Moon**: they follow the hooded figure down to the chapel at 2:14 AM. A glimpse of the black mass, and the kitten.
+13. **The Good Priest**: they finally tell the warden priest. He believes them: "It is not the boy. Something is using him." Prayer, holy water, a plan.
+14. **The Storm**: the last night, heavy rain, lights off. The senior alone in the drying area again, face to face. On the CCTV, only the senior is there.
+15. **NOT ON CCTV (finale)**: morning, the book is gone; the register has no record of that boy. Years later the narrator plays the old CCTV DVD, and in the last frame a hooded figure looks straight into the camera. "അന്നും ഇന്നും…"
+
+## Budget (estimate)
+- vidIQ: about 150 per episode (6 pictures + 2 clips), so about 2,250 in all, plus a title song (25) and episode covers.
+- ElevenLabs: about 700–900 characters per episode, so about 12,000. That is more than one month's 10,000.
+- Timing:
+  - Dec refill: AGAIN
+  - Jan refill: AGAIN end + POROTTA HEIST
+  - Feb refill: NOT ON CCTV Ep1–8
+  - Mar refill: NOT ON CCTV Ep9–15
