@@ -61,4 +61,4 @@ Each draft needs the creator's approval before it is scheduled.
 - SCHEDULED (3 Dec, approved by the creator) on Instagram @kili_poyi_ai via vidIQ, 9 PM IST:
   Part 1 20 Dec (post 0ff27782…), Part 2 22 Dec (post 098a3da3…), Part 3 24 Dec (post 6688eed4…).
   Each video's first frame is its English cover (specials/cover/POROTTA_HEIST_partN_cover.jpg).
-- Next: title-song lyric video for 26 Dec 9 PM (show the creator before scheduling).
+- Title song lyric video SCHEDULED 27 Dec 9 PM IST (post 036690b4…), moved from 26 Dec because the COUNTDOWN S2 teaser is at 26 Dec 9 PM.
