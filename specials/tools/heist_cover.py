@@ -21,7 +21,7 @@ def shadow_text(base, items, blur=9):
     return d
 
 
-def make(art, name='POROTTA_HEIST_cover', en=False):
+def make(art, name='POROTTA_HEIST_cover', en=False, part=None, tag=None):
     im = cv2.imread(art); h, w = im.shape[:2]; s = max(W / w, H / h)
     im = cv2.resize(im, (round(w * s), round(h * s)), interpolation=cv2.INTER_CUBIC)
     y0 = (im.shape[0] - H) // 2; x0 = (im.shape[1] - W) // 2; im = im[y0:y0 + H, x0:x0 + W]
@@ -42,8 +42,12 @@ def make(art, name='POROTTA_HEIST_cover', en=False):
     d = shadow_text(base, [((W / 2, 1400), 'POROTTA', E.font('Bold', 160), CREAM),
                            ((W / 2, 1530), 'HEIST', E.font('Bold', 160), ORANGE),
                            ] + ([] if en else [((W / 2, 1620), 'പൊറോട്ട ഹീസ്റ്റ്', E.mlfont('Bold', 56), YEL)]))
-    tag = '53 CAMERAS.  1 POROTTA.  1 MISSION.' if en else '53 ക്യാമറകൾ. ഒരു പൊറോട്ട. ഒരു മിഷൻ.'; size = 44
-    ty = 1630 if en else 1680
+    if part:
+        pf = E.font('Bold', 46); pw = d.textlength(part, font=pf) + 80
+        d.rounded_rectangle([(W - pw) / 2, 1600, (W + pw) / 2, 1676], 38, fill=YEL + (250,))
+        d.text((W / 2, 1638), part, font=pf, fill=(30, 22, 14, 255), anchor='mm')
+    tag = tag or ('53 CAMERAS.  1 POROTTA.  1 MISSION.' if en else '53 ക്യാമറകൾ. ഒരു പൊറോട്ട. ഒരു മിഷൻ.'); size = 44
+    ty = 1730 if part else 1630 if en else 1680
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh); x = (W - mixed_len(d, tag, size)) / 2
     mixed_text(sd, x + 3, ty, tag, size, (0, 0, 0, 230)); base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
     d = ImageDraw.Draw(base); mixed_text(d, x, ty - 3, tag, size, (240, 234, 222, 255))
@@ -55,4 +59,4 @@ def make(art, name='POROTTA_HEIST_cover', en=False):
 
 if __name__ == '__main__':
     en = '--en' in sys.argv; args = [a for a in sys.argv[1:] if a != '--en']
-    make(args[0], *(args[1:2]), en=en)
+    make(args[0], *(args[1:2]), en=en, part=args[2] if len(args) > 2 else None, tag=args[3] if len(args) > 3 else None)
