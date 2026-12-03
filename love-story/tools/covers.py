@@ -13,7 +13,7 @@ W, H = 1080, 1920
 GOLD, CREAM = (240, 205, 150), (246, 236, 220)
 
 # key: (image, focus y 0..1, badge, title, hook)
-COVERS = {
+COVERS_ML = {
     'song': ('manjusha_sunrise', .45, 'ടൈറ്റിൽ സോങ്', 'ഒരു റിപ്ലൈ', 'ഒരു റിപ്ലൈക്കായി കാത്തിരുന്ന ഒരാൾ'),
     'ep01': ('aadhi_214am', .5, 'എപ്പിസോഡ് 1', '2:14 AM', 'ഉറക്കം വരാത്ത രാത്രി… ഒരു റീൽ'),
     'ep02': ('e2_busstop', .5, 'എപ്പിസോഡ് 2', 'ചുവര്', 'അവൾക്ക് എന്റെ മെസ്സേജ് എത്തുന്നില്ല'),
@@ -26,6 +26,28 @@ COVERS = {
     'ep09': ('e9_filming', .45, 'എപ്പിസോഡ് 9', 'ഇഷ്ടം കൊണ്ട്', '23 വ്യൂസിൽ നിന്ന് ഒരു മില്യൺ വരെ'),
     'ep10': ('e10_terrace', .42, 'ഫിനാലെ', 'ഒരു റിപ്ലൈ മതി', 'ചില ഇഷ്ടങ്ങൾ… ഒരു റിപ്ലൈയിൽ പൂർണമാണ്'),
 }
+
+# English covers (creator's choice, 3 Dec): same pictures, English text
+COVERS = {
+    'song': ('manjusha_sunrise', .45, 'TITLE SONG', 'One Reply', 'Someone who waited for one reply'),
+    'ep01': ('aadhi_214am', .5, 'EPISODE 1', '2:14 AM', 'A sleepless night… and one reel'),
+    'ep02': ('e2_busstop', .5, 'EPISODE 2', 'The Wall', "My messages don't reach her"),
+    'ep03': ('e3_buzz', .55, 'EPISODE 3', 'Collab Page', 'Finally… I sent that message'),
+    'ep04': ('e4_call', .5, 'EPISODE 4', 'One Reply', 'She replied to me!'),
+    'ep05': ('e5_gift', .55, 'EPISODE 5', 'Closer', 'A gift to send… but where?'),
+    'ep06': ('e6_fade', .45, 'EPISODE 6', 'The Gift', 'How does he know my house?'),
+    'ep07': ('e7_shock', .4, 'EPISODE 7', 'The Warning', 'I… scared her'),
+    'ep08': ('e8_reading', .5, 'EPISODE 8', 'The Unsent Letter', 'If I send it… that is fear too'),
+    'ep09': ('e9_filming', .45, 'EPISODE 9', 'Out of Love', 'From 23 views to a million'),
+    'ep10': ('e10_terrace', .42, 'FINALE', 'One Reply Is Enough', 'Some loves are complete with one reply'),
+}
+
+
+def is_en(t): return not any('\u0d00' <= c <= '\u0d7f' for c in t)
+
+
+def tf_for(t, weight):
+    return (lambda z: E.font(weight, z)) if is_en(t) else (lambda z: E.mlfont(weight, z))
 
 
 def fit(d, text, f, size, maxw):
@@ -50,7 +72,7 @@ def make(key):
     d = ImageDraw.Draw(base)
     ml = E.mlfont
     # badge pill (top of the safe band)
-    bf = ml('Bold', 44); bw = d.textlength(badge, font=bf) + 70
+    bf = tf_for(badge, 'Bold')(44); bw = d.textlength(badge, font=bf) + 70
     d.rounded_rectangle([(W - bw) / 2, 330, (W + bw) / 2, 410], 40, fill=(200, 60, 90, 235))
     d.text((W / 2, 370), badge, font=bf, fill=(255, 255, 255, 255), anchor='mm')
     # presenter credit under the badge
@@ -62,10 +84,11 @@ def make(key):
     for xy, t, f, c in pr: d.text(xy, t, font=f, fill=c + (255,), anchor='mm')
     # series name, heart, episode title, hook line — stacked above the bottom of the safe band
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh)
-    tf = fit(d, title, (lambda z: E.font('Bold', z)) if title.isascii() else (lambda z: ml('Bold', z)), 150, W - 120)
-    items = [((W / 2, 1180), 'ഒരു റിപ്ലൈ' if key != 'song' else '', ml('Bold', 64), GOLD),
+    tf = fit(d, title, tf_for(title, 'Bold'), 150, W - 120)
+    series = 'ONE REPLY' if is_en(title) else 'ഒരു റിപ്ലൈ'
+    items = [((W / 2, 1180), series if key != 'song' else '', tf_for(series, 'Bold')(64), GOLD),
              ((W / 2, 1360), title, tf, CREAM),
-             ((W / 2, 1530), hook, fit(d, hook, lambda z: ml('Regular', z), 50, W - 120), (225, 220, 210))]
+             ((W / 2, 1530), hook, fit(d, hook, tf_for(hook, 'Regular'), 50, W - 120), (225, 220, 210))]
     for xy, t, f, c in items:
         if t: sd.text((xy[0] + 3, xy[1] + 5), t, font=f, fill=(0, 0, 0, 200), anchor='mm')
     base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
