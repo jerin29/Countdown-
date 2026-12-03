@@ -39,9 +39,8 @@ def make(art, name='NOT_ON_CCTV_cover', first_look=False):
     d.ellipse([70, 555, 100, 585], fill=RED + (255,)); d.text((112, 570), 'REC   CAM 07   02:14:09', font=E.font('Bold', 32), fill=(255, 255, 255, 225), anchor='lm')
     d = shadow_text(base, [((W / 2, 1385), 'NOT ON', E.font('Bold', 150), CREAM),
                            ((W / 2, 1520), 'CCTV', E.font('Bold', 190), RED)])
-    d = shadow_text(base, [((W / 2, 1630), 'He was there.  The camera says he was not.', E.font('Regular', 40), (232, 226, 216)),
-                           ((W / 2, 1694), 'Story & Writing by Abin Abraham', E.font('SemiBold', 36), PURPLE),
-                           ((W / 2, 1742), 'Sound & Animation: Claude  ·  vidIQ  ·  ElevenLabs', E.font('Regular', 28), (205, 200, 192))], 6)
+    d = shadow_text(base, [((W / 2, 1640), 'He was there.  The camera says he was not.', E.font('Regular', 40), (232, 226, 216)),
+                           ((W / 2, 1710), 'Animation & Sound by Claude  ·  vidIQ  ·  ElevenLabs', E.font('SemiBold', 32), PURPLE)], 6)
     if first_look:
         fl = 'FIRST LOOK'; ff = E.font('Bold', 34); fw = d.textlength(fl, font=ff) + 60
         d.rounded_rectangle([(W - fw) / 2, 1800, (W + fw) / 2, 1856], 28, outline=CREAM + (255,), width=3)
