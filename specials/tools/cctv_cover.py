@@ -40,7 +40,7 @@ def make(art, name='NOT_ON_CCTV_cover'):
     d = shadow_text(base, [((W / 2, 1385), 'NOT ON', E.font('Bold', 150), CREAM),
                            ((W / 2, 1520), 'CCTV', E.font('Bold', 190), RED)])
     d = shadow_text(base, [((W / 2, 1640), 'He was there.  The camera says he was not.', E.font('Regular', 40), (232, 226, 216)),
-                           ((W / 2, 1712), 'Story by Ebin Abraham', E.font('SemiBold', 36), PURPLE)], 6)
+                           ((W / 2, 1712), 'Story by Abin Abraham', E.font('SemiBold', 36), PURPLE)], 6)
     os.makedirs(OUT, exist_ok=True)
     rgb = base.convert('RGB'); p = f'{OUT}/{name}.jpg'; rgb.save(p, quality=93)
     rgb.crop((0, 400, W, 400 + 1350)).save(f'{OUT}/{name}_4x5.jpg', quality=93)

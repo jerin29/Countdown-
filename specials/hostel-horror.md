@@ -37,4 +37,4 @@ Source: a voice note from the creator's Drive ("Audio from jerin_chronicles_", 4
   2. The investigation
   3. Not on CCTV
 - Cover is all English: specials/cover/NOT_ON_CCTV_cover.jpg (+ _4x5), made with tools/cctv_cover.py; the art is art/cctv_cover_art.jpg.
-- Credit on the cover and end cards: "Story by Ebin Abraham".
+- Credit on the cover and end cards: "Story by Abin Abraham".
