@@ -58,3 +58,7 @@ Each draft needs the creator's approval before it is scheduled.
 - Part 3 voices: Fr. Thomas = Danish Khan, Pappa = Bill, Amma = Samitha, Appa = Bharadwaj, grandmother = Solly Rajan Philips. Phone lines are band-passed.
 - Part 3 ending uses the v4 final chorus ("വീട്ടിൽ വിളിച്ചു, ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ") from 113.6 s.
 - Waiting for approval before scheduling 20 / 22 / 24 Dec, 9 PM IST.
+- SCHEDULED (3 Dec, approved by the creator) on Instagram @kili_poyi_ai via vidIQ, 9 PM IST:
+  Part 1 20 Dec (post 0ff27782…), Part 2 22 Dec (post 098a3da3…), Part 3 24 Dec (post 6688eed4…).
+  Each video's first frame is its English cover (specials/cover/POROTTA_HEIST_partN_cover.jpg).
+- Next: title-song lyric video for 26 Dec 9 PM (show the creator before scheduling).
