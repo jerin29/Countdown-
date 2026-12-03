@@ -88,3 +88,13 @@ Episodes 7–15 are dark fiction:
 - The 15-episode dark-fiction outline above is PARKED. Use it only as a possible separate Season 2 if Season 1 does well; it would be labelled "Inspired by".
 - The cover badge "A TRUE HOSTEL HORROR" stays (Season 1 is all true).
 - End card: the viewer-story call to action (see below).
+
+## Chapter 1 from the writers (3 Dec): "Samjy missing"
+Source: `specials/source/NOT_ON_CCTV_ch1.pdf` (Manglish script; the writers are still working on later chapters).
+- Nov–Dec 2018, thulamazha evenings. AJO (the writer, "me"), Alen and Mathew walk the 200 m from school to the hostel as a storm comes.
+- Near the gate wall: a weak black kitten a few weeks old, green eyes. Mathew wants to raise it secretly; Alen warns the warden raids their dorm first; AJO says ask the dorm.
+- They name it "Samjy" as a joke: it is the rector priest's name. (On screen this name must change.)
+- Lightning, rain. Dorm is risky (cameras), so they hide it on the top-floor clothes-drying terrace: a long grilled corridor, a "forest" of drying clothes, broken furniture at the far end, and the CCTV there does not work, the hostel's rule-breaking safe zone.
+- Mathew zips the kitten in an abandoned laundry bag (zip left a little open), hides it in the furniture.
+- After the bath they sneak a cooled tumbler of 5:45 milk out of the mess; Hari from their batch notices and joins (4 boys).
+- The bag is still zipped and not torn, but the kitten is gone. They call "Samjy" in the rain. Chapter ends: "ഞങ്ങളുടെ Samjy ഞങ്ങളെ വിട്ട് എങ്ങോട്ടോ പോയി."
