@@ -46,3 +46,5 @@ Made with: animated hook (bench, 23 jersey) + animated cliffhanger (first jump s
 ## Notes for later episodes (from the creator)
 - **Ep5 ബെഞ്ച്:** the key feeling is helplessness. On the bench, eyes slowly filling with tears, unable to do anything, just watching. Shots: close-up of wet eyes that don't blink, hands gripping his knees, an unopened food packet beside him (he couldn't eat), the others playing out of focus behind. Very little dialogue; the crowd noise fades to his breathing. Consider one short animated clip of the tear for this moment.
 - **Ep5, the phone call (real):** after he learns he can't play, his Samsung keypad phone rings: "പപ്പ calling". PAPPA: "എത്തിയോ? കളിക്കാൻ ഇറങ്ങിയോ?" Heartbeat loud; he can't speak. He walks to the washroom mirror, eyes full, swallows, and says: "ഇറങ്ങാൻ പോവാ പപ്പാ." Hangs up. Holds the sink. This is the emotional peak of Ep5; mirror it with the home mirror in Ep6.
+
+> **3 Dec:** the season is now 9 episodes (see again-outline.md). The old Ep2–4 drafts merge into the new Ep2; the old Ep9–11 merge into the new Ep7.

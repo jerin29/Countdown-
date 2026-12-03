@@ -12,7 +12,23 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
 - **Open selection at an inter-zone meet**: he goes on his own effort and makes the **district team**. Not selected for state, but happy.
 - **Leaving college, he starts the college handball team, a boys' team AND a girls' team**, still there; new students keep joining.
 
-## Season plan: 13 episodes (final, chosen by the creator 27 Nov)
+## Season plan: 9 EPISODES (FINAL, creator 3 Dec: fewer episodes, top quality)
+| # | Title | Covers (old 13-ep plan) | Beat |
+|---|---|---|---|
+| 1 | പന്ത് | old 1 | As made 2 Dec; upgraded after the refill |
+| 2 | സ്റ്റേറ്റ് | old 2+3+4 | ~30 s montage of the practice year, then Plus Two main team, then junior selection, then the state team and the camp. Ends with "മലപ്പുറത്താണ്" and the first tension between the sirs |
+| 3 | ബെഞ്ച് | old 5 | Malappuram, documents, "you can't play", the bench, the unopened food. CLIFF: "പപ്പ calling" |
+| 4 | കണ്ണാടി | old 6 | Pappa's call, both mirrors (midpoint) |
+| 5 | ഓട്ടം | old 7 | Army dream, 5 AM runs, college fun montage, the selection told the night before, he runs AGAIN |
+| 6 | ഒരു സെക്കൻഡ് | old 8 | Misses the Army test by one second; does not break |
+| 7 | പുതിയ സാർ | old 9+10+11 | The new sir catches them bunking ("നീ ഹാൻഡ്‌ബോൾ കളിക്കുമോ?"), open selection, district team, not state, but he smiles |
+| 8 | ടീം | old 12 | The college team, boys and girls; the mirror of Ep1 shot for shot ("നാളെ രാവിലെ ആറു മണിക്ക് ഗ്രൗണ്ടിൽ വാ.") |
+| 9 | Again | old 13 | Finale: leaving college, juniors join, 5 AM run, mirror callback, AGAIN card, viewer-story CTA |
+
+Budget for 9 episodes: about 1,500 vidIQ (pictures + 3 clips per episode for the big episodes 3, 4, 6 and 9; 2 for the others) plus the song video upgrade. Make it all from the 21 Dec refill, so January credits go to POROTTA HEIST.
+ElevenLabs: about 5,500 characters (after the 27 Dec reset).
+
+## OLD season plan: 13 episodes (replaced 3 Dec, kept for reference)
 | # | Title idea | Beat |
 |---|---|---|
 | 1 | പന്ത് | 2017, Plus One, new to a Kottayam school; watches the team train, asks the sir; first time holding a handball |
