@@ -1,4 +1,4 @@
-# POROTTA HEIST — Part 2: മിഷൻ (draft script v1, 3 Dec)
+# POROTTA HEIST — Part 2: മിഷൻ (script v2, 3 Dec)
 
 Timeline from the creator (3 Dec): the food comes in at 4–5 PM, and they eat at 8–9 PM while everyone is at mess dinner.
 
@@ -16,8 +16,10 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 
 ## Script
 
-### 0–6 s, HOOK
-- **Visual:** 4:40 PM, golden evening light. Close-up of a big black bag in Appu's arms. The steam smell is drawn as a wavy line coming out of the zip.
+### 0–8 s, HOOK (picks up Part 1's cliff)
+- **Visual:** Fr. Jojo walks onto the court: "എന്താ അവിടെ?" Appu has the bag behind his back. Tony instantly starts dribbling a basketball and shoots a terrible shot. Everyone claps too loudly.
+- **Fr. Jojo:** "കളി കഴിഞ്ഞ് നേരെ സ്റ്റഡി ഹാളിൽ കേറണം." He walks away.
+- **Visual:** close-up of the black bag in Appu's arms, the steam smell drawn as a wavy line out of the zip.
 - **Caption:** "കയ്യിൽ പൊറോട്ട. മുന്നിൽ 53 ക്യാമറ."
 - **Aadhi (VO):** "ബാഗ് കയ്യിൽ കിട്ടി. ഇനിയാണ് ശരിക്കുള്ള മിഷൻ."
 
@@ -40,8 +42,9 @@ Length is about 85 s. Each line gives the time, the visual, then the VO or capti
 - A door is half open, and a special batch boy is studying at his desk. He looks up. The whole gang FREEZES mid-step, one leg in the air.
 - **Tony** (whisper, panicking): "എന്തു ചെയ്യും?"
 - **Appu** (straight face, to the boy): "…ഉറക്കത്തിൽ നടക്കുവാ. ഗുഡ് നൈറ്റ്."
+- **Tony** (whisper): "ഡാ, ഇപ്പൊ അഞ്ചു മണിയാ!"
 - The boy blinks, shrugs and goes back to his book.
-- **Aadhi (VO):** "ആ രാത്രി ഞങ്ങൾ പതിനാല് പേരും sleepwalkers ആയി."
+- **Aadhi (VO):** "അന്ന് വൈകുന്നേരം അഞ്ചു മണിക്ക് ഞങ്ങൾ sleepwalkers ആയി."
 - **SFX:** a soft comedic "boing" on the freeze, and the lamp's buzz.
 
 ### 40–52 s, ROUND AND UP

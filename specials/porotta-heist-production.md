@@ -1,0 +1,53 @@
+# POROTTA HEIST: production plan (3 Dec, made with the 501-credit top-up)
+
+Creator's decision (3 Dec): make HEIST now with the top-up and post it in the December gap. AGAIN comes from the 21 Dec refill.
+
+Scripts:
+- specials/porotta-heist-part1.md
+- specials/porotta-heist-part2.md
+- specials/porotta-heist-part3.md
+
+Song: specials/song/porotta-heist-v2-title-song.mp3 (ElevenLabs).
+
+## Pictures (vidIQ, ~12 each): 16
+Shared across parts:
+1. The gang reference (14 boys, +2, hostel), used to keep the faces the same
+2. The blanket feast (Part 1 hook, Part 2 feast)
+3. The golden basketball court handover (Part 1, and the Part 3 ending)
+
+Part 1:
+4. Mess plate + Tony
+5. Kunjan with the notebook (the CCTV grid is drawn in code)
+6. Room meeting with the tiffin box
+7. Fr. Jojo's shadow on the court
+
+Part 2:
+8. The left-turn junction
+9. The special batch freeze
+10. The stairs relay
+11. The bag slide past the warden's door
+(The map is drawn in code.)
+
+Part 3:
+12. Fr. Jojo holding the waste bag
+13. The corridor line-up
+14. Fr. Thomas on the landline in the office
+15. The homes montage
+16. Pappa from behind on the phone
+
+## Clips (vidIQ, 40 each): 6
+- Part 1: the steam in the feast hook; the bag swap
+- Part 2: the freeze gag; the bag slide
+- Part 3: the celebration jump; Pappa's phone moment
+
+## Budget
+16 × 12 + 6 × 40 = ~432 vidIQ, leaving ~70 for retries (balance 501).
+Done in code (free): role cards, CCTV grid, map, time-lapse clock and captions.
+ElevenLabs (Creator plan) covers the voices and SFX.
+
+## Proposed posting (9 PM IST, free slots)
+- Part 1: 20 Dec
+- Part 2: 22 Dec
+- Part 3: 24 Dec (Christmas Eve)
+
+Each draft needs the creator's approval before it is scheduled.
