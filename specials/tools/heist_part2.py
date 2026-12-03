@@ -10,7 +10,7 @@ from again_ep01 import ease, view, mixed_len, mixed_text, cap_layer, over, load,
 
 ROOT = '/home/user/Countdown-/specials/heist'
 ART, AUD, SFX = f'{ROOT}/art', f'{ROOT}/audio/p2', f'{ROOT}/audio/sfx'
-SONG = '/home/user/Countdown-/specials/song/porotta-heist-v2-title-song.mp3'
+SONG = '/home/user/Countdown-/specials/song/porotta-heist-v4-kerala.mp3'
 BED = f'{ROOT}/audio/bed.mp3'
 OUT = f'{ROOT}/out/POROTTA_HEIST_part2_ml_9x16.mp4'
 W, H, FPS, DUR = 1080, 1920, 24, 85.0
@@ -231,7 +231,7 @@ def mix(out):
     n = int(DUR * SR); buf = np.zeros((n, 2), np.float32); s = lambda k: f'{SFX}/{k}.mp3'
     put(buf, load(BED, 0, 80.0), 0.0, -18, .5, 1.5)
     put(buf, load(s('bounce')), 2.6, -8); put(buf, load(s('claps')), 3.6, -10, .05, .4)
-    put(buf, load(SONG, 0.0, 3.6), 8.0, -2, .02, .5)                 # "Porotta! Heist!"
+    put(buf, load(SONG, 0.0, 3.4), 8.0, -2, .02, .5)                 # "Porotta! Heist!"
     put(buf, load(s('scratch')), 11.3, -8)
     put(buf, load(s('tok')), 20.4, -2)                               # slap on the map
     put(buf, load(s('whoosh')), 26.8, -6); put(buf, load(s('bass')), 27.0, -6)
@@ -245,7 +245,7 @@ def mix(out):
     put(buf, load('/home/user/Countdown-/love-story/trial/audio/sfx/heartbeat.mp3', 0, 4.5), 76.2, -6, .3, .5)
     put(buf, load(s('steps')), 77.6, -6, .1, .3)
     put(buf, load(s('dundun')), 80.5, -6)
-    put(buf, load(SONG, 45.0, 4.5), 80.5, -6, .3, 1.2)
+    put(buf, load(SONG, 45.8, 4.5), 80.5, -6, .3, 1.2)
     for name, t in VO:
         p = f'{P1}/{name[3:]}.mp3' if name.startswith('P1/') else f'{AUD}/{name}.mp3'
         put(buf, load(p), t, 0)

@@ -51,3 +51,10 @@ ElevenLabs (Creator plan) covers the voices and SFX.
 - Part 3: 24 Dec (Christmas Eve)
 
 Each draft needs the creator's approval before it is scheduled.
+
+## Status (3 Dec)
+- Title song: v4 Kerala (`specials/song/porotta-heist-v4-kerala.mp3`) chosen by the creator; used in all 3 parts.
+- Part 1 (85 s), Part 2 (85 s), Part 3 (88 s) rendered to `specials/heist/out/` (gitignored), all about -14 LUFS.
+- Part 3 voices: Fr. Thomas = Danish Khan, Pappa = Bill, Amma = Samitha, Appa = Bharadwaj, grandmother = Solly Rajan Philips. Phone lines are band-passed.
+- Part 3 ending uses the v4 final chorus ("വീട്ടിൽ വിളിച്ചു, ഇച്ചിരി പൊറോട്ടയും ബീഫും അല്ലേ") from 113.6 s.
+- Waiting for approval before scheduling 20 / 22 / 24 Dec, 9 PM IST.

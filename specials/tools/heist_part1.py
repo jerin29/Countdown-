@@ -10,7 +10,7 @@ from again_ep01 import ease, view, mixed_len, mixed_text, cap_layer, over, load,
 
 ROOT = '/home/user/Countdown-/specials/heist'
 ART, AUD, SFX = f'{ROOT}/art', f'{ROOT}/audio/p1', f'{ROOT}/audio/sfx'
-SONG = '/home/user/Countdown-/specials/song/porotta-heist-v2-title-song.mp3'
+SONG = '/home/user/Countdown-/specials/song/porotta-heist-v4-kerala.mp3'
 BED = f'{ROOT}/audio/bed.mp3'
 OUT = f'{ROOT}/out/POROTTA_HEIST_part1_ml_9x16.mp4'
 W, H, FPS, DUR = 1080, 1920, 24, 85.0
@@ -183,7 +183,7 @@ def mix(out):
     n = int(DUR * SR); buf = np.zeros((n, 2), np.float32); s = lambda k: f'{SFX}/{k}.mp3'
     put(buf, load(s('steam')), 0.0, -8, .1, .5)
     put(buf, load(s('laugh')), 1.4, -12, .3, .8)
-    put(buf, load(SONG, 0.0, 3.6), 5.4, -2, .02, .5)                 # "Porotta! Heist!"
+    put(buf, load(SONG, 0.0, 3.4), 5.4, -2, .02, .5)                 # "Porotta! Heist!"
     put(buf, load(s('rewind')), 8.6, -6, .05, .2)
     put(buf, load(BED, 0, 62.0), 10.0, -17, 1.0, 1.5)                 # playful underscore to the cliff
     put(buf, load(s('mess'), 0, 8.0), 10.0, -14, .5, 1.0)
@@ -194,7 +194,7 @@ def mix(out):
     put(buf, load(s('bounce')), 57.2, -8)
     put(buf, load('/home/user/Countdown-/love-story/trial/audio/sfx/heartbeat.mp3', 0, 6.0), 67.5, -6, .3, .5)
     put(buf, load(s('scratch')), FREEZE - .05, -3)
-    put(buf, load(SONG, 45.0, 7.5), 77.6, -4, .3, 1.2)               # chorus under the end card
+    put(buf, load(SONG, 45.6, 7.4), 77.6, -4, .3, 1.2)               # chorus under the end card
     for name, t in VO: put(buf, load(f'{AUD}/{name}.mp3'), t, 0)
     wav = out + '.f32'; buf.astype(np.float32).tofile(wav)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', wav,
