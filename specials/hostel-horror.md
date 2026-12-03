@@ -1,4 +1,4 @@
-# Hostel horror special (working title TBD): the black kitten and the hooded reader
+# NOT ON CCTV: hostel horror special (title chosen 3 Dec)
 
 Agreed 3 Dec: this will be a HORROR SPECIAL. The creator will write and send the rest of the story; wait for it before scripting.
 
@@ -29,3 +29,12 @@ Source: a voice note from the creator's Drive ("Audio from jerin_chronicles_", 4
 - No readable school or hostel name.
 - Same original anime look.
 - Pending: the rest of the story from the creator, then the title, the parts, the cover and the credit cost.
+
+## Decisions (3 Dec)
+- Title: NOT ON CCTV. Tagline: "He was there. The camera says he was not."
+- 3 parts, about 85 s each:
+  1. The kitten
+  2. The investigation
+  3. Not on CCTV
+- Cover is all English: specials/cover/NOT_ON_CCTV_cover.jpg (+ _4x5), made with tools/cctv_cover.py; the art is art/cctv_cover_art.jpg.
+- Credit on the cover and end cards: "Story by Ebin Abraham".
