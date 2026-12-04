@@ -12,7 +12,20 @@ Based on the creator's real life (told 27 Nov). Same anime style; hero = **Aadhi
 - **Open selection at an inter-zone meet**: he goes on his own effort and makes the **district team**. Not selected for state, but happy.
 - **Leaving college, he starts the college handball team, a boys' team AND a girls' team**, still there; new students keep joining.
 
-## Season plan: 9 EPISODES (FINAL, creator 3 Dec: fewer episodes, top quality)
+## Season plan: 7 EPISODES (FINAL, creator 4 Dec: only as many episodes as the story needs)
+| # | Title | Beat |
+|---|---|---|
+| 1 | പന്ത് | As made 2 Dec; upgraded after the refill |
+| 2 | സ്റ്റേറ്റ് | Practice-year montage, Plus Two main team, junior selection, state team, camp. Ends "മലപ്പുറത്താണ്" + first tension between the sirs |
+| 3 | ബെഞ്ച് | Malappuram, documents, "you can't play", the bench, unopened food. CLIFF: "പപ്പ calling" |
+| 4 | കണ്ണാടി | Pappa's call, both mirrors (midpoint, the best-made episode) |
+| 5 | ഒരു സെക്കൻഡ് | (old 5+6) Army dream, 5 AM runs, a light college-fun beat, the selection told the night before, then the Army test missed by one second; he does not break |
+| 6 | പുതിയ സാർ | New sir catches them bunking ("നീ ഹാൻഡ്‌ബോൾ കളിക്കുമോ?"), open selection, district team, not state, he smiles |
+| 7 | Again | (old 8+9) Starts the college team, boys and girls; the junior girl mirrors Ep1 ("നാളെ രാവിലെ ആറു മണിക്ക് ഗ്രൗണ്ടിൽ വാ."); leaving college, 5 AM run, mirror callback, AGAIN card, viewer-story CTA |
+
+Each episode 60-75 s, opens with "ഒരു സത്യകഥ". End card credit: "Animation & Sound by Claude · vidIQ · ElevenLabs" (no story credit).
+
+## Previous plan: 9 episodes (replaced 4 Dec, kept for reference)
 | # | Title | Covers (old 13-ep plan) | Beat |
 |---|---|---|---|
 | 1 | പന്ത് | old 1 | As made 2 Dec; upgraded after the refill |
