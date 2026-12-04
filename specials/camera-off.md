@@ -17,7 +17,11 @@ Three reasons: money, betrayal, loneliness.
 7. രണ്ടാമത്തവൾ — husband's affair
 8. ആരുമില്ല — not for money; loneliness, just wants someone to listen
 9. മറുതലയ്ക്കൽ — the caller's side (he is lonely too)
-10. CAMERA ON — finale, hope
+10. മോചനം? — finale. Caller asks "നിർത്തിക്കൂടെ?" Three answers:
+    a) earns ~1 lakh/month, it's her profession by choice (no judging)
+    b) wants out but trapped (daughter's fees)
+    c) deleted the app, turns camera ON for herself (small hope)
+    End card: "മോചനം… എല്ലാവർക്കും ഒരേ വഴിയല്ല." + "നിങ്ങൾക്ക് എന്ത് തോന്നുന്നു? 👇" (open ending, sets up S2)
 
 ## Hard rules
 - All characters adults (19+). No minors, ever.
