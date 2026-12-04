@@ -63,3 +63,5 @@ Each draft needs the creator's approval before it is scheduled.
   Each video's first frame is its English cover (specials/cover/POROTTA_HEIST_partN_cover.jpg).
 - Title song lyric video SCHEDULED 27 Dec 9 PM IST (post 036690b4…), moved from 26 Dec because the COUNTDOWN S2 teaser is at 26 Dec 9 PM.
 - 3 Dec: Part 1 video swapped for the flashlight version (upload c800b28d…) and re-scheduled 20 Dec 9 PM IST.
+
+Captions updated 4 Dec (hook first line, tag prompts, Animation & Sound credit); re-scheduled same times, same postIds.
