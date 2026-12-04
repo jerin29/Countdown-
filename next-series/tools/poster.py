@@ -46,7 +46,7 @@ def make(art, out, where='bottom', en=False):
     by = sub_y + 70
     d.rectangle([W / 2 - 170, by, W / 2 + 170, by + 6], fill=RED + (255,))
     d.text((W / 2, by + 60), 'A TRUE STORY  ·  #23', font=font('SemiBold', 36), fill=(255, 255, 255, 230), anchor='mm')
-    d.text((W / 2, H - 60), 'Story: Jerin Joseph Sebastian  ·  @kili_poyi_ai', font=font('Regular', 30), fill=(210, 205, 195, 220), anchor='mm')
+    d.text((W / 2, H - 60), 'Animation & Sound by Claude · vidIQ · ElevenLabs  ·  @kili_poyi_ai', font=font('Regular', 28), fill=(210, 205, 195, 220), anchor='mm')
     base.convert('RGB').save(out, quality=94)
     # 4:5 feed crop around the centre
     c = base.convert('RGB').crop((0, 285, W, 285 + 1350)); c.save(out.replace('.jpg', '_4x5.jpg'), quality=94)

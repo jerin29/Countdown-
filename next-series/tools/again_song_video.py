@@ -106,7 +106,7 @@ def card(kind):
         items = [((540, 300), 'AGAIN', font('Bold', 230), (250, 244, 232)), ((540, 470), 'വീണ്ടും', mlfont('Bold', 74), (246, 196, 92)),
                  ((540, 1560), 'A TRUE STORY  ·  #23', font('SemiBold', 44), (255, 255, 255)),
                  ((540, 1650), 'ഉടൻ വരുന്നു', mlfont('Bold', 50), (246, 196, 92)),
-                 ((540, 1840), 'Story: Jerin Joseph Sebastian  ·  @kili_poyi_ai', font('Regular', 30), (210, 205, 195))]
+                 ((540, 1840), 'Animation & Sound by Claude · vidIQ · ElevenLabs  ·  @kili_poyi_ai', font('Regular', 28), (210, 205, 195))]
     for xy, t, f, c in items: sd.text((xy[0] + 4, xy[1] + 6), t, font=f, fill=(0, 0, 0, 220), anchor='mm')
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(im)
     for xy, t, f, c in items: d.text(xy, t, font=f, fill=c + (255,), anchor='mm')

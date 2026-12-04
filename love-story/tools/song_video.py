@@ -100,10 +100,10 @@ def card(kind):
         shadowed((540, 610), 'Title Song', en('Medium', 46), (225, 215, 200, 255))
     else:
         shadowed((540, 430), 'ഒരു റിപ്ലൈ', ml('Bold', 140), (250, 236, 210, 255))
-        shadowed((540, 570), 'എപ്പിസോഡ് 1', ml('Regular', 60), (235, 225, 210, 255))
-        shadowed((540, 650), 'January 1 · 9 PM', en('SemiBold', 48), (245, 205, 140, 255))
-        shadowed((540, 1660), 'Story by Jerin Joseph Sebastian', en('Regular', 36), (230, 224, 212, 255))
-        shadowed((540, 1714), 'Created with Claude AI & vidIQ', en('Regular', 30), (200, 194, 182, 255))
+        shadowed((540, 570), os.environ.get('END_L2', 'എപ്പിസോഡ് 1'), ml('Regular', 60), (235, 225, 210, 255))
+        shadowed((540, 650), os.environ.get('END_L3', 'December 9 · 9 PM'), (ml('Regular', 48) if os.environ.get('END_L3_ML') else en('SemiBold', 48)), (245, 205, 140, 255))
+        shadowed((540, 1660), 'Animation & Sound by Claude · vidIQ · ElevenLabs', en('Regular', 32), (230, 224, 212, 255))
+        shadowed((540, 1714), 'Kili Poyi Productions  ·  @kili_poyi_ai', en('Regular', 28), (200, 194, 182, 255))
     return np.asarray(im, np.float32) / 255
 
 

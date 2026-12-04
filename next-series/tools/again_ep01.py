@@ -185,7 +185,7 @@ def card(kind):
         items = [((540, 330), 'AGAIN', font('Bold', 210), CREAM), ((540, 490), 'വീണ്ടും', mlfont('Bold', 70), GOLD),
                  ((540, 1430), 'എപ്പിസോഡ് 1  ', mlfont('Bold', 54), (240, 234, 222)), ((540, 1530), 'പന്ത്', mlfont('Bold', 90), CREAM),
                  ((540, 1660), 'തുടരും…', mlfont('Bold', 56), GOLD),
-                 ((540, 1830), 'Story: Jerin Joseph Sebastian  |  @kili_poyi_ai', font('Regular', 30), (215, 210, 200))]
+                 ((540, 1830), 'Animation & Sound by Claude · vidIQ · ElevenLabs  |  @kili_poyi_ai', font('Regular', 28), (215, 210, 200))]
     for xy, t, f, c in items: sd.text((xy[0] + 4, xy[1] + 6), t, font=f, fill=(0, 0, 0, 220), anchor='mm')
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(im)
     for xy, t, f, c in items:

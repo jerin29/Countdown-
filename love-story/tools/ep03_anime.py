@@ -88,8 +88,8 @@ def endcard_ui(stage):
     d.text((540, 1080), 'എപ്പിസോഡ് 3', font=mlfont('Regular', 56), fill=(200, 190, 175, 255), anchor='mm')
     d.text((540, 1170), 'കൊളാബ് പേജ്', font=mlfont('Bold', 64), fill=(235, 205, 160, 255), anchor='mm')
     if stage:
-        d.text((540, 1460), 'Story by Jerin Joseph Sebastian', font=font('Regular', 38), fill=(220, 214, 200, 255), anchor='mm')
-        d.text((540, 1520), 'Created with Claude AI & vidIQ', font=font('Regular', 32), fill=(160, 154, 140, 255), anchor='mm')
+        d.text((540, 1460), 'Animation & Sound by Claude · vidIQ · ElevenLabs', font=font('Regular', 34), fill=(220, 214, 200, 255), anchor='mm')
+        d.text((540, 1520), 'Kili Poyi Productions  ·  @kili_poyi_ai', font=font('Regular', 30), fill=(160, 154, 140, 255), anchor='mm')
     return im
 
 
