@@ -92,7 +92,7 @@ def make(name='CAMERA_OFF_cover'):
              ((W / 2, 196), 'presents', E.font('Regular', 30), AMBER),
              ((W / 2, 1450), 'CAMERA', E.font('Bold', 175), CREAM),
              ((W / 2, 1600), 'OFF', E.font('Bold', 190), RED),
-             ((W / 2, 1720), 'ഓരോ കോളിനും പിന്നിൽ ഒരു കഥയുണ്ട്.', E.mlfont('Bold', 44), (236, 228, 220)),
+             ((W / 2, 1720), 'Behind every call, there is a story.', E.font('SemiBold', 44), (236, 228, 220)),
              ((W / 2, 1855), 'Animation & Sound by Claude  ·  vidIQ  ·  ElevenLabs', E.font('Regular', 28), (200, 194, 206))]
     for xy, t, f, c in items: td.text((xy[0] + 4, xy[1] + 6), t, font=f, fill=(0, 0, 0, 240), anchor='mm')
     base.alpha_composite(tsh.filter(ImageFilter.GaussianBlur(9))); d = ImageDraw.Draw(base)
