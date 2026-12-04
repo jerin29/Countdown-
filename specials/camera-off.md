@@ -6,15 +6,18 @@ Off-screen caller only asks: "എന്തിനാ ഇവിടെ വന്ന
 
 Alt names: മറുതലയ്ക്കൽ, PRIVATE CALL, ഒരു കോൾ അകലെ, 9 PM CALL, MUTE, UNSEEN.
 
-## Season 1 (teaser + 8 eps, 60-75 s each, Mon/Wed/Fri 9 PM, Feb-Mar)
+## Season 1 (teaser + 10 eps, 60-75 s each, Mon/Wed/Fri 9 PM, Feb-Mar)
+Three reasons: money, betrayal, loneliness.
 0. Teaser (20 s)
 1. ചിലവ് — husband gives no money
 2. ഫീസ് — college student (20+), fees
 3-4. ചേച്ചിക്ക് പകരം 1/2 — married to sister's groom, compared to sister
-5. വിധവ — widow, two kids
-6. രണ്ടാമത്തവൾ — husband's affair
-7. മറുതലയ്ക്കൽ — the caller's side
-8. CAMERA ON — finale, hope
+5. വാക്ക് — unmarried; married local "respected man" promised, used, left (never shown as a politician / no title)
+6. വിധവ — widow, two kids
+7. രണ്ടാമത്തവൾ — husband's affair
+8. ആരുമില്ല — not for money; loneliness, just wants someone to listen
+9. മറുതലയ്ക്കൽ — the caller's side (he is lonely too)
+10. CAMERA ON — finale, hope
 
 ## Hard rules
 - All characters adults (19+). No minors, ever.
