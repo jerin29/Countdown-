@@ -32,3 +32,7 @@ Three reasons: money, betrayal, loneliness.
 
 Main poster: cover/CAMERA_OFF_main_poster.jpg ("The Mother", art/camera_off_mother.jpg). "The Reflection" poster for teaser or Ep 1.
 Status: waiting for the user's written stories.
+
+## Title song (FINAL, creator approved 4 Dec)
+"ആരാരോ": lullaby + spoken confession. File: specials/song/lullaby/CAMERA_OFF_lullaby_master.mp3 (2:30). Details in specials/song/lullaby/README.md.
+Earlier versions v1-v9 and the singer pack are kept for reference only.
