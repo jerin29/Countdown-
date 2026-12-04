@@ -114,16 +114,16 @@ def card(kind):
         items = [((540, 300), '53 CAMERAS.', font('Bold', 72), CREAM), ((540, 390), '1 POROTTA.', font('Bold', 72), ORANGE)]
     elif kind == 'title':
         items = [((540, 760), 'POROTTA', font('Bold', 170), CREAM), ((540, 900), 'HEIST', font('Bold', 170), ORANGE),
-                 ((540, 1040), 'PART 1', font('Bold', 56), (235, 228, 214)), ((540, 1130), 'പ്ലാൻ', mlfont('Bold', 96), YEL)]
+                 ((540, 1040), 'PART 1', font('Bold', 56), (235, 228, 214)), ((540, 1130), 'THE PLAN', font('Bold', 96), YEL)]
     elif kind == 'before':
         items = [((540, 960), 'ഒരു ദിവസം മുമ്പ്', mlfont('Bold', 76), CREAM)]
     elif kind == 'bell':
         items = [((540, 880), '4:30 PM', font('Bold', 170), CREAM), ((540, 1040), 'ബാസ്കറ്റ്ബോൾ കോർട്ട്', mlfont('Bold', 58), YEL)]
     else:
         items = [((540, 700), 'POROTTA', font('Bold', 150), CREAM), ((540, 830), 'HEIST', font('Bold', 150), ORANGE),
-                 ((540, 1100), 'PART 2', font('Bold', 60), (240, 234, 222)), ((540, 1200), 'മിഷൻ', mlfont('Bold', 96), YEL),
+                 ((540, 1100), 'PART 2', font('Bold', 60), (240, 234, 222)), ((540, 1200), 'THE MISSION', font('Bold', 96), YEL),
                  ((540, 1330), 'തുടരും…', mlfont('Bold', 56), CREAM),
-                 ((540, 1830), 'Story: Jerin Joseph Sebastian  |  @kili_poyi_ai', font('Regular', 30), (215, 210, 200))]
+                 ((540, 1830), 'Animation & Sound: Claude · vidIQ · ElevenLabs  |  @kili_poyi_ai', font('Regular', 28), (215, 210, 200))]
     for xy, t, f, c in items: sd.text((xy[0] + 4, xy[1] + 6), t, font=f, fill=(0, 0, 0, 220), anchor='mm')
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(im)
     for xy, t, f, c in items:

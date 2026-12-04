@@ -112,7 +112,7 @@ def card(kind):
                          ((540, 760), 'TITLE SONG', 60, (240, 234, 222))])
     return shadowed([((540, 700), 'POROTTA', 160, CREAM), ((540, 840), 'HEIST', 160, ORANGE),
                      ((540, 1010), 'Watch Part 1 · 2 · 3 on our profile', 44, (240, 234, 222)),
-                     ((540, 1830), 'Story: Jerin Joseph Sebastian  |  @kili_poyi_ai', 30, (215, 210, 200))],
+                     ((540, 1830), 'Animation & Sound: Claude · vidIQ · ElevenLabs  |  @kili_poyi_ai', 28, (215, 210, 200))],
                     lambda d: d.rectangle([380, 915, 700, 921], fill=RED + (255,)))
 
 

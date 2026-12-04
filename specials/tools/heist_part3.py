@@ -125,7 +125,7 @@ def shadowed(items, extra=None):
 def card(kind):
     if kind == 'title':
         return shadowed([((540, 760), 'POROTTA', 170, CREAM), ((540, 900), 'HEIST', 170, ORANGE),
-                         ((540, 1040), 'PART 3', 56, (235, 228, 214)), ((540, 1140), 'പിടി', 100, YEL)],
+                         ((540, 1040), 'PART 3', 56, (235, 228, 214)), ((540, 1140), 'CAUGHT', 100, YEL)],
                         lambda d: d.rectangle([400, 975, 680, 980], fill=RED + (255,)))
     if kind == 'thomas':
         return shadowed([((540, 300), 'Fr. Thomas', 84, CREAM), ((540, 385), 'MAIN WARDEN', 46, YEL)])
@@ -136,7 +136,7 @@ def card(kind):
                         lambda d: d.rectangle([380, 1060, 700, 1066], fill=RED + (255,)))
     return shadowed([((540, 560), 'നിങ്ങളുടെ ഹോസ്റ്റൽ / സ്കൂൾ /', 52, CREAM),                      ((540, 760), 'അടുത്ത സീരീസ്', 64, YEL), ((540, 850), 'നിങ്ങളുടെ കഥയാകാം', 64, YEL),
                      ((540, 1180), 'POROTTA HEIST', 70, ORANGE), ((540, 1260), 'THE END', 44, (235, 228, 214)),
-                     ((540, 1830), 'Story: Jerin Joseph Sebastian  |  @kili_poyi_ai', 30, (215, 210, 200))], dm_line)
+                     ((540, 1830), 'Animation & Sound: Claude · vidIQ · ElevenLabs  |  @kili_poyi_ai', 28, (215, 210, 200))], dm_line)
 
 
 def dm_line(d):

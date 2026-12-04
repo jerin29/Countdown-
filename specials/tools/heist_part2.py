@@ -131,7 +131,7 @@ def card(kind):
         return shadowed([((540, 300), 'കയ്യിൽ പൊറോട്ട.', 70, CREAM), ((540, 395), 'മുന്നിൽ 53 ക്യാമറ.', 70, ORANGE)])
     if kind == 'title':
         return shadowed([((540, 760), 'POROTTA', 170, CREAM), ((540, 900), 'HEIST', 170, ORANGE),
-                         ((540, 1040), 'PART 2', 56, (235, 228, 214)), ((540, 1135), 'മിഷൻ', 96, YEL)],
+                         ((540, 1040), 'PART 2', 56, (235, 228, 214)), ((540, 1135), 'THE MISSION', 96, YEL)],
                         lambda d: d.rectangle([400, 975, 680, 980], fill=RED + (255,)))
     if kind == 'left':
         return shadowed([((540, 330), 'ROUTE: LEFT', 110, YEL)],
@@ -139,9 +139,9 @@ def card(kind):
     if kind == 'done':
         return shadowed([((540, 330), 'MISSION', 130, CREAM), ((540, 470), 'COMPLETE ✓', 110, (110, 230, 120))])
     return shadowed([((540, 700), 'POROTTA', 150, CREAM), ((540, 830), 'HEIST', 150, ORANGE),
-                     ((540, 1100), 'PART 3', 60, (240, 234, 222)), ((540, 1205), 'പിടി', 100, YEL),
+                     ((540, 1100), 'PART 3', 60, (240, 234, 222)), ((540, 1205), 'CAUGHT', 100, YEL),
                      ((540, 1340), 'തുടരും…', 56, CREAM),
-                     ((540, 1830), 'Story: Jerin Joseph Sebastian  |  @kili_poyi_ai', 30, (215, 210, 200))],
+                     ((540, 1830), 'Animation & Sound: Claude · vidIQ · ElevenLabs  |  @kili_poyi_ai', 28, (215, 210, 200))],
                     lambda d: d.rectangle([400, 1000, 680, 1005], fill=RED + (255,)))
 
 
