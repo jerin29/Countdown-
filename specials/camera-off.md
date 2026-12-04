@@ -30,4 +30,5 @@ Three reasons: money, betrayal, loneliness.
 - Clean covers/captions (no "sex call" wording).
 - Women are never the joke or villain.
 
+Main poster: cover/CAMERA_OFF_main_poster.jpg ("The Mother", art/camera_off_mother.jpg). "The Reflection" poster for teaser or Ep 1.
 Status: waiting for the user's written stories.
