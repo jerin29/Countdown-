@@ -34,9 +34,9 @@ Made with: animated hook (bench, 23 jersey) + animated cliffhanger (first jump s
 **Cost estimate:** ~9 images (≈110 vidIQ credits) + voices (ElevenLabs, ~400 characters) + score.
 
 ### Questions for the creator — ALL ANSWERED (27 Nov, 5 Dec)
-0. Joined in Plus One (2017), new to a Kottayam school, **stayed in the school hostel**; Plus One was the practice year.
+0. Joined in Plus One (2017), new to a Kottayam school, **stayed in the school hostel: the SAME hostel as POROTTA HEIST** (confirmed 5 Dec); Plus One was the practice year.
 1. He saw them training and just went and asked the sir. (The invented "throw" scene is removed.)
-2. **Coach (5 Dec):** ex-Army. Was in the Indian Army (he thinks the "Tiger" battalion) and played handball there, position 5. Strict on the ground: at the cool-down he scolds them raw, then cracks jokes. Real name changed on screen → **Rajan sir**. (Old placeholder "Rajan sir" dropped: Mathew is the real best friend's name.)
+2. **Coach (5 Dec):** ex-Army. Was in the Indian Army (he thinks the "Tiger" battalion) and was a **handball player in the Army team, position 5** (confirmed 5 Dec). Strict on the ground: at the cool-down he scolds them raw, then cracks jokes. Real name changed on screen → **Rajan sir**. (Old placeholder "Rajan sir" dropped: Mathew is the real best friend's name.)
 3. **Amma/Pappa (5 Dec):** no drama. When he said he wanted handball, they were fine with it: they wanted him to have some activity anyway. → Ep1's "Amma says no" scene is wrong and must change in Ep1 v2.
 4. Jersey number **23**.
 5. **Best friend (5 Dec):** his childhood friend, still his best friend today, was on the team. Screen name → **Tony**.
@@ -51,6 +51,7 @@ Made with: animated hook (bench, 23 jersey) + animated cliffhanger (first jump s
 - Optional new tag at the end: the 5:45 dash to the hostel and the 6:00 study hall bell (light comedy).
 
 ### Where the new details go
+- **Shared universe with POROTTA HEIST:** same hostel, same mess, same wardens (never villains). A quiet cameo or two: the 5:45 dash passes the mess where the porotta boys are plotting; a waste-bag joke in passing. Never needed to follow the story.
 - **Rajan sir's cool-down** (scold, then joke): a recurring beat in Ep2 and later. Ex-Army backstory explains the discipline, and connects to Aadhi's own Army dream in Ep5.
 - **Tony**: with him from Ep2 (5 rounds together, the hostel dash, the study-hall bell).
 - **Appu in the pond**: the light moment in Ep2, before the falls start.
