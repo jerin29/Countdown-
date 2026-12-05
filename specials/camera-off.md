@@ -31,7 +31,7 @@ Three reasons: money, betrayal, loneliness.
 - Women are never the joke or villain.
 
 Main poster: cover/CAMERA_OFF_main_poster.jpg ("The Mother", art/camera_off_mother.jpg). "The Reflection" poster for teaser or Ep 1.
-Status: waiting for the user's written stories.
+Status: Ep 1 script drafted 5 Dec (specials/camera-off-ep01.md), waiting for approval. Other episodes waiting for the user's stories.
 
 ## Title song (FINAL, creator approved 4 Dec)
 "ആരാരോ": lullaby + spoken confession. File: specials/song/lullaby/CAMERA_OFF_lullaby_master.mp3 (2:30). Details in specials/song/lullaby/README.md.
