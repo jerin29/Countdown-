@@ -30,6 +30,7 @@ COVERS_ML = {
 # English covers (creator's choice, 3 Dec): same pictures, English text
 COVERS = {
     'song': ('manjusha_sunrise', .45, 'TITLE SONG', 'One Reply', 'Someone who waited for one reply'),
+    'teaser': ('aadhi_wonder', .42, 'NEW SERIES', 'One Reply', 'Song Dec 8 · Episode 1 Dec 9 · 9 PM'),
     'ep01': ('aadhi_214am', .5, 'EPISODE 1', '2:14 AM', 'A sleepless night… and one reel'),
     'ep02': ('e2_busstop', .5, 'EPISODE 2', 'The Wall', "My messages don't reach her"),
     'ep03': ('e3_buzz', .55, 'EPISODE 3', 'Collab Page', 'Finally… I sent that message'),
@@ -86,7 +87,7 @@ def make(key):
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh)
     tf = fit(d, title, tf_for(title, 'Bold'), 150, W - 120)
     series = 'ONE REPLY' if is_en(title) else 'ഒരു റിപ്ലൈ'
-    items = [((W / 2, 1180), series if key != 'song' else '', tf_for(series, 'Bold')(64), GOLD),
+    items = [((W / 2, 1180), series if key not in ('song', 'teaser') else '', tf_for(series, 'Bold')(64), GOLD),
              ((W / 2, 1360), title, tf, CREAM),
              ((W / 2, 1530), hook, fit(d, hook, tf_for(hook, 'Regular'), 50, W - 120), (225, 220, 210))]
     for xy, t, f, c in items:
@@ -95,7 +96,7 @@ def make(key):
     d = ImageDraw.Draw(base)
     for xy, t, f, c in items:
         if t: d.text(xy, t, font=f, fill=c + (255,), anchor='mm')
-    E.heart(d, W / 2, 1260 if key != 'song' else 1250, 22, fill=(237, 120, 140, 255), outline=(237, 120, 140, 255), w=2)
+    E.heart(d, W / 2, 1260 if key not in ('song', 'teaser') else 1250, 22, fill=(237, 120, 140, 255), outline=(237, 120, 140, 255), w=2)
     os.makedirs(OUT, exist_ok=True)
     p = f'{OUT}/ONE_REPLY_cover_{key}.jpg'
     base.convert('RGB').save(p, quality=93); print(p)
