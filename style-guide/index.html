@@ -1,0 +1,209 @@
+<title>Kili Poyi Style Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an animation studio's production bible, used by whoever makes the next episode
+   IDEA a model sheet pinned on a studio wall: frames, colour chips, character turn notes
+   PICTURE full-width film strip, one frame per series with its colour chips under it
+   COLOUR white ground, near-black ink, parrot green (kili) as the house accent; each series carries its own chips
+   TYPE Anek Malayalam (reads both scripts) for everything
+   LAYOUT title + summary on one row, strip beneath; then series cards, cast, rules */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1412);--ink:light-dark(#141815,#e9eee9);--mute:light-dark(#5b645e,#9aa59d);--line:light-dark(#dfe4e0,#26302b);--kili:light-dark(#11804a,#3ccf82);--card:light-dark(#f4f7f5,#161d19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Anek Malayalam",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.01em;margin:0 0 6px;font-weight:800}
+h3{font-size:20px;margin:0;font-weight:800;line-height:1.15}
+p{margin:.4em 0}
+.lead{color:var(--mute);max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.top .sum{border-left:3px solid var(--kili);padding-left:14px}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.fr img{width:100%;aspect-ratio:9/14;object-fit:cover;display:block;border-radius:6px}
+.fr b{display:block;margin-top:8px;font-size:15px}
+.fr span{color:var(--mute);font-size:14px}
+.chips{display:flex;gap:4px;margin-top:6px}
+.chips i{flex:1;height:14px;border-radius:3px}
+.series{display:grid;gap:18px}
+.s{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.s .imgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.s .imgs img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:5px;display:block}
+.s .imgs img:only-child{grid-column:1/-1;aspect-ratio:9/12}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.sw div{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.sw div i{width:26px;height:26px;border-radius:5px;border:1px solid var(--line)}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:8px 0}
+dt{color:var(--mute);font-size:14px;padding-top:2px}dd{margin:0}
+.prompt{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.45;margin-top:10px;overflow-wrap:anywhere}
+.prompt button{float:right;margin:0 0 6px 10px;font:600 13px "Anek Malayalam",sans-serif;background:var(--kili);color:#fff;border:0;border-radius:6px;padding:5px 10px;min-height:32px;cursor:pointer}
+.prompt button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.c{border-top:3px solid var(--kili);padding-top:10px}
+.c p{font-size:15px}
+.c .who{color:var(--mute);font-size:14px}
+.flag{background:light-dark(#fff4d6,#2b2410);border:1px solid light-dark(#efd48a,#5a4a1c);border-radius:8px;padding:12px 14px;margin-top:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+ul{padding-left:1.2em;margin:.4em 0}li{margin:.25em 0}
+.safe{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;align-items:start}
+.phone{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#0f2c43}
+.phone img{width:100%;height:100%;object-fit:cover;opacity:.75;display:block}
+.phone .z{position:absolute;left:0;right:0;font-size:11px;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2}
+.sting{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.sting div{flex:1 1 9em;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:14px}
+.sting b{display:block;font-size:13px;color:var(--kili)}
+.check li{list-style:none;margin-left:-1.2em;padding-left:1.6em;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:.35em;width:13px;height:13px;border:2px solid var(--kili);border-radius:3px}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.top,.two{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.fr span{display:none}}
+@media(max-width:640px){.s{grid-template-columns:minmax(0,1fr)}.s .imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.s .imgs img:only-child{grid-column:auto;aspect-ratio:9/14}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}.safe{grid-template-columns:minmax(0,140px) minmax(0,1fr)}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div><h1>Kili Poyi Style Guide</h1><p class="lead">One universe, one anime hand, one colour signature per series. Every new episode follows this page.</p></div>
+    <div class="sum"><p><b>The rule in one line:</b> same faces, same house look, and you can tell which series it is from the colour alone, before anyone speaks.</p><p class="note">Made 5 Dec 2026 from the art already used in each series.</p></div>
+  </div>
+  <div class="strip" id="strip"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>The house look</h2>
+  <p class="lead">Every anime series (ONE REPLY, POROTTA HEIST, AGAIN, CAMERA OFF, NOT ON CCTV) starts its picture prompt with this block, then adds its series line below.</p>
+  <div class="prompt" id="base"><button data-copy="base">Copy</button><b>Base prompt.</b> <span>2D anime illustration, hand-painted cel shading, clean confident line art, soft painterly background, Kerala setting with coconut palms, tiled roofs and monsoon light, Malayali characters with warm brown skin and expressive eyes, cinematic lighting, vertical 9:16 composition, subject in the middle third</span><br><b>Avoid.</b> <span>any text, readable signs, logos, school or place names, famous anime character designs or costumes, photoreal faces, 3D render look, extra fingers</span></div>
+  <div class="two" style="margin-top:18px">
+    <div><h3>Do</h3><ul>
+      <li>Kerala details in every frame: tea glasses, steel plates, mundu, keypad phones in 2017 stories, rain on tiles.</li>
+      <li>One light source you can point at (phone glow, tube light, sunrise).</li>
+      <li>Faces large enough to read on a phone: at least a third of the frame in emotional beats.</li>
+      <li>Real movement in every episode: 2 to 5 animated clips at the key moments.</li>
+    </ul></div>
+    <div><h3>Don't</h3><ul>
+      <li>Copy the look of any famous anime: no headbands, ninja outfits, spiky signature hair, or known costumes.</li>
+      <li>Change a main character's face, hair or signature clothing between episodes.</li>
+      <li>Put text inside the generated picture. All words are added in the edit.</li>
+      <li>Use pure black or flat grey skies: night is deep blue, never black.</li>
+    </ul></div>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Colour signature per series</h2>
+  <p class="lead">Colour chips are taken from the frames already used. The series line goes after the base prompt.</p>
+  <div class="series" id="series"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Recurring cast</h2>
+  <p class="lead">Lock these. When generating a new picture, paste the character's line word for word and attach an earlier picture of them as the reference.</p>
+  <div class="cast" id="cast"></div>
+  <div class="flag"><b>Two things to decide</b>
+    <ul>
+      <li><b>Aadi vs Aadhi.</b> COUNTDOWN S2 has a 10-year-old boy called Aadi, and Aadhi is the hero of ONE REPLY, POROTTA HEIST and AGAIN. Viewers may think they are the same person. Keep it as is (different series, different style), or rename the COUNTDOWN boy in Season 3.</li>
+      <li><b>Tony.</b> Tony is in POROTTA HEIST, and Tony is also Aadhi's best friend in AGAIN (same hostel). If he is the same person, his face must match in both. If not, one should get a new name.</li>
+    </ul>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap two">
+  <div>
+    <h2>Frame and text</h2>
+    <div class="safe">
+      <div class="phone"><img src="img/or_aadhi.jpg" alt="Sample ONE REPLY frame with Instagram safe zones">
+        <div class="z" style="top:0;height:13%;background:rgba(17,128,74,.55)">hook text band</div>
+        <div class="z" style="bottom:0;height:20%;background:rgba(200,40,45,.55)">caption, username, music: keep clear</div>
+        <div class="z" style="right:0;top:45%;bottom:20%;left:auto;width:14%;background:rgba(200,40,45,.55)">buttons</div>
+      </div>
+      <ul>
+        <li>1080 x 1920, 24 fps, under 100 MB.</li>
+        <li>Hook line in the top band (y 160 to 440) for the first 4.5 s only.</li>
+        <li>Nothing important in the bottom fifth or the right edge: Instagram covers them.</li>
+        <li>Malayalam lines use the Malayalam font only. It has no "·" or English letters, so keep English words on their own line.</li>
+        <li>Subtitles: white on a soft dark band, max two short lines.</li>
+      </ul>
+    </div>
+  </div>
+  <div>
+    <h2>Opening sting (proposed)</h2>
+    <p>The same 1.5 seconds before every episode, so viewers know it's you before the story starts. Not built yet: it needs one picture and a sound, about 15 vidIQ credits.</p>
+    <div class="sting">
+      <div><b>0.0 s</b>Black, a soft wing flutter</div>
+      <div><b>0.4 s</b>A small green parrot flies across the frame</div>
+      <div><b>0.9 s</b>കിളി പോയി / KILI POYI PRODUCTIONS appears where it passed</div>
+      <div><b>1.5 s</b>Cut straight to the cold open</div>
+    </div>
+    <p class="note" style="margin-top:10px">End card stays as now: series title, "മുഴുവൻ കഥ പ്രൊഫൈലിൽ", next time, @kili_poyi_ai. Credit line only "Animation &amp; Sound by Claude · vidIQ · ElevenLabs".</p>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap two">
+  <div>
+    <h2>Story rules on screen</h2>
+    <ul>
+      <li>Real names are changed. No readable school, college or place names.</li>
+      <li>Pappa is shown only from behind.</li>
+      <li>Priests, wardens and coaches are never villains.</li>
+      <li>CAMERA OFF: everyone is 19 or older, nothing explicit, no app names, women are never the joke or the villain, the "member" has no title.</li>
+      <li>Original anime only. Never copy an existing show or song.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Check before posting</h2>
+    <ul class="check">
+      <li>Colour matches the series signature</li>
+      <li>Main characters look the same as last episode</li>
+      <li>No readable signs, names or logos in any frame</li>
+      <li>Hook in the first 3 seconds, top band only</li>
+      <li>Bottom fifth and right edge kept clear</li>
+      <li>At least two moving clips</li>
+      <li>Credit line is the only credit</li>
+    </ul>
+  </div>
+</div></div>
+
+<script>{
+const S=[
+ {k:'or',n:'ONE REPLY',t:'Love',img:['or_aadhi','or_manjusha','or_kiran','or_city'],
+  c:[['#08101c','night'],['#0f2c43','2 AM blue'],['#b87940','fairy-light gold'],['#e8c27a','warm glow'],['#13706f','her teal']],
+  light:'Night, 2 AM. Deep blue room, phone glow on the face, warm golden fairy lights in her world.',
+  mood:'Lonely, tender, hopeful. Rain on the window.',
+  p:'late night, deep navy blue shadows, phone screen glow lighting the face, warm golden fairy lights, gentle rain, intimate close framing'},
+ {k:'ph',n:'POROTTA HEIST',t:'Hostel comedy',img:['ph_gang','ph_mess','ph_pappa'],
+  c:[['#d58f46','amber'],['#eabe7e','turmeric light'],['#e9b43a','yellow tee'],['#865434','teak wood'],['#2f2621','shadow']],
+  light:'Warm amber evenings and tube-lit hostel corridors. Everything a little golden and greasy.',
+  mood:'Big expressions, crowd shots, heist-movie framing done the Kerala way.',
+  p:'warm amber evening light, hostel corridor and mess hall, comedic exaggerated expressions, group framing, heist planning energy, steel plates and tube lights'},
+ {k:'ag',n:'AGAIN',t:'Sports, motivation',img:['ag_ask','ag_mist','ag_dawn'],
+  c:[['#e09454','dawn orange'],['#6b97d0','mist blue'],['#394f78','early slate'],['#c8282d','jersey #23 red'],['#1b1820','night']],
+  light:'Dawn and dusk on the court. Misty blue 5:40 AM practice, orange sunsets for the big moments.',
+  mood:'Sweat, effort, quiet pride. Red jersey #23 is the only strong red on screen.',
+  p:'sunrise or sunset over a school handball court, low golden sun, morning mist, wet ground reflections, red jersey number 23, determined expression'},
+ {k:'cd',n:'COUNTDOWN',t:'Horror, own style',img:['cd_room'],
+  c:[['#0b0e13','ink'],['#25292b','fog'],['#75796e','grey-green'],['#d9a425','Arjun yellow'],['#7fa33a','Keeper green']],
+  light:'Not anime. Flat 2D painted in code, desaturated blue-grey fog, one accent colour per scene.',
+  mood:'Slow push-ins, long holds, clocks everywhere. Sick green means the Keeper is near.',
+  p:'Keep the existing flat painted pipeline (horror-series/01-series-bible.md). Do not move COUNTDOWN to anime: its different look is part of the scare.'},
+ {k:'co',n:'CAMERA OFF / NOT ON CCTV',t:'Dark drama',img:['co_cctv','co_mother'],
+  c:[['#0c0e20','night'],['#1e1d32','indigo'],['#35374e','slate'],['#d19e62','single lamp']],
+  light:'Rain-dark indigo with one small warm lamp. Faces half in shadow.',
+  mood:'Tense and private. Adults only (19+).',
+  p:'rainy night, dark indigo shadows, one small warm lamp as the only light, face half in shadow, quiet tension, adults only'}];
+const Cast=[
+ {n:'Aadhi',w:'ONE REPLY (22), POROTTA HEIST (+2), AGAIN (school)',p:'the face of the brand. Slim Malayali young man, warm brown skin, messy wavy black hair falling on the forehead, thick dark eyebrows, soft gentle eyes, small quiet smile. Grey hoodie at night (ONE REPLY); school shirt or red #23 jersey (AGAIN).'},
+ {n:'Manjusha',w:'ONE REPLY (25)',p:'long wavy black hair with jasmine, gold jhumkas, small bindi, teal kurta with gold embroidery, bright open smile.'},
+ {n:'Kiran',w:'ONE REPLY',p:'curly black hair, light moustache, blue checked shirt open over a mustard tee, black wristwatch, loud laugh.'},
+ {n:'Rajan sir',w:'AGAIN',p:'ex-Army, thick moustache, short hair, black tracksuit, whistle, straight back, hands behind his back. Strict at cool-down, then a joke. Never a villain.'},
+ {n:'Tony',w:'POROTTA HEIST, AGAIN',p:'see the note below before drawing him again.'},
+ {n:'Pappa',w:'HEIST, AGAIN',p:'only from behind. Grey hair, checked mundu, towel on the shoulder, landline or keypad phone.'}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chips=c=>'<div class="chips">'+c.map(x=>`<i style="background:${x[0]}"></i>`).join('')+'</div>';
+document.getElementById('strip').innerHTML=S.map(s=>`<div class="fr"><img src="img/${s.img[0]}.jpg" alt="${esc(s.n)} sample frame"><b>${esc(s.n)}</b><span>${esc(s.t)}</span>${chips(s.c)}</div>`).join('');
+document.getElementById('series').innerHTML=S.map(s=>`<div class="s"><div class="imgs">${s.img.slice(0,s.img.length>1?2:1).map(i=>`<img src="img/${i}.jpg" alt="${esc(s.n)} frame" loading="lazy">`).join('')}</div><div><h3>${esc(s.n)} <span class="note">${esc(s.t)}</span></h3><div class="sw">${s.c.map(x=>`<div><i style="background:${x[0]}"></i>${esc(x[1])} ${x[0]}</div>`).join('')}</div><dl><dt>Light</dt><dd>${esc(s.light)}</dd><dt>Feel</dt><dd>${esc(s.mood)}</dd></dl><div class="prompt" id="p_${s.k}"><button data-copy="p_${s.k}">Copy</button><b>${s.k==='cd'?'Note.':'Series line.'}</b> <span>${esc(s.p)}</span></div></div></div>`).join('');
+document.getElementById('cast').innerHTML=Cast.map(c=>`<div class="c"><h3>${esc(c.n)}</h3><div class="who">${esc(c.w)}</div><p>${esc(c.p)}</p></div>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const box=document.getElementById(b.dataset.copy);const t=[...box.querySelectorAll('span')].map(x=>x.textContent).join('\nAvoid: ');
+ const done=ok=>{b.textContent=ok?'Copied':'Select to copy';setTimeout(()=>b.textContent='Copy',1600)};
+ try{navigator.clipboard.writeText(t).then(()=>done(true),()=>done(false))}catch(_){done(false)}});
+}</script>
