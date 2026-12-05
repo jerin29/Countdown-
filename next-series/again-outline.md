@@ -89,6 +89,7 @@ ElevenLabs: about 5,500 characters. Now on the Creator plan (3 Dec, ~122,663 cre
 ## Story notes (27 Nov)
 - Pattern: three falls, each answered more strongly: Malappuram (cries, mirror promise), the selection told the night before (runs next morning), Army test missed by one second (doesn't break, new goals).
 - Keep lighter moments between the falls (team jokes, practice fun, a friend); ask the creator for real funny team memories.
+- (5 Dec) The real invite was for the evening practice: "നാളെ നാലു മണിക്ക് ഗ്രൗണ്ടിൽ വാ." Use it in Ep1 v2 and in the Ep8 mirror.
 - Ep1 and Ep12 must mirror each other shot for shot: the edge of the ground, the walk up, the question, "നാളെ രാവിലെ ആറു മണിക്ക് ഗ്രൗണ്ടിൽ വാ."
 - **Real college fun (creator, 27 Nov):** bunking class to roam around, going out to eat, setting up "bits" before exams, watching movies on the phone in class.
   - Ep7: quick montage between the 5 AM runs: bunking with Kiran, a movie on the phone under the desk, parotta at the thattukada.

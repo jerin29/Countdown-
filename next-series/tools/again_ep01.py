@@ -1,6 +1,6 @@
 """AGAIN (വീണ്ടും) · Episode 1 "പന്ത്" (The Ball), ~84 s, 1080x1920, 24 fps, Malayalam.
 Flash-forward on the state-match bench (animated) -> title -> 2017, new school, watching the seniors train ->
-asks Mathew sir -> Amma says no, Pappa (from behind only) stays silent -> night, handball videos -> 6 AM, seniors laugh ->
+asks the sir (Rajan sir in v2) -> Amma says no (v1; v2: parents are fine with it), Pappa (from behind only) stays silent -> night, handball videos -> 6 AM, seniors laugh ->
 first time holding the ball -> first jump shot (animated), freeze, "Again!".
 Usage: python3 again_ep01.py [--sheet t,t,...] [--out f.mp4]
 """
