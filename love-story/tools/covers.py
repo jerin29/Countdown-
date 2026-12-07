@@ -30,6 +30,7 @@ COVERS_ML = {
 # English covers (creator's choice, 3 Dec): same pictures, English text
 COVERS = {
     'song': ('manjusha_sunrise', .45, 'TITLE SONG', 'One Reply', 'Someone who waited for one reply'),
+    'chorus': ('manjusha_portrait', .45, 'SONG PREVIEW', 'One Reply', 'Full title song tomorrow · 9 PM'),
     'truestory': ('aadhi_rooftop', .5, 'A TRUE STORY', 'One Reply', '2:14 AM · one reel · one in five lakh'),
     'teaser': ('aadhi_wonder', .42, 'NEW SERIES', 'One Reply', 'Song Dec 8 · Episode 1 Dec 9 · 9 PM'),
     'ep01': ('aadhi_214am', .5, 'EPISODE 1', '2:14 AM', 'A sleepless night… and one reel'),
@@ -43,6 +44,9 @@ COVERS = {
     'ep09': ('e9_filming', .45, 'EPISODE 9', 'Out of Love', 'From 23 views to a million'),
     'ep10': ('e10_terrace', .42, 'FINALE', 'One Reply Is Enough', 'Some loves are complete with one reply'),
 }
+
+
+LOW = {'chorus'}   # covers whose picture has the face in the top band
 
 
 def is_en(t): return not any('\u0d00' <= c <= '\u0d7f' for c in t)
@@ -73,13 +77,16 @@ def make(key):
     base.alpha_composite(Image.fromarray(g, 'RGBA'))
     d = ImageDraw.Draw(base)
     ml = E.mlfont
-    # badge pill (top of the safe band)
+    # badge pill (top of the safe band); LOW covers keep the face clear by putting badge + credit in the bottom block
+    low = key in LOW
+    by = 1130 if low else 370
     bf = tf_for(badge, 'Bold')(44); bw = d.textlength(badge, font=bf) + 70
-    d.rounded_rectangle([(W - bw) / 2, 330, (W + bw) / 2, 410], 40, fill=(200, 60, 90, 235))
-    d.text((W / 2, 370), badge, font=bf, fill=(255, 255, 255, 255), anchor='mm')
-    # presenter credit under the badge
-    pr = [((W / 2, 478), 'K I L I   P O Y I   P R O D U C T I O N S', E.font('SemiBold', 30), (246, 236, 220)),
-          ((W / 2, 522), 'presents', E.font('Regular', 30), (240, 205, 150))]
+    d.rounded_rectangle([(W - bw) / 2, by - 40, (W + bw) / 2, by + 40], 40, fill=(200, 60, 90, 235))
+    d.text((W / 2, by), badge, font=bf, fill=(255, 255, 255, 255), anchor='mm')
+    # presenter credit under the badge (or under the hook line for LOW covers)
+    py = (1610, 1650) if low else (478, 522)
+    pr = [((W / 2, py[0]), 'K I L I   P O Y I   P R O D U C T I O N S', E.font('SemiBold', 30), (246, 236, 220)),
+          ((W / 2, py[1]), 'presents' if not low else '', E.font('Regular', 30), (240, 205, 150))]
     ps = Image.new('RGBA', (W, H)); pd = ImageDraw.Draw(ps)
     for xy, t, f, c in pr: pd.text((xy[0] + 2, xy[1] + 3), t, font=f, fill=(0, 0, 0, 220), anchor='mm')
     base.alpha_composite(ps.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(base)
@@ -88,16 +95,16 @@ def make(key):
     sh = Image.new('RGBA', (W, H)); sd = ImageDraw.Draw(sh)
     tf = fit(d, title, tf_for(title, 'Bold'), 150, W - 120)
     series = 'ONE REPLY' if is_en(title) else 'ഒരു റിപ്ലൈ'
-    items = [((W / 2, 1180), series if key not in ('song', 'teaser', 'truestory') else '', tf_for(series, 'Bold')(64), GOLD),
+    items = [((W / 2, 1180), series if key not in ('song', 'teaser', 'truestory', 'chorus') else '', tf_for(series, 'Bold')(64), GOLD),
              ((W / 2, 1360), title, tf, CREAM),
-             ((W / 2, 1530), hook, fit(d, hook, tf_for(hook, 'Regular'), 50, W - 120), (225, 220, 210))]
+             ((W / 2, 1520 if key in LOW else 1530), hook, fit(d, hook, tf_for(hook, 'Regular'), 50, W - 120), (225, 220, 210))]
     for xy, t, f, c in items:
         if t: sd.text((xy[0] + 3, xy[1] + 5), t, font=f, fill=(0, 0, 0, 200), anchor='mm')
     base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
     d = ImageDraw.Draw(base)
     for xy, t, f, c in items:
         if t: d.text(xy, t, font=f, fill=c + (255,), anchor='mm')
-    E.heart(d, W / 2, 1260 if key not in ('song', 'teaser', 'truestory') else 1250, 22, fill=(237, 120, 140, 255), outline=(237, 120, 140, 255), w=2)
+    E.heart(d, W / 2, 1225 if key in LOW else 1260 if key not in ('song', 'teaser', 'truestory', 'chorus') else 1250, 22, fill=(237, 120, 140, 255), outline=(237, 120, 140, 255), w=2)
     os.makedirs(OUT, exist_ok=True)
     p = f'{OUT}/ONE_REPLY_cover_{key}.jpg'
     base.convert('RGB').save(p, quality=93); print(p)
