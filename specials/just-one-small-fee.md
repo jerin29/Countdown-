@@ -112,3 +112,58 @@ About 8 images per episode, so around 40 images, plus 1–2 clips per episode. R
 ## Still needed from the creator
 - Your police complaint and the scammers' messages. I'll use them only to make the scenes feel right, and every name, number and amount format will be changed on screen.
 - Your OK on the name changes (Nidhin, FASTRIX, SI Reshma) and the title.
+
+---
+
+## Title song: "ഒരു ചെറിയ ഫീസ്" (11 Dec)
+
+Dark Malayalam thriller anthem: half-time trap + 808 + chenda, male lead, gang-vocal chorus hook. ~2:30.
+The revenge is the hero's resolve; the law does the locking (bridge). Last line is the shareable warning.
+
+```
+[Intro]
+ലോൺ റെഡിയാണ്… ഒരു ചെറിയ ഫീസ് മാത്രം
+
+[Verse 1]
+ഒരു ആഡ് വന്നു, രാത്രി സ്ക്രീനിൽ
+ലോൺ റെഡിയെന്ന് ചിരിച്ചൊരു ശബ്ദം
+രണ്ടായിരം ചോദിച്ചു, ഞാൻ കൊടുത്തു
+പത്തായിരം വീണ്ടും, ഞാൻ വിശ്വസിച്ചു
+
+[Pre-Chorus]
+ഫോൺ ഓഫാക്കി നിങ്ങൾ മാഞ്ഞു
+എന്റെ ഉറക്കം കൂടെ കൊണ്ടുപോയി
+
+[Chorus]
+ഒരു ചെറിയ ഫീസ്… ഒരു ചെറിയ ഫീസ്
+നിങ്ങൾ എടുത്തത് എന്റെ ഉറക്കം
+ഒരു ചെറിയ ഫീസ്… ഒരു ചെറിയ ഫീസ്
+ഇനി എണ്ണിക്കോ, ഞാൻ വരുന്നു
+
+[Verse 2]
+ആരും ഇല്ല, ആരും കേട്ടില്ല
+നിന്റെ തെറ്റെന്ന് എല്ലാരും പറഞ്ഞു
+ഇരുട്ടിൽ ഇരുന്നു ഞാൻ പഠിച്ചു
+ഓരോ നമ്പറും ഓരോ വഴിയും
+
+[Pre-Chorus 2]
+നിങ്ങൾ എന്റെ ഡീറ്റെയിൽസ് എടുത്തു
+ഇപ്പോ ഞാൻ നിങ്ങളുടേത് എടുത്തു
+
+[Chorus]
+
+[Bridge]
+പണമല്ല, പകയുമല്ല
+ഇനിയൊരാളും വീഴരുത്
+ഞാൻ കണ്ടുപിടിച്ചു, നിയമം പൂട്ടി
+നാളെ രാവിലെ, നിങ്ങളുടെ വാതിൽക്കൽ
+
+[Final Chorus]
+ഒരു ചെറിയ ഫീസ്… ഒരു ചെറിയ ഫീസ്
+ഇനി നിങ്ങളുടെ ഊഴം
+ഒരു ചെറിയ ഫീസ്… ഒരു ചെറിയ ഫീസ്
+ഫീസ് ചോദിച്ചാൽ, അത് ചതിയാണ്
+(ഫീസ് ചോദിച്ചാൽ, അത് ചതിയാണ്)
+```
+
+BGM theme: 90 s instrumental: clock tick + rain → sub pulse → glitch/ping rhythm → chenda build → hybrid trap-orchestral drop → drone.
