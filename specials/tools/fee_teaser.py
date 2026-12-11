@@ -21,6 +21,9 @@ LINES = [  # (start, end, main, echo)
     (DROP + 3 * BAR2, 20.3, 'ഇനി ആരും വീഴല്ലേ', None),
 ]
 TITLE_AT = 20.0
+NOLYRICS = '--nolyrics' in sys.argv
+if NOLYRICS:
+    LINES = []
 
 # sources
 cap = cv2.VideoCapture(f'{R}/clips/fee_firstlook_raw.mp4')
@@ -110,7 +113,7 @@ if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == '--sheet':
         ts = [2, 7.9, 9, 12, 16, 19, 22.5]
         Image.fromarray(np.hstack([cv2.resize(frame(t), (270, 480)) for t in ts])).save(sys.argv[2]); sys.exit()
-    out = f'{R}/clips/JUST_ONE_SMALL_FEE_teaser.mp4'
+    out = f'{R}/clips/JUST_ONE_SMALL_FEE_teaser' + ('_nolyrics' if NOLYRICS else '') + '.mp4'
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
                           '-i', '-', '-i', AUD, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium',
                           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-af', 'afade=out:st=22.2:d=1.5', '-t', str(DUR),
