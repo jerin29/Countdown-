@@ -115,7 +115,7 @@ About 8 images per episode, so around 40 images, plus 1–2 clips per episode. R
 
 ---
 
-## Title song v2: "ഒരു ചെറിയ ഫീസ്" (11 Dec, current)
+## Title song v2: "ഒരു ചെറിയ ഫീസ്" (11 Dec, LOCKED: approved by creator)
 
 The creator rejected v1 lyrics ("ഒരു രസമില്ല"). v2 is simpler and never names amounts; the cheat is felt, not explained.
 Darker prompt: minor synth riff, distorted 808, chenda, gang-vocal echoes "(ഫീസ്!) (ചതി!)". 1:59.
