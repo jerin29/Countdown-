@@ -1,10 +1,13 @@
-# PROCESSING FEE (working title): series outline + scripts, draft for approval
+# JUST ONE SMALL FEE (ഒരു ചെറിയ ഫീസ്): series outline + scripts, draft for approval
+
+**Title locked 11 Dec:** JUST ONE SMALL FEE (Malayalam: ഒരു ചെറിയ ഫീസ്). Covers and first look use English text.
+Tagline: "The loan is ready… just one small fee." (ലോൺ റെഡിയാണ്… ഒരു ചെറിയ ഫീസ് മാത്രം.)
 
 Malayalam anime thriller · vertical 9:16 · 5 episodes × about 80 s.
 Based on the creator's own story (11 Dec). **Ep 1–3 happened. Ep 4–5 are the ending that should have happened.**
 Caption line for every episode: "ഒരു സത്യകഥ. അവസാനം… ഞങ്ങൾ എഴുതിയത്."
 
-Alt titles: ലോൺ റെഡി · 24 മണിക്കൂർ · ഒരു ചെറിയ ഫീസ് · LOCKED
+Alt titles (not used): ലോൺ റെഡി · 24 മണിക്കൂർ · PROCESSING FEE · കെണി · LOCKED
 
 ## Rules for this series
 - **Everything identifying is changed.** Nothing from the real case appears on screen:
