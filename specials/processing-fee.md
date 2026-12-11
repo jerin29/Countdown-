@@ -72,18 +72,22 @@ Alt titles: ലോൺ റെഡി · 24 മണിക്കൂർ · ഒരു �
 | 0:56 | He opens his laptop and the green light falls on his face | NIDHIN: "അവർ എന്റെ ഡീറ്റെയിൽസ് എല്ലാം എടുത്തു." *(They took all my details.)* |
 | 1:06 | **CLIFF:** he stares at the old chat | "പക്ഷേ… അവരും കുറേ ഡീറ്റെയിൽസ് എനിക്ക് തന്നിട്ടുണ്ട്." *(But… they gave me a lot of details too.)* |
 
-## Episode 4 · തുമ്പ് (The Trail)
-**Hook (0:00):** a wall covered in printouts and red string: the letter, receipts, voice notes. A pin goes into a map.
+## Episode 4 · തുമ്പ് (The Trail), Option B: the hacker moment
+**Hook (0:00):** black screen, one green line typing fast. A map zooms through clouds. Then: "TARGET LOCATED". Cut. VO: "ഇത്തവണ… കെണി എന്റേതായിരുന്നു." *(This time… the trap was mine.)*
 | Time | Picture | Voice / sound |
 |---|---|---|
-| 0:03 | He lays out everything they sent: letter, receipts, voice notes, the website | NIDHIN (VO): "തട്ടിപ്പുകാർ ഒരു കാര്യം മറക്കും: ഓരോ മെസ്സേജും ഒരു തെളിവാണ്." *(Scammers forget one thing: every message is evidence.)* |
-| 0:14 | The approval letter next to letters from the comment-section victims: the same "signature", the same spelling mistake | "നാൽപത് പേർക്ക് ഒരേ ലെറ്റർ. ഒരേ തെറ്റ്." *(Forty people, the same letter. The same mistake.)* |
-| 0:24 | A phone call to a tech-park reception (no readable sign) | RECEPTION: "FASTRIX? അങ്ങനെ ഒരു കമ്പനി ഇവിടെ ഇല്ല സാർ." *(No such company here, sir.)* |
-| 0:32 | Back at the Cyber Police. RESHMA flips through his file | RESHMA: "Guesswork വേണ്ട. തെളിവ് കൊണ്ടുവാ. നിയമപ്രകാരം." *(No guesswork. Bring proof. Legally.)* |
-| 0:42 | Plan: Sanju poses as a "new customer". Nidhin coaches him, with Reshma's team listening | SANJU (nervous): "ഹലോ സാർ… ലോൺ വേണമായിരുന്നു." |
-| 0:52 | The scammers send a new account and a new number. Nidhin's screen: blurred lines join the old and new accounts | NIDHIN: "അക്കൗണ്ട് മാറിയാലും… പൈസ പോകുന്ന വഴി ഒന്നാണ്." *(Accounts change… but the money takes the same road.)* |
-| 1:04 | Reshma's team follows the money trail officially. A map: not Bengaluru, a rented flat in a nearby town | — |
-| 1:12 | **CLIFF:** Reshma puts on her cap | RESHMA: "നാളെ രാവിലെ." *(Tomorrow morning.)* |
+| 0:04 | His wall: the letter, receipts, voice notes, all tied with red string | NIDHIN (VO): "അവർ ചെയ്തത് ഒന്ന് മാത്രം: പേടിയും ആശയും വിറ്റു." *(They sold one thing: fear and hope.)* |
+| 0:12 | The same letter from 40 comment-section victims: same "signature", same spelling mistake. A call to a tech-park reception (no readable sign): "FASTRIX? അങ്ങനെ ഒരു കമ്പനി ഇവിടെ ഇല്ല സാർ." | "നാൽപത് പേർ. ഒരേ ലെറ്റർ. ഓഫീസ് ഇല്ല." *(Forty people. One letter. No office.)* |
+| 0:22 | Cyber Police. RESHMA reads his file | RESHMA: "നല്ല ഹോംവർക്ക്. പക്ഷേ ഇവർ എവിടെയാണെന്ന് അറിയാതെ ഒന്നും ചെയ്യാൻ പറ്റില്ല." *(Good homework. But we can't move without knowing where they are.)* |
+| 0:30 | Night. Nidhin opens the old chat with a new number, as a "new customer" | NIDHIN (typing, sweet): "Sir, payment done. Receipt link അയക്കുന്നു 🙏" |
+| 0:38 | **The trap.** A green "receipt" link flies across the chat. Three dots… "Rahul is typing…" Silence. | Heartbeat. Clock. |
+| 0:44 | The link opens on *their* side. Nidhin's screen lights up in fast blurred panels: three phones, a router, a map dropping through the clouds onto one building | Music hits |
+| 0:52 | A frozen frame from their own front camera: three young men in a cramped rented flat, mid-call, laughing | NIDHIN (quiet, cold): "നിങ്ങൾ എന്റെ ഡീറ്റെയിൽസ് എടുത്തു. ഇപ്പോ ഞാൻ നിങ്ങളുടേത് എടുത്തു." *(You took my details. Now I've taken yours.)* |
+| 1:00 | The map label: not Bengaluru, a nearby town. He saves everything, burns it to a pen drive and runs out into the rain | — |
+| 1:06 | Reshma's desk. He puts the pen drive down. She looks at the screen, then at him | RESHMA: "നീ ഇത് ഞങ്ങൾക്ക് തന്നത് നന്നായി. ബാക്കി ഞങ്ങൾ നോക്കാം." *(Good that you brought this to us. We'll take it from here.)* |
+| 1:14 | **CLIFF:** Reshma puts on her cap | RESHMA: "നാളെ രാവിലെ." *(Tomorrow morning.)* |
+
+Note: every hacking screen is cinematic only. Fast, blurred panels, a map zoom and a frozen camera frame, with no readable code, commands, tool names or steps. Nidhin never touches their money or accounts. He hands everything to the police.
 
 ## Episode 5 · LOCKED (Finale)
 **Hook (0:00):** dawn. A door bursts open. The green glow of 20 phones on a table goes dark one by one.
@@ -91,7 +95,7 @@ Alt titles: ലോൺ റെഡി · 24 മണിക്കൂർ · ഒരു �
 |---|---|---|
 | 0:03 | The raid: Cyber Police enter a flat full of phones, SIM packets and printed "approval letters". The three "managers" are ordinary young men, caught mid-call | RESHMA: "Processing fee വേണോ സാർ?" *(Need a processing fee, sir?)* |
 | 0:14 | One scammer's phone still rings: another victim calling. Reshma answers | RESHMA (kind): "ചേച്ചി, ഇനി പൈസ അയക്കണ്ട. ഇത് പോലീസാണ്." *(Don't send any more money. This is the police.)* |
-| 0:24 | Station. Nidhin outside, watching through the glass | NIDHIN (VO): "ഞാൻ ആരെയും ഹാക്ക് ചെയ്ത് പൂട്ടിയില്ല. അവർ തന്ന തെളിവ് തന്നെ അവരെ പൂട്ടി." *(I didn't lock anyone up by hacking. The proof they gave me locked them up.)* |
+| 0:24 | Station. Nidhin outside, watching through the glass | NIDHIN (VO): "ഞാൻ അവരെ കണ്ടുപിടിച്ചു. പൂട്ടിയത് നിയമമാണ്." *(I found them. The law locked them up.)* |
 | 0:36 | Reshma hands him a paper: accounts frozen, part of the money to be returned | RESHMA: "എല്ലാം കിട്ടില്ല. പക്ഷേ ഇനി ആർക്കും ഇവർ ആഡ് ഇടില്ല." *(You won't get it all back. But they won't post that ad for anyone again.)* |
 | 0:48 | Home. He finally tells Amma everything. She is quiet, then holds his face | AMMA: "പൈസ പോട്ടെ. നീ തിരിച്ചു വന്നല്ലോ." *(Let the money go. You came back.)* |
 | 1:00 | Morning light. He walks past his shop; Sanju throws him a tea | SANJU: "അടുത്ത തവണ ലോൺ വേണേൽ എന്നോട് ചോദിക്ക്." *(Next time you need a loan, ask me.)* |
