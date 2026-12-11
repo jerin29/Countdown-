@@ -115,7 +115,52 @@ About 8 images per episode, so around 40 images, plus 1–2 clips per episode. R
 
 ---
 
-## Title song: "ഒരു ചെറിയ ഫീസ്" (11 Dec)
+## Title song v2: "ഒരു ചെറിയ ഫീസ്" (11 Dec, current)
+
+The creator rejected v1 lyrics ("ഒരു രസമില്ല"). v2 is simpler and never names amounts; the cheat is felt, not explained.
+Darker prompt: minor synth riff, distorted 808, chenda, gang-vocal echoes "(ഫീസ്!) (ചതി!)". 1:59.
+Measured: intro 0:00–0:15 (trailer), verse from 0:15, chorus 0:36–0:50, bridge drop 1:22, final chorus 1:43–1:58 (loudest).
+Reel hook cut: 1:35 → end (bridge build + final chorus).
+
+```
+[Intro]
+ഹലോ… സാർ… ലോൺ റെഡിയാണ്
+
+[Verse 1]
+ചിരിച്ചു വിളിച്ചു, മധുരം പറഞ്ഞു
+ഒന്നും പേടിക്കണ്ടെന്ന് പറഞ്ഞു
+ഒന്ന് വിശ്വസിച്ചു, ഞാൻ ഒന്ന് മയങ്ങി
+കണ്ണ് തുറന്നപ്പോ, ആരും ഇല്ല
+
+[Chorus]
+ഒരു ചെറിയ ഫീസ് (ഫീസ്!)
+ഒരു വലിയ ചതി (ചതി!)
+ഫോണും ഓഫ്, ആളും ഇല്ല
+ബാക്കി ഞാൻ മാത്രം
+
+[Verse 2]
+ആരോട് പറയും, ആര് കേൾക്കും
+നാണം കൊണ്ട് ഞാൻ മിണ്ടിയില്ല
+ഇരുട്ടത്തിരുന്ന് ഞാൻ തിരഞ്ഞു
+ഓരോ വഴിയും, ഓരോ പേരും
+
+[Chorus]
+
+[Bridge]
+ഇനി എന്റെ ഊഴം
+ഇനി എന്റെ ഊഴം
+ഞാൻ നിങ്ങളെ കണ്ടു
+നിങ്ങൾ എന്നെ കണ്ടില്ല
+
+[Final Chorus]
+ഒരു ചെറിയ ഫീസ് (ഫീസ്!)
+ഒരു വലിയ ചതി (ചതി!)
+ഫീസ് ചോദിച്ചാൽ, ഫോൺ കട്ട് ചെയ്യ്
+ഇനി ആരും വീഴല്ലേ
+(ഇനി ആരും വീഴല്ലേ)
+```
+
+## Title song v1 (rejected): "ഒരു ചെറിയ ഫീസ്" (11 Dec)
 
 Dark Malayalam thriller anthem: half-time trap + 808 + chenda, male lead, gang-vocal chorus hook. ~2:30.
 The revenge is the hero's resolve; the law does the locking (bridge). Last line is the shareable warning.
