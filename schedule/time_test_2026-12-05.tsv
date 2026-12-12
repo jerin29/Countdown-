@@ -1,1 +1,7 @@
 2026-12-10 18:00	b9e5589e-6c1b-4abb-8f4b-cfc502489695	ca455574-f5cc-4c3d-a949-056ff452e462	One Reply Ep2 - TIME TEST: moved 9 PM -> 6 PM IST (Metricool best time). Compare reach vs Ep1 (9 Dec 9 PM) and Ep3 (11 Dec 9 PM) at 24h/48h
+# RESULT 12 Dec 21:45 IST (Metricool, lifetime totals at check time)
+# ep	slot	age_h	reach	views	interactions	skip%	note
+# Ep1	9 PM	~72	1312	1513	41	48.2	reach ~1240 at ~24h (hook_check 10 Dec)
+# Ep2	6 PM	~51	190	209	7	64.5	still below 200 reach after 2 days
+# Ep3	9 PM	~25	419	479	7	58.7	2.2x Ep2's 2-day reach in 1 day
+# Verdict: 9 PM wins. Keep Ep4-10 at 9 PM (no schedule change). Retention metric IGRE27 returned null.
