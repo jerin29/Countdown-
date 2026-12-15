@@ -1,0 +1,155 @@
+{
+ "positive_global_styles": [
+  "1990s Malayalam film melody, classic Mollywood emotional song",
+  "Carnatic raga based melody in Sivaranjini, sad and devotional feel",
+  "female Malayali playback singer with classical training, native Malayalam pronunciation, gamakas and soft ornamentation",
+  "veena, Kerala odakuzhal bamboo flute, edakka, soft mridangam, tanpura drone, harmonium, light violin",
+  "rain ambience",
+  "melancholic, intimate, rising to hope at the end",
+  "70 BPM"
+ ],
+ "negative_global_styles": [
+  "western pop",
+  "piano ballad",
+  "EDM",
+  "rap",
+  "Bollywood",
+  "Hindi",
+  "English accent",
+  "male vocal",
+  "heavy drums",
+  "horror",
+  "acoustic guitar"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "tanpura drone",
+    "veena alapana",
+    "rain",
+    "female humming in raga"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 9000,
+   "lines": [
+    "ആ… ആ…"
+   ]
+  },
+  {
+   "section_name": "Verse 1",
+   "positive_local_styles": [
+    "voice with veena",
+    "soft edakka"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "രാവിൽ ഒരു ഫോൺ വെളിച്ചം",
+    "മുഖമില്ലാത്തൊരു ചിരിയും",
+    "ആരും കാണാ കണ്ണീരിൽ",
+    "ഞാനെൻ കഥയൊളിപ്പിച്ചു"
+   ]
+  },
+  {
+   "section_name": "Pre-Chorus",
+   "positive_local_styles": [
+    "odakuzhal flute line",
+    "mridangam enters softly"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 13000,
+   "lines": [
+    "എന്തിനിവിടെ വന്നെന്ന് ചോദിക്കല്ലേ",
+    "ഉത്തരം എൻ ജീവിതമാണ്"
+   ]
+  },
+  {
+   "section_name": "Chorus",
+   "positive_local_styles": [
+    "full veena, flute and violin",
+    "soft mridangam",
+    "emotional peak with gamakas"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ക്യാമറ ഓഫ്… ഈ രാവിൽ",
+    "കാണില്ല നീ എൻ നോവിനെ",
+    "ഓരോ കോളിനും പിന്നിൽ",
+    "ഒരു പെണ്ണിൻ കഥയുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Verse 2",
+   "positive_local_styles": [
+    "flute countermelody",
+    "edakka taps"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "പിഞ്ചു കൈയിൻ പാലിനായ്",
+    "പഠനത്തിൻ ഫീസിനായ്",
+    "തന്ന വാക്കും പോയപ്പോൾ",
+    "തനിയെ ഞാൻ ഈ വഴിയിൽ"
+   ]
+  },
+  {
+   "section_name": "Chorus 2",
+   "positive_local_styles": [
+    "full veena, flute and violin",
+    "soft mridangam"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ക്യാമറ ഓഫ്… ഈ രാവിൽ",
+    "കാണില്ല നീ എൻ നോവിനെ",
+    "ഓരോ കോളിനും പിന്നിൽ",
+    "ഒരു പെണ്ണിൻ കഥയുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "only tanpura and veena",
+    "fragile voice"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 14000,
+   "lines": [
+    "എൻ നോവു കേൾക്കാൻ ആരെങ്കിലും ഉണ്ടായിരുന്നെങ്കിൽ",
+    "ഞാനീ രാവിൽ വരില്ലായിരുന്നു"
+   ]
+  },
+  {
+   "section_name": "Final Chorus",
+   "positive_local_styles": [
+    "brighter raga feel",
+    "warm strings and flute",
+    "voice stronger",
+    "temple bell, sunrise feeling"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 24000,
+   "lines": [
+    "ക്യാമറ ഓൺ… ഒരു നാൾ",
+    "എൻ മുഖം ഞാൻ കാട്ടിടും",
+    "മോചനം… എൻ വഴിയേ",
+    "ഞാൻ തന്നെ തേടിടും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "veena alone",
+    "rain fades",
+    "humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": []
+  }
+ ]
+}

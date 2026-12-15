@@ -1,0 +1,150 @@
+{
+ "positive_global_styles": [
+  "Malayalam film song, emotional melody, Mollywood sad song",
+  "soft female Malayali playback singer with native Malayalam accent and clear diction",
+  "piano, violin strings, gentle acoustic guitar, soft tabla",
+  "rain ambience",
+  "melancholic, intimate, heartfelt, slowly rising to hope",
+  "72 BPM"
+ ],
+ "negative_global_styles": [
+  "western pop",
+  "EDM",
+  "rap",
+  "English accent",
+  "male vocal",
+  "heavy drums",
+  "horror"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "rain sounds",
+    "solo piano",
+    "female humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 9000,
+   "lines": [
+    "ആ… ആ…"
+   ]
+  },
+  {
+   "section_name": "Verse 1",
+   "positive_local_styles": [
+    "soft piano and voice",
+    "intimate"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "രാവിൽ ഒരു ഫോൺ വെളിച്ചം",
+    "മുഖമില്ലാത്തൊരു ചിരിയും",
+    "ആരും കാണാ കണ്ണീരിൽ",
+    "ഞാനെൻ കഥയൊളിപ്പിച്ചു"
+   ]
+  },
+  {
+   "section_name": "Pre-Chorus",
+   "positive_local_styles": [
+    "strings enter",
+    "building emotion"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 13000,
+   "lines": [
+    "എന്തിനിവിടെ വന്നെന്ന് ചോദിക്കല്ലേ",
+    "ഉത്തരം എൻ ജീവിതമാണ്"
+   ]
+  },
+  {
+   "section_name": "Chorus",
+   "positive_local_styles": [
+    "full strings",
+    "soft tabla",
+    "emotional peak"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ക്യാമറ ഓഫ്… ഈ രാവിൽ",
+    "കാണില്ല നീ എൻ നോവിനെ",
+    "ഓരോ കോളിനും പിന്നിൽ",
+    "ഒരു പെണ്ണിൻ കഥയുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Verse 2",
+   "positive_local_styles": [
+    "acoustic guitar",
+    "violin countermelody"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "പിഞ്ചു കൈയിൻ പാലിനായ്",
+    "പഠനത്തിൻ ഫീസിനായ്",
+    "തന്ന വാക്കും പോയപ്പോൾ",
+    "തനിയെ ഞാൻ ഈ വഴിയിൽ"
+   ]
+  },
+  {
+   "section_name": "Chorus 2",
+   "positive_local_styles": [
+    "full strings",
+    "soft tabla"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ക്യാമറ ഓഫ്… ഈ രാവിൽ",
+    "കാണില്ല നീ എൻ നോവിനെ",
+    "ഓരോ കോളിനും പിന്നിൽ",
+    "ഒരു പെണ്ണിൻ കഥയുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "almost silent",
+    "piano only",
+    "fragile voice"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 14000,
+   "lines": [
+    "എൻ നോവു കേൾക്കാൻ ആരെങ്കിലും ഉണ്ടായിരുന്നെങ്കിൽ",
+    "ഞാനീ രാവിൽ വരില്ലായിരുന്നു"
+   ]
+  },
+  {
+   "section_name": "Final Chorus",
+   "positive_local_styles": [
+    "key lift",
+    "warm hopeful strings",
+    "voice stronger",
+    "sunrise feeling"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 24000,
+   "lines": [
+    "ക്യാമറ ഓൺ… ഒരു നാൾ",
+    "എൻ മുഖം ഞാൻ കാട്ടിടും",
+    "മോചനം… എൻ വഴിയേ",
+    "ഞാൻ തന്നെ തേടിടും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "solo piano",
+    "rain fades",
+    "soft humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": []
+  }
+ ]
+}
