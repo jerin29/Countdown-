@@ -11,9 +11,9 @@ rum=nz(18,95); roar=nz(90,900,1); hiss=nz(1200,6500,1)
 am=1+.35*np.interp(t,np.arange(0,D+1,.07),rng.standard_normal(int((D+1)/.07)+1))
 cr=np.abs(nz(200,3000,1))**3; cr=cr/cr.std()*np.sign(nz(300,3000,1))
 e=E((0,0),(5.5,0),(6.0,.6),(6.8,1),(9.5,1),(11.4,.75),(15.7,.5),(16.1,.16),(20.6,.10),(24.4,.12),(24.8,0))
-mix+=rum*e*.17*am+roar*e*.075*am+cr*e*.035+hiss*e*.018
+mix+=rum*e*.045*am+cr*e*.008
 e2=E((26.1,0),(26.6,.13),(36,.11),(37.9,.11),(38.4,0))+E((48.6,0),(49,.07),(52.5,.07),(53,.09),(59,.12),(62.1,.15),(62.3,0))
-mix+=band(rum+.5*roar,20,320)*e2*.55
+mix+=band(rum+.5*roar,20,320)*e2*.15
 # lunar dust hiss (stylised)
 mix+=hiss*E((59.5,0),(61.5,.012),(62.2,.014),(63.4,0))
 # wind at pad
@@ -23,7 +23,25 @@ def at(x,a,g=1,pan=0):
 def tn(d): return np.arange(int(d*sr))/sr
 for a in(3.6,4.6,5.6):
     q=tn(.5); at((np.sin(2*np.pi*880*q)+.25*np.sin(2*np.pi*1760*q))*np.exp(-q*9)*np.minimum(1,q*300),a,.16)
+# real recordings (Mixkit, free licence); expects 48 kHz stereo WAVs dl/sfx/n<id>.wav
+def rec(i,a=0,b=None):
+    w=wave.open(f'dl/sfx/n{i}.wav'); x=np.frombuffer(w.readframes(1<<30),'<i2').reshape(-1,2).T/32768
+    return x[:,int(a*sr):None if b is None else int(b*sr)].copy()
+def put(x,a,g=1,fi=.02,fo=.3,env=None):
+    L=x.shape[1]; q=np.arange(L)/sr; x=x*np.minimum(1,q/fi)*np.clip((L/sr-q)/fo,0,1)*g; i=int(a*sr); x=x[:,:N-i]
+    if env is not None: x=x*env[i:i+x.shape[1]]
+    mix[:,i:i+x.shape[1]]+=x
+put(rec(1725),5.35,1.0,.01,1)                         # ignition flames
+put(rec(1717,13.5,26.6),5.7,1.55,.9,2.2,E((0,1),(10.5,1),(13,.8),(15.8,.6),(16.2,.2),(20,.12))) # shuttle engines
+def low(x,k): # slower, deeper by resampling
+    n=int(x.shape[1]*k); return np.stack([np.interp(np.arange(n)/k,np.arange(x.shape[1]),c) for c in x])
+far=low(rec(1718,1.5,12),1.35)
+put(far,26.1,.75,.5,2.5); put(far[:,:int(3.6*sr)],35.0,.6,1.2,.6); put(far[:,:int(4*sr)],48.6,.4,.5,.8)
+put(low(rec(1715,6.5,11.2),1.6),55.2,.38,3,.25)
+for a,g in((18,.7),(25,.8),(32,.55),(39,.4),(62.2,.6)): put(low(rec(774),1.15),a,g,.002,1)
+put(rec(1714),10.4,.3); put(low(rec(1714),1.3),20.0,.28)
 def thud(a,g=1,pan=0):
+    g*=.35
     q=tn(2.2); x=np.sin(2*np.pi*(38*q+34*(1-np.exp(-q*16))/16*2))*np.exp(-q*3.2)
     n=band(rng.standard_normal(len(q)),120,2600,1); n/=n.std(); x+=n*np.exp(-q*30)*.35
     for f,k in((412,9),(673,12),(1130,16),(1790,22)): x+=np.sin(2*np.pi*f*q+f)*np.exp(-q*k)*.09
