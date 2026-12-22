@@ -233,12 +233,12 @@ function titles(t){const u=H/1080;g2.save();g2.scale(u,u);const X=112;
  const sh=(on)=>{g2.shadowColor=on?'rgba(0,0,0,.65)':'transparent';g2.shadowBlur=on?18*u:0};
  for(const[a,b,x,y]of CAP){const e=env(a,b,t);if(e<=0)continue;g2.globalAlpha=e;const l=g2.createLinearGradient(0,780,0,1080);l.addColorStop(0,'rgba(0,0,0,0)');l.addColorStop(1,'rgba(0,0,0,.6)');g2.fillStyle=l;g2.fillRect(0,780,1920,300);sh(1);g2.fillStyle='#ff7a33';g2.fillRect(X,884,6,104*ss(a,a+.5,t));g2.textAlign='left';g2.font='700 54px M';g2.fillStyle='#fff';g2.fillText(x,X+30,932);g2.font='700 33px M';g2.fillStyle='rgba(255,255,255,.86)';g2.fillText(y,X+30,982);sh(0)}
  const big=(a,b,x,y,yy)=>{const e=env(a,b,t);if(e<=0)return;g2.globalAlpha=e;sh(1);g2.textAlign='center';g2.fillStyle='#fff';g2.font='700 132px M';g2.fillText(x,960,yy);g2.font='700 44px M';g2.fillStyle='#ffd2b0';g2.fillText(y,960,yy+78);sh(0)};
- big(.5,3.2,'ചന്ദ്രനിലേക്ക്','ഭൂമിയിൽ നിന്നൊരു ബഹിരാകാശ യാത്ര',900);big(65,70.4,'ചന്ദ്രനിൽ ഇറങ്ങി!','ദൗത്യം വിജയം',880);
+ big(.35,1.9,'ചന്ദ്രനിലേക്ക്','ഭൂമിയിൽ നിന്നൊരു ബഹിരാകാശ യാത്ര',900);big(65,70.4,'ചന്ദ്രനിൽ ഇറങ്ങി!','ദൗത്യം വിജയം',880);
  for(const[n,a]of[['3',3.6],['2',4.6],['1',5.6]])if(t>=a&&t<a+.95){const q=t-a;g2.globalAlpha=ss(0,.1,q)*(1-ss(.6,.95,q));sh(1);g2.textAlign='right';g2.fillStyle='#fff';g2.font='700 '+(300-40*q)+'px M';g2.fillText(n,1760,460);sh(0)}
  g2.restore();g2.globalAlpha=1}
 const vig=(()=>{const g=g2.createRadialGradient(W/2,H/2,H*.55,W/2,H/2,H*1.08);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.42)');return g})();
-window.DUR=71;window.shots=S.map(s=>s[0]);
-window.frame=(t)=>{const s=S.find(s=>t<s[1])||S[S.length-1];E.scale.setScalar(1);E.u.det.value=1;cam.near=.4;cam.far=22000;
+window.DUR=116;const WARP=[[0, 0], [16, 3.4], [19.6, 6.9], [24.1, 11.4], [29.6, 16], [36.4, 20.6], [40.8, 23.4], [49.6, 30.2], [54, 32], [59, 36], [69, 42.4], [80, 47.4], [88.6, 52.5], [96.8, 59.2], [101.4, 63.2], [116, 71]];const warp=o=>{for(let i=1;i<WARP.length;i++)if(o<=WARP[i][0]||i==WARP.length-1){const[a,b]=WARP[i-1],[c,d]=WARP[i];return b+(d-b)*(o-a)/(c-a)}};window.shots=S.map(s=>s[0]);
+window.frame=(o)=>{const t=Math.min(70.999,warp(o)+1e-6);const s=S.find(s=>t<s[1])||S[S.length-1];E.scale.setScalar(1);E.u.det.value=1;cam.near=.4;cam.far=22000;
  s[2](t);spStars.position.copy(cam.position);moStars.position.copy(cam.position);sky.position.copy(cam.position);
  const sm=rp.scene;bl.strength=sm===pad?.3:.26;bl.threshold=sm===pad?1.6:1.9;R.toneMappingExposure=sm===pad?.95:1.05;
  comp.render();g2.globalAlpha=1;g2.drawImage(R.domElement,0,0);g2.fillStyle=vig;g2.fillRect(0,0,W,H);titles(t);
