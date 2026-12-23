@@ -43,7 +43,12 @@ if [ -n "$LEMO_SETUP" ]; then sh "$LEMO_SETUP" && sh "$LEMO_SETUP" deps; fi
 # ClaudeAnimationBase (animation-base/): its npm packages
 (cd "$(dirname "$0")/../animation-base" && npm install --no-audit --no-fund)
 
-# Skills for HyperFrames, Remotion, onetake, earshot and gbro-collage-broll (earshot, real-sound) are committed in .claude/skills,
+# instagram-agent skills read ~/.claude/instagram (voice.md, swipe.md, log.md):
+# keep that folder in the repo so it survives new containers.
+REPO=$(cd "$(dirname "$0")/.." && pwd)
+mkdir -p ~/.claude && ln -sfn "$REPO/.claude/instagram" ~/.claude/instagram
+
+# Skills (HyperFrames, Remotion, onetake, earshot, real-sound, gbro-collage-broll, ig-*) are committed in .claude/skills,
 # so Claude Code loads them automatically from this repo.
 
 ffmpeg -version | head -1; node --version; python3 --version
