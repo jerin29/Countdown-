@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ഫിനാലെ വോട്ട് ബോട്ട് ഡിറ്റക്ടർ</title>
+<meta name="claude:search" content="A Malayalam-language demo tool that simulates reality-show finale voting with genuine voters and bot farms, then scores every account for bot signals such as shared devices, new accounts, datacenter IPs and machine-regular timing. Sliders change the bot farm size, bot sophistication and detection threshold, and the page shows raw versus cleaned vote counts, a timeline, precision and recall, and suspicious clusters. Users can also paste their own vote log CSV. A fraud-detection or anomaly-detection console on a dark plum background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@300;500;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a fraud analyst's console for a TV finale vote
+   IDEA the network's vote-integrity control room screen
+   PICTURE per-contestant vote bars, raw vs cleaned, plus a 24h vote timeline
+   COLOUR plum-black ground, white ink, dusk for genuine votes, rose for removed/bot votes
+   TYPE Anek Malayalam display + Noto Sans Malayalam text
+   LAYOUT laptop: picture left 62%, figures + controls right; phone: title, picture, controls */
+:root{color-scheme:dark;--bg:#1a0f1f;--ink:#f6eef5;--mute:#bfaec4;--panel:#241629;--line:#3d2a44;--rose:#ff8fa3;--dusk:#8f7aa8;--sky:#d9cfe6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans Malayalam","Anek Malayalam",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Anek Malayalam","Noto Sans Malayalam",sans-serif;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-weight:300;font-size:clamp(32px,4.4vw,48px)}
+h2{font-weight:500;font-size:24px;margin-bottom:12px}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.find{font-family:"Anek Malayalam",sans-serif;font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:14px 0 0;max-width:62ch}
+.find b{color:var(--rose);font-weight:700}
+.note{color:var(--mute);font-size:14px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:28px;margin-top:24px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:12px;align-items:center}
+.row .nm{font-weight:600}
+.bar{height:30px;display:flex;background:#2e1d34;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%}
+.g{background:var(--dusk)}.r{background:var(--rose)}
+.m{background:repeating-linear-gradient(135deg,var(--rose) 0 4px,transparent 4px 8px)}
+.fp{background:var(--sky)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-size:14px;color:var(--mute)}
+.num b{color:var(--ink);font-size:16px}
+.crown{color:var(--rose);font-size:13px;margin-left:4px;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);margin-top:14px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.left{display:flex;flex-direction:column}
+.fig{position:relative;min-height:220px;margin-top:22px;flex:1}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{fill:var(--mute);font-size:13px;font-family:"Noto Sans Malayalam",sans-serif;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-bottom:22px}
+.stat .big{font-size:clamp(28px,3vw,36px);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat .lb{font-size:13px;color:var(--mute)}
+.stat.hot .big{color:var(--rose)}
+.ctl{display:grid;gap:16px}
+label,.lbl{font-size:14px;color:var(--mute);display:block}
+.lv{display:flex;justify-content:space-between;gap:8px}
+.lv output{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--rose);margin:0}
+select,button,textarea{font:inherit;font-size:16px;color:var(--ink);background:#2e1d34;border:1px solid var(--line);border-radius:8px}
+select{width:100%;min-height:44px;padding:0 10px}
+button{min-height:44px;padding:0 16px;cursor:pointer}
+button:hover{border-color:var(--rose)}
+button.pri{background:var(--rose);color:#1a0f1f;border-color:var(--rose);font-weight:600}
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg label{flex:1;margin:0;text-align:center;cursor:pointer}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;padding:10px 4px;min-height:44px;font-size:14px}
+.seg input:checked+span{background:var(--rose);color:#1a0f1f;font-weight:600}
+.seg input:focus-visible+span{outline:2px solid var(--ink);outline-offset:-3px}
+.checks{display:grid;gap:2px}
+.checks label{display:flex;gap:10px;align-items:center;min-height:36px;color:var(--ink);cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--rose);flex:none}
+.checks small{color:var(--mute);margin-left:auto;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:1px solid var(--line);padding:8px 6px;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font-size:13px;overflow-wrap:anywhere}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;white-space:nowrap}
+.tag.bad{background:var(--rose);color:#1a0f1f}.tag.ok{background:#3a2a44;color:var(--sky)}
+.alt{background:#140b18}
+ul.pts{margin:0;padding-left:1.2em}
+ul.pts li{margin-bottom:8px}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+textarea{width:100%;min-height:160px;padding:10px;font:13px/1.5 ui-monospace,monospace}
+.err{color:var(--rose);font-size:14px;min-height:1.4em}
+.mode-csv .simonly{opacity:.4;pointer-events:none}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.row{grid-template-columns:4.5em minmax(0,1fr)}.row .num{grid-column:2;text-align:left;margin-top:-8px}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .35s ease}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <h1>ഫിനാലെ വോട്ട് ബോട്ട് ഡിറ്റക്ടർ</h1>
+   <div class="btns"><button id="reseed" class="simonly">പുതിയ സിമുലേഷൻ</button><button id="back" hidden>സിമുലേഷനിലേക്ക് മടങ്ങുക</button></div>
+  </div>
+  <p class="find" id="find">കണക്കാക്കുന്നു…</p>
+  <p class="note" id="src">സാങ്കൽപ്പിക വോട്ടിങ് ഡാറ്റ: 5 സാങ്കൽപ്പിക മത്സരാർത്ഥികൾ, 24 മണിക്കൂർ വോട്ടിങ്. യഥാർത്ഥ ഷോയിലെ വോട്ടുകളല്ല.</p>
+
+  <div class="grid">
+   <section class="panel left" aria-label="മത്സരാർത്ഥികളുടെ വോട്ട്">
+    <div class="rows" id="rows"></div>
+    <div class="legend">
+     <span><i class="g"></i>സ്വീകരിച്ച വോട്ട്</span>
+     <span><i class="r"></i>ഡിറ്റക്ടർ നീക്കിയ വോട്ട്</span>
+     <span id="lg-m"><i class="m"></i>പിടികിട്ടാതെ പോയ ബോട്ട് വോട്ട്</span>
+    </div>
+    <div class="fig" id="tlbox"><svg id="tl" role="img" aria-label="ഓരോ 15 മിനിറ്റിലെയും വോട്ടുകൾ"></svg></div>
+    <p class="note">ഓരോ 15 മിനിറ്റിലെയും വോട്ടുകൾ. <span id="tl-note">വെള്ള വര: യഥാർത്ഥ ബോട്ട് വോട്ടുകൾ (സിമുലേഷനിൽ മാത്രം അറിയാം).</span></p>
+   </section>
+
+   <aside class="panel">
+    <div class="stats" id="stats"></div>
+    <div class="ctl" id="ctl">
+     <div class="simonly">
+      <div class="lv"><label for="bots">ബോട്ട് അക്കൗണ്ടുകൾ</label><output id="bots-o"></output></div>
+      <input type="range" id="bots" min="0" max="8000" step="250" value="3000">
+     </div>
+     <div class="simonly">
+      <label for="target">ബോട്ടുകൾ സപ്പോർട്ട് ചെയ്യുന്നത്</label>
+      <select id="target"></select>
+     </div>
+     <div class="simonly">
+      <span class="lbl">ബോട്ടുകളുടെ മിടുക്ക്</span>
+      <div class="seg" role="radiogroup">
+       <label><input type="radio" name="mode" id="mode-naive" value="naive"><span>സാധാരണ</span></label>
+       <label><input type="radio" name="mode" id="mode-mixed" value="mixed" checked><span>മിക്സ്</span></label>
+       <label><input type="radio" name="mode" id="mode-smart" value="smart"><span>മിടുക്കർ</span></label>
+      </div>
+     </div>
+     <div>
+      <div class="lv"><label for="thr">സംശയ സ്കോർ പരിധി (threshold)</label><output id="thr-o"></output></div>
+      <input type="range" id="thr" min="10" max="90" step="5" value="30">
+     </div>
+     <div>
+      <span class="lbl">ഉപയോഗിക്കുന്ന സൂചനകൾ (signals)</span>
+      <div class="checks" id="checks"></div>
+     </div>
+    </div>
+   </aside>
+  </div>
+ </div>
+</header>
+
+<section class="band alt">
+ <div class="wrap two">
+  <div>
+   <h2>ഓരോ സൂചനയും എത്ര അക്കൗണ്ടുകളിൽ കണ്ടു</h2>
+   <div class="scroll"><table id="sigt"></table></div>
+  </div>
+  <div>
+   <h2>സംശയകരമായ ക്ലസ്റ്ററുകൾ</h2>
+   <p class="note" style="margin:-6px 0 10px">ഒരേ ഫോണോ ഒരേ IP-യോ പങ്കിടുന്ന 5-ഓ അതിലധികമോ അക്കൗണ്ടുകൾ. ഏറ്റവും വലിയ 6 ഫോൺ ക്ലസ്റ്ററും 4 IP ക്ലസ്റ്ററും.</p>
+   <div class="scroll"><table id="clt"></table></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു</h2>
+   <ul class="pts">
+    <li>ഓരോ അക്കൗണ്ടിനും മുകളിലെ സൂചനകളിൽ നിന്ന് 0–100 വരെ ഒരു സംശയ സ്കോർ കൊടുക്കുന്നു. പരിധിക്ക് മുകളിലുള്ള അക്കൗണ്ടുകളുടെ എല്ലാ വോട്ടും എണ്ണത്തിൽ നിന്ന് മാറ്റുന്നു.</li>
+    <li>"സാധാരണ" ബോട്ടുകൾ (എമുലേറ്റർ, ഡാറ്റാ സെന്റർ IP, പുതിയ അക്കൗണ്ട്, യന്ത്രം പോലെ കൃത്യമായ സമയം) എളുപ്പം പിടിക്കാം.</li>
+    <li>"മിടുക്കർ" പഴയ അക്കൗണ്ടുകളും റെസിഡൻഷ്യൽ പ്രോക്സിയും ക്രമമില്ലാത്ത സമയവും ഉപയോഗിക്കുന്നു. അവരെ പിടിക്കാൻ പരിധി താഴ്ത്തണം. പക്ഷേ അപ്പോൾ ചില യഥാർത്ഥ വോട്ടർമാരും (ഒരേ ഫോൺ പങ്കിടുന്ന കുടുംബം, പുതിയ അക്കൗണ്ട്) സംശയത്തിലാകും. ഈ ബാലൻസ് ആണ് Precision / Recall കാണിക്കുന്നത്.</li>
+    <li>ശരിയായ ഡാറ്റ ഉള്ളത് വോട്ടിങ് നടത്തുന്ന പ്ലാറ്റ്‌ഫോമിന് മാത്രമാണ്. അവിടെ ഇതേ രീതി ഉപയോഗിക്കാം.</li>
+   </ul>
+  </div>
+  <div>
+   <h2>തടയാൻ പ്ലാറ്റ്‌ഫോമിന് ചെയ്യാവുന്നത്</h2>
+   <ul class="pts">
+    <li>ഓരോ വോട്ടിനും മുമ്പ് മൊബൈൽ OTP, ഒരു SIM-ന് ഒരു അക്കൗണ്ട്.</li>
+    <li>Play Integrity / App Attest പോലുള്ള ഡിവൈസ് പരിശോധന: എമുലേറ്ററുകളും റൂട്ട് ചെയ്ത ഫോണുകളും തടയും.</li>
+    <li>ഡാറ്റാ സെന്റർ, VPN IP-കളിൽ നിന്നുള്ള വോട്ടിന് CAPTCHA.</li>
+    <li>അക്കൗണ്ട്, ഫോൺ, IP എന്നിവയ്ക്ക് റേറ്റ് ലിമിറ്റ്. ഫിനാലെക്ക് തൊട്ടുമുമ്പ് ഉണ്ടാക്കിയ അക്കൗണ്ടുകൾക്ക് കുറഞ്ഞ വെയിറ്റ്.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <details id="csvbox">
+   <summary>സ്വന്തം വോട്ട് ലോഗ് (CSV) പരിശോധിക്കുക</summary>
+   <p class="note">ആവശ്യമുള്ള കോളങ്ങൾ: <code>account_id, contestant, timestamp, device_id, ip, account_created</code>. ഐച്ഛികം: <code>ip_type</code> (mobile / broadband / datacenter / vpn), <code>is_bot</code> (1/0, Precision കണക്കാക്കാൻ). സമയം ISO ഫോർമാറ്റിൽ (2026-12-13T20:15:04). ഡാറ്റ ഈ ബ്രൗസറിൽ നിന്ന് പുറത്ത് പോകില്ല.</p>
+   <textarea id="csv" spellcheck="false" aria-label="CSV ഡാറ്റ"></textarea>
+   <p class="err" id="csverr"></p>
+   <div class="btns"><button class="pri" id="run">പരിശോധിക്കുക</button><button id="sample">ഉദാഹരണ CSV നിറയ്ക്കുക</button><input type="file" id="file" accept=".csv,text/csv" aria-label="CSV ഫയൽ"></div>
+  </details>
+ </div>
+</section>
+
+<script>
+{
+const NAMES=['അനു','ബിജു','ചിന്നു','ദേവൻ','എൽസ'];
+const PREF=[.27,.25,.19,.16,.13];
+const HOURS=[.3,.2,.15,.1,.1,.2,.5,.8,1,1,1,1.1,1.2,1.1,1,1,1.2,1.5,2,2.6,3,3,2.4,1.2];
+const SIGS=[
+ {k:'new',n:'പുതിയ അക്കൗണ്ട്',d:'ആദ്യ വോട്ടിന് 72 മണിക്കൂർ മുമ്പോ അതിനുശേഷമോ ഉണ്ടാക്കിയത്',w:25},
+ {k:'dev',n:'ഒരേ ഫോൺ',d:'ഒരു ഡിവൈസിൽ 3-ൽ കൂടുതൽ അക്കൗണ്ടുകൾ (10+ ആയാൽ മുഴുവൻ സ്കോർ)',w:30},
+ {k:'dc',n:'ഡാറ്റാ സെന്റർ / VPN IP',d:'വീട്ടിലെയോ മൊബൈലിലെയോ കണക്ഷൻ അല്ല',w:30},
+ {k:'crowd',n:'തിരക്കുള്ള IP',d:'ഒരു IP-യിൽ 15-ൽ കൂടുതൽ അക്കൗണ്ടുകൾ',w:15},
+ {k:'reg',n:'യന്ത്ര സമയം',d:'വോട്ടുകൾക്കിടയിലെ ഇടവേള ഏതാണ്ട് ഒരുപോലെ',w:25},
+ {k:'fast',n:'അതിവേഗം',d:'ശരാശരി ഇടവേള 3 സെക്കൻഡിൽ താഴെ',w:15},
+ {k:'max',n:'മുഴുവൻ വോട്ടും',d:'അനുവദിച്ച 10 വോട്ടും ഉപയോഗിച്ചു',w:5}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Math.round(n).toLocaleString('en-IN');
+const pc=x=>isFinite(x)?(x*100).toFixed(x<.1&&x>0?1:0)+'%':'—';
+const cl=x=>Math.max(0,Math.min(1,x));
+let seed=1;
+const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const pick=w=>{let r=rnd()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){r-=w[i];if(r<=0)return i}return w.length-1};
+const hid=()=>Math.floor(rnd()*16777215).toString(16).padStart(6,'0');
+const DAY=86400;
+
+function simulate(o){
+ seed=o.seed;const accts=[],votes=[];
+ const cg=Array.from({length:500},(_,k)=>`100.${64+(k>>8)}.${k&255}.${1+Math.floor(rnd()*250)}`);
+ const vpn=Array.from({length:20},(_,k)=>`198.51.100.${k+10}`);
+ const add=(a,c,t0,k,gap)=>{const i=accts.length;accts.push(a);let t=t0;for(let v=0;v<k;v++){if(t>=DAY)break;votes.push({a:i,c:typeof c=='function'?c():c,t});t+=gap()}};
+ const sess=()=>pick(HOURS)*3600+rnd()*3600;
+ for(let i=0;i<o.humans;i++){
+  let dev,ip,ipt;const p=accts[accts.length-1];
+  if(p&&rnd()<.15){dev=rnd()<.8?p.dev:'d'+hid();ip=p.ip;ipt=p.ipt}
+  else{dev='d'+hid();const r=rnd();
+   if(r<.6){ip=cg[Math.floor(rnd()*cg.length)];ipt='mobile'}
+   else if(r<.99){ip=`117.${(i>>16)&255}.${(i>>8)&255}.${i&255}`;ipt='broadband'}
+   else{ip=vpn[Math.floor(rnd()*vpn.length)];ipt='vpn'}}
+  const cr=rnd()<.02?-rnd()*48*3600:-(30+rnd()*1500)*DAY;
+  const fav=pick(PREF);let k=1;if(rnd()<.1)k=10;else while(k<10&&rnd()<.55)k++;
+  add({id:'u'+hid()+i.toString(36),dev,ip,ipt,cr,bot:false},()=>rnd()<.88?fav:pick(PREF),sess(),k,()=>1.5+rnd()*rnd()*50);
+ }
+ const B=o.bots,bursts=[0,1,2,3].map(()=>Math.floor(rnd()*22)*3600);
+ const ePool=Array.from({length:Math.max(1,Math.ceil(B/100))},()=>'d'+hid());
+ const dPool=Array.from({length:Math.max(1,Math.ceil(B/50))},(_,x)=>`203.0.${113+(x>>8)}.${x&255}`);
+ const sDev=Array.from({length:Math.max(1,Math.ceil(B/12))},()=>'d'+hid());
+ const sIp=Array.from({length:Math.max(1,Math.ceil(B/5))},(_,x)=>`100.${80+(x>>8)}.${x&255}.${1+Math.floor(rnd()*250)}`);
+ for(let j=0;j<B;j++){
+  const naive=o.mode=='naive'||(o.mode=='mixed'&&j%2==0);
+  if(naive){const t0=bursts[j%4]+rnd()*2400;
+   add({id:'u'+hid()+(o.humans+j).toString(36),dev:ePool[j%ePool.length],ip:dPool[j%dPool.length],ipt:'datacenter',cr:t0-rnd()*20*3600,bot:true},o.target,t0,10,()=>2+rnd()*.2)}
+  else add({id:'u'+hid()+(o.humans+j).toString(36),dev:sDev[j%sDev.length],ip:sIp[j%sIp.length],ipt:'mobile',cr:-(5+rnd()*55)*DAY,bot:true},o.target,sess(),6+Math.floor(rnd()*5),()=>3+rnd()*12);
+ }
+ return {names:NAMES.slice(),accts,votes,span:DAY,t0:null,truth:true};
+}
+
+function detect(D,on,thr){
+ const n=D.accts.length,per=Array.from({length:n},()=>[]);
+ for(const v of D.votes)per[v.a].push(v.t);
+ const dc=new Map,ic=new Map;
+ D.accts.forEach(a=>{dc.set(a.dev,(dc.get(a.dev)||0)+1);ic.set(a.ip,(ic.get(a.ip)||0)+1)});
+ const res=D.accts.map((a,i)=>{
+  const ts=per[i].sort((x,y)=>x-y),s={};
+  s.new=ts.length&&ts[0]-a.cr<72*3600?1:0;
+  s.dev=cl((dc.get(a.dev)-2)/8);
+  s.dc=a.ipt=='datacenter'||a.ipt=='vpn'?1:0;
+  s.crowd=cl((ic.get(a.ip)-15)/30);
+  const g=[];for(let k=1;k<ts.length;k++)g.push(ts[k]-ts[k-1]);
+  const m=g.reduce((x,y)=>x+y,0)/(g.length||1);
+  const sd=Math.sqrt(g.reduce((x,y)=>x+(y-m)**2,0)/(g.length||1));
+  s.reg=g.length>=3&&m>0?cl((.35-sd/m)/.25):0;
+  s.fast=g.length>=2&&m<3?1:0;
+  s.max=ts.length>=10?1:0;
+  let sc=0;for(const S of SIGS)if(on[S.k])sc+=S.w*s[S.k];
+  return {s,sc:Math.min(100,sc),flag:Math.min(100,sc)>=thr,nv:ts.length};
+ });
+ return {res,dc,ic};
+}
+
+const st={bots:3000,target:2,mode:"mixed",thr:30,seed:7,on:Object.fromEntries(SIGS.map(s=>[s.k,true])),csv:null};
+let D,R;
+$('target').innerHTML=NAMES.map((n,i)=>`<option value="${i}">${n}</option>`).join('');
+$('checks').innerHTML=SIGS.map(s=>`<label><input type="checkbox" id="sig-${s.k}" checked>${s.n}<small>+${s.w}</small></label>`).join('');
+
+function stat(v,l,hot){return `<div class="stat${hot?' hot':''}"><div class="big">${v}</div><div class="lb">${l}</div></div>`}
+
+function render(){
+ const {res}=R,K=D.names.length,raw=Array(K).fill(0),kept=Array(K).fill(0),rem=Array(K).fill(0),miss=Array(K).fill(0),truthG=Array(K).fill(0);
+ const NB=96,bw=D.span/NB,tl=Array.from({length:NB},()=>({p:0,f:0,b:0}));
+ for(const v of D.votes){const a=D.accts[v.a],r=res[v.a],b=Math.min(NB-1,Math.floor(v.t/bw));
+  raw[v.c]++;if(r.flag){rem[v.c]++;tl[b].f++}else{kept[v.c]++;tl[b].p++;if(a.bot)miss[v.c]++}
+  if(a.bot)tl[b].b++;else if(a.bot===false)truthG[v.c]++}
+ const order=a=>a.map((x,i)=>[x,i]).sort((p,q)=>q[0]-p[0]).map(p=>p[1]);
+ const rw=order(raw)[0],cw=order(kept)[0],tw=order(truthG)[0],mx=Math.max(...raw,1);
+ $('rows').innerHTML=order(raw).map(i=>{const g=kept[i]-miss[i];
+  return `<div class="row"><div class="nm">${esc(D.names[i])}</div><div class="bar" title="${esc(D.names[i])}">`+
+  `<i class="g" style="width:${g/mx*100}%"></i><i class="m" style="width:${miss[i]/mx*100}%"></i><i class="r" style="width:${rem[i]/mx*100}%"></i></div>`+
+  `<div class="num">${fmt(raw[i])} → <b>${fmt(kept[i])}</b>${i==cw?'<span class="crown">ഒന്നാമത്</span>':''}</div></div>`}).join('');
+ $('lg-m').hidden=!D.truth;
+ // stats
+ const tv=D.votes.length,fv=rem.reduce((a,b)=>a+b,0);
+ let tp=0,fp=0,fn=0,fa=0;
+ res.forEach((r,i)=>{const b=D.accts[i].bot;if(r.flag)fa++;if(b===true){r.flag?tp++:fn++}else if(b===false&&r.flag)fp++});
+ $('stats').innerHTML=stat(fmt(tv),'ആകെ വോട്ടുകൾ')+stat(pc(fv/tv),`നീക്കിയ വോട്ടുകൾ (${fmt(fv)})`,1)+
+  (D.truth?stat(pc(tp/(tp+fp)),'Precision: നീക്കിയ അക്കൗണ്ടുകളിൽ ശരിക്കും ബോട്ട്')+stat(pc(tp/(tp+fn)),'Recall: പിടിച്ച ബോട്ട് അക്കൗണ്ടുകൾ')+
+   stat(fmt(fp),'തെറ്റായി സംശയിച്ച യഥാർത്ഥ വോട്ടർമാർ')+stat(fmt(fn),'രക്ഷപ്പെട്ട ബോട്ടുകൾ',fn>0)
+  :stat(fmt(fa),'സംശയിക്കുന്ന അക്കൗണ്ടുകൾ',1)+stat(fmt(D.accts.length),'ആകെ അക്കൗണ്ടുകൾ'));
+ const N=i=>`<b>${esc(D.names[i])}</b>`;
+ let f=rw!=cw?`ബോട്ട് വോട്ടുകളോടെ ഒന്നാമത് ${N(rw)}. സംശയകരമായ ${pc(fv/tv)} വോട്ടുകൾ നീക്കിയ ശേഷം ഒന്നാമത് ${N(cw)}.`
+  :`സംശയകരമായ ${pc(fv/tv)} വോട്ടുകൾ നീക്കിയിട്ടും ഒന്നാമത് ${N(cw)} തന്നെ.`;
+ if(D.truth&&D.accts.some(a=>a.bot))f+=tw==cw?' യഥാർത്ഥ വോട്ടർമാരുടെ വിധിയും ഇതാണ്.':` പക്ഷേ യഥാർത്ഥ വോട്ടർമാർ മാത്രം എണ്ണിയാൽ ഒന്നാമത് ${N(tw)}. പരിധി മാറ്റി നോക്കൂ.`;
+ $('find').innerHTML=f;
+ // signals table
+ $('sigt').innerHTML=`<thead><tr><th>സൂചന</th><th class="n">അക്കൗണ്ട്</th>${D.truth?'<th class="n">അതിൽ ബോട്ട്</th>':''}</tr></thead><tbody>`+
+  SIGS.map(S=>{let h=0,hb=0;res.forEach((r,i)=>{if(r.s[S.k]>.5){h++;if(D.accts[i].bot)hb++}});
+   return `<tr${st.on[S.k]?'':' style="opacity:.45"'}><td><b>${S.n}</b><br><span class="note">${S.d}</span></td><td class="n">${fmt(h)}</td>${D.truth?`<td class="n">${h?pc(hb/h):'—'}</td>`:''}</tr>`}).join('')+'</tbody>';
+ // clusters
+ const cls=[];
+ for(const [key,map,lab] of [['dev',R.dc,'ഫോൺ'],['ip',R.ic,'IP']])for(const [id,c] of map)if(c>=5)cls.push({lab,id,key,c});
+ cls.sort((a,b)=>b.c-a.c);
+ const pickC=[...cls.filter(c=>c.key=='dev').slice(0,6),...cls.filter(c=>c.key=='ip').slice(0,4)];
+ const rowsC=pickC.map(c=>{let nv=0,sc=0,fl=0;const by=Array(K).fill(0);
+  D.accts.forEach((a,i)=>{if(a[c.key]===c.id){nv+=res[i].nv;sc+=res[i].sc;if(res[i].flag)fl++}});
+  for(const v of D.votes)if(D.accts[v.a][c.key]===c.id)by[v.c]++;
+  const top=order(by)[0];
+  return `<tr><td>${c.lab}<br><code>${esc(c.id)}</code></td><td class="n">${fmt(c.c)}</td><td class="n">${fmt(nv)}</td><td>${esc(D.names[top])} ${pc(by[top]/(nv||1))}</td><td class="n">${Math.round(sc/c.c)}</td><td><span class="tag ${fl/c.c>.5?'bad':'ok'}">${fl/c.c>.5?'നീക്കി':'സ്വീകരിച്ചു'}</span></td></tr>`}).join('');
+ $('clt').innerHTML=`<thead><tr><th>ക്ലസ്റ്റർ</th><th class="n">അക്കൗണ്ട്</th><th class="n">വോട്ട്</th><th>കൂടുതൽ വോട്ട്</th><th class="n">ശരാശരി സ്കോർ</th><th>നില</th></tr></thead><tbody>${rowsC||'<tr><td colspan="6" class="note">5-ൽ കൂടുതൽ അക്കൗണ്ടുകളുള്ള ക്ലസ്റ്ററുകൾ ഇല്ല.</td></tr>'}</tbody>`;
+ drawTL.data=tl;drawTL();
+ $('tl-note').hidden=!D.truth;
+}
+
+const svg=$('tl');
+function drawTL(){
+ const tl=drawTL.data;if(!tl)return;
+ const W=svg.clientWidth,H=svg.clientHeight,L=8,Rt=8,T=10,Bm=26,pw=W-L-Rt,ph=H-T-Bm;
+ const mx=Math.max(1,...tl.map(b=>Math.max(b.p+b.f,b.b))),bw=pw/tl.length,y=v=>T+ph-v/mx*ph;
+ let s='';
+ tl.forEach((b,i)=>{const x=L+i*bw,w=Math.max(1,bw-1);
+  s+=`<rect x="${x}" y="${y(b.p)}" width="${w}" height="${ph-(y(b.p)-T)}" fill="var(--dusk)"/>`;
+  if(b.f)s+=`<rect x="${x}" y="${y(b.p+b.f)}" width="${w}" height="${y(b.p)-y(b.p+b.f)}" fill="var(--rose)"/>`});
+ if(D.truth)s+=`<polyline fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3" points="${tl.map((b,i)=>`${L+i*bw+bw/2},${y(b.b)}`).join(' ')}"/>`;
+ const step=W<520?8:4;
+ for(let h=0;h<=24;h+=24/step){const x=L+h/24*pw;let lab;
+  if(D.t0==null)lab=String(h%24).padStart(2,'0')+':00';
+  else{const d=new Date(D.t0+h/24*D.span*1000);lab=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+  s+=`<text x="${Math.min(W-24,Math.max(24,x))}" y="${H-6}" text-anchor="middle">${lab}</text>`}
+ s+=`<text x="${W-Rt}" y="${T+12}" text-anchor="end">കൂടിയത് ${fmt(mx)} വോട്ട്</text>`;
+ svg.innerHTML=s;
+}
+const ro=new ResizeObserver(drawTL);ro.observe(svg);
+
+function resim(){D=simulate({humans:6000,bots:st.bots,target:st.target,mode:st.mode,seed:st.seed});redetect()}
+function redetect(){R=detect(D,st.on,st.thr);render()}
+function syncOut(){$('bots-o').textContent=fmt(st.bots);$('thr-o').textContent=st.thr}
+
+$('bots').addEventListener('input',e=>{st.bots=+e.target.value;syncOut()});
+$('bots').addEventListener('change',resim);
+$('target').addEventListener('change',e=>{st.target=+e.target.value;resim()});
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',e=>{st.mode=e.target.value;resim()}));
+$('thr').addEventListener('input',e=>{st.thr=+e.target.value;syncOut();redetect()});
+SIGS.forEach(S=>$('sig-'+S.k).addEventListener('change',e=>{st.on[S.k]=e.target.checked;redetect()}));
+$('reseed').addEventListener('click',()=>{st.seed=1+Math.floor(Math.random()*2e9);resim()});
+
+// CSV
+function parseCSV(txt){
+ const lines=txt.trim().split(/\r?\n/).filter(l=>l.trim());if(lines.length<2)throw new Error('കുറഞ്ഞത് ഒരു ഹെഡർ വരിയും ഒരു ഡാറ്റ വരിയും വേണം.');
+ const split=l=>{const o=[];let c='',q=false;for(const ch of l){if(ch=='"')q=!q;else if(ch==','&&!q){o.push(c);c=''}else c+=ch}o.push(c);return o.map(x=>x.trim())};
+ const h=split(lines[0]).map(x=>x.toLowerCase()),ix=k=>h.indexOf(k);
+ for(const k of ['account_id','contestant','timestamp','device_id','ip','account_created'])if(ix(k)<0)throw new Error('കോളം കാണുന്നില്ല: '+k);
+ const names=[],nm=new Map,am=new Map,accts=[],raw=[];let t0=Infinity,t1=-Infinity,hasT=ix('is_bot')>=0;
+ lines.slice(1).forEach((l,n)=>{const f=split(l),g=k=>ix(k)>=0?f[ix(k)]??'':'';
+  const t=Date.parse(g('timestamp')),cr=Date.parse(g('account_created'));
+  if(isNaN(t)||isNaN(cr))throw new Error(`വരി ${n+2}: സമയം വായിക്കാനാകുന്നില്ല.`);
+  const c=g('contestant');if(!nm.has(c)){nm.set(c,names.length);names.push(c)}
+  const id=g('account_id');if(!am.has(id)){am.set(id,accts.length);const b=g('is_bot');
+   accts.push({id,dev:g('device_id'),ip:g('ip'),ipt:(g('ip_type')||'unknown').toLowerCase(),cr,bot:hasT?(b=='1'||b.toLowerCase()=='true'):null})}
+  raw.push({a:am.get(id),c:nm.get(c),t});t0=Math.min(t0,t);t1=Math.max(t1,t)});
+ const span=Math.max(60,(t1-t0)/1000+1);
+ accts.forEach(a=>a.cr=(a.cr-t0)/1000);
+ return {names,accts,votes:raw.map(v=>({...v,t:(v.t-t0)/1000})),span,t0,truth:hasT};
+}
+function toCSV(Dx){
+ const iso=s=>{const d=new Date(Date.UTC(2026,11,13)+s*1000);return d.toISOString().slice(0,19)};
+ const out=['account_id,contestant,timestamp,device_id,ip,account_created,ip_type,is_bot'];
+ for(const v of Dx.votes){const a=Dx.accts[v.a];out.push([a.id,Dx.names[v.c],iso(v.t),a.dev,a.ip,iso(a.cr),a.ipt,a.bot?1:0].join(','))}
+ return out.join('\n');
+}
+function useCSV(txt){
+ try{D=parseCSV(txt);st.csv=true;$('csverr').textContent='';document.body.classList.add('mode-csv');$('back').hidden=false;
+  $('src').textContent=`നിങ്ങളുടെ CSV: ${fmt(D.votes.length)} വോട്ട്, ${fmt(D.accts.length)} അക്കൗണ്ട്.`+(D.truth?'':' is_bot കോളം ഇല്ലാത്തതിനാൽ Precision / Recall കണക്കാക്കാനാകില്ല.');
+  redetect();window.scrollTo({top:0,behavior:'smooth'})}
+ catch(e){$('csverr').textContent=e.message}
+}
+$('run').addEventListener('click',()=>useCSV($('csv').value));
+$('sample').addEventListener('click',()=>{$('csv').value=toCSV(simulate({humans:600,bots:300,target:3,mode:'mixed',seed:42}))});
+$('file').addEventListener('change',e=>{const f=e.target.files[0];if(f)f.text().then(t=>{$('csv').value=t.slice(0,200000);useCSV(t)})});
+$('back').addEventListener('click',()=>{st.csv=null;document.body.classList.remove('mode-csv');$('back').hidden=true;
+ $('src').textContent='സാങ്കൽപ്പിക വോട്ടിങ് ഡാറ്റ: 5 സാങ്കൽപ്പിക മത്സരാർത്ഥികൾ, 24 മണിക്കൂർ വോട്ടിങ്. യഥാർത്ഥ ഷോയിലെ വോട്ടുകളല്ല.';resim()});
+
+$('target').value=st.target;syncOut();resim();
+}
+</script>
+</body>
+</html>
