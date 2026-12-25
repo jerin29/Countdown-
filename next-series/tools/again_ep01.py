@@ -22,13 +22,14 @@ GOLD, CREAM, RED = (246, 196, 92), (250, 244, 232), (214, 40, 52)
 SRC = {'edge': f'{POSTER}/g_edge.jpg', 'A': f'{POSTER}/art_jump.jpg', 'ask': f'{ART}/e1_ask.jpg', 'amma': f'{ART}/e1_amma.jpg',
        'pappa': f'{ART}/e1_pappa.jpg', 'night': f'{ART}/e1_night.jpg', 'mist': f'{ART}/e1_mist.jpg', 'hands': f'{ART}/e1_hands.jpg',
        'jump': f'{ART}/e1_jump.jpg'}
-CLIPS = {'hook': f'{ART}/clip_hook.mp4', 'cliff': f'{ART}/clip_jump.mp4'}
+CLIPS = {'hook': f'{ART}/clip_hook.mp4', 'cliff': f'{ART}/clip_jump.mp4', 'wide': f'{ART}/clip_wide.mp4',
+         'alarm': f'{ART}/clip_alarm.mp4', 'mist': f'{ART}/clip_mist.mp4'}   # v2: wide first day, real 5:40 AM, animated mist
 
 # (t0, t1, source, (cx, cy, z) start, (cx, cy, z) end, fx)   source 'clip:<k>' plays an animated clip (then holds its last frame)
 SHOTS = [
     (0.0, 6.4, 'clip:hook', (.5, .5, 1.0), (.5, .5, 1.08), 'beat'),
     (6.4, 9.4, 'A', (.5, .35, 1.3), (.5, .4, 1.1), 'dark'),               # title card over the jump art
-    (9.4, 16.5, 'edge', (.5, .45, 1.0), (.55, .5, 1.12), 'rain'),          # 2017, new school
+    (9.4, 16.5, 'clip:wide', (.5, .5, 1.0), (.5, .5, 1.03), ''),          # 2017, new school (v2: wide animated)
     (16.5, 22.5, 'edge', (.3, .3, 1.9), (.32, .3, 2.2), 'rain'),           # his face, watching
     (22.5, 24.2, 'edge', (.75, .55, 2.0), (.72, .55, 2.15), 'day'),         # days pass: the seniors
     (24.2, 25.9, 'edge', (.3, .55, 1.5), (.3, .52, 1.62), 'day'),           # bag on his shoulder
@@ -38,12 +39,13 @@ SHOTS = [
     (38.2, 43.6, 'amma', (.62, .45, 1.25), (.55, .42, 1.1), ''),
     (43.6, 48.0, 'pappa', (.5, .5, 1.0), (.5, .55, 1.12), ''),             # silent, turns a page
     (48.0, 55.0, 'night', (.5, .55, 1.15), (.5, .55, 1.35), ''),
-    (55.0, 57.6, 'black', (.5, .5, 1), (.5, .5, 1), 'alarm'),              # 5:40 AM
-    (57.6, 65.0, 'mist', (.4, .45, 1.35), (.6, .5, 1.05), ''),             # seniors laugh
+    (55.0, 58.6, 'clip:alarm', (.5, .5, 1.0), (.5, .5, 1.03), ''),         # 5:40 AM (v2: real shot, animated)
+    (58.6, 65.0, 'clip:mist', (.5, .5, 1.0), (.5, .5, 1.04), ''),          # seniors laugh (v2: animated)
     (65.0, 73.0, 'hands', (.5, .5, 1.0), (.5, .52, 1.2), ''),
     (73.0, 79.0, 'clip:cliff', (.5, .5, 1.0), (.5, .5, 1.0), 'freeze'),     # first jump shot -> freeze
     (79.0, 84.0, 'jump', (.5, .5, 1.0), (.5, .5, 1.04), 'end'),
 ]
+CLIP_START = {'alarm': 2.8}   # start this clip later, so the 3.6 s shot shows him waking and turning to the window
 FREEZE_AT = 75.7          # the cliffhanger freezes here (top of the jump, before the clip goes odd)
 HITS = [6.4, 75.7]        # white flashes
 CAPS = [  # (t0, t1, text)  on-screen subtitles, from the voice lines
@@ -106,9 +108,9 @@ def shot(i, t):
     if fx == 'beat': z *= 1 + .01 * math.exp(-((t * 72 / 60) % 1) * 9)
     if k == 'black': return np.zeros((H, W, 3), np.float32)
     if k.startswith('clip:'):
-        s = t - t0
+        s = t - t0 + CLIP_START.get(k[5:], 0)
         if fx == 'freeze': s = min(s, FREEZE_AT - t0)
-        src = clip_frame(k[5:], s) if os.path.exists(CLIPS[k[5:]]) else pic('jump' if k == 'clip:cliff' else 'A')
+        src = clip_frame(k[5:], s) if os.path.exists(CLIPS[k[5:]]) else pic({'clip:cliff': 'jump', 'clip:mist': 'mist'}.get(k, 'A'))
     else:
         src = pic(k)
     fr = view(src, cx, cy, z)
@@ -211,7 +213,6 @@ def frame(t):
         if h - .02 <= t < h + .35: fr = fr + (1 - fr) * .55 * (1 - (t - h) / .35)
     if t < 5.8: fr = over(fr, card('hook'), ease(t / .3) * (1 - ease((t - 5.3) / .5)))
     if 6.4 <= t < 9.4: fr = over(fr, card('title'), ease((t - 6.5) / .5) * (1 - ease((t - 9.0) / .4)))
-    if 55.0 <= t < 57.6: fr = over(fr, card('alarm'), 1.0 if int((t - 55.0) * 2.5) % 2 == 0 or t > 56.2 else .35)
     if t >= 79.0: fr = over(fr * (1 - .5 * ease((t - 79.0) / 1.0)), card('end'), ease((t - 79.2) / .9))
     for c0, c1, s in CAPS:
         if c0 <= t < c1: fr = over(fr, cap_layer(s), ease((t - c0) / .15) * (1 - ease((t - (c1 - .15)) / .15)))
