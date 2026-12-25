@@ -1,0 +1,161 @@
+{
+ "positive_global_styles": [
+  "Malayalam film song, sung entirely in Malayalam with no English words",
+  "Kerala female playback singer, soft and pure voice, perfect native Malayalam diction and pronunciation, clear consonants, gentle Carnatic gamakas",
+  "classic Mollywood melody, emotional and poetic",
+  "bansuri flute, veena, live strings, tabla and mridangam in a soft 6/8 groove, tanpura drone",
+  "orchestral prelude and interludes like classic Malayalam cinema songs",
+  "rain ambience",
+  "melancholic, heartfelt, rising to hope at the end",
+  "raga Sivaranjini",
+  "68 BPM"
+ ],
+ "negative_global_styles": [
+  "English lyrics",
+  "English accent",
+  "Hindi",
+  "Tamil",
+  "Bollywood",
+  "western pop",
+  "piano ballad",
+  "EDM",
+  "rap",
+  "male vocal",
+  "synth",
+  "acoustic guitar",
+  "heavy drums"
+ ],
+ "sections": [
+  {
+   "section_name": "Prelude",
+   "positive_local_styles": [
+    "rain",
+    "tanpura",
+    "bansuri flute solo",
+    "strings swell",
+    "female humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 16000,
+   "lines": [
+    "ആ… ആ…"
+   ]
+  },
+  {
+   "section_name": "Charanam 1",
+   "positive_local_styles": [
+    "voice with veena and soft tabla",
+    "intimate"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "നിലാവില്ലാത്ത രാവിൽ",
+    "കൈയിലൊരു വെട്ടം മാത്രം",
+    "ചിരിക്കുന്ന മുഖത്തിന്റെ",
+    "ഉള്ളിലൊരു കണ്ണീർ മാത്രം"
+   ]
+  },
+  {
+   "section_name": "Pallavi",
+   "positive_local_styles": [
+    "full strings and flute",
+    "mridangam",
+    "emotional peak"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ആരും കാണാ മുഖമാണേ",
+    "ആരും കേൾക്കാ കഥയാണേ",
+    "ഓരോ രാവിൻ മറവിലും",
+    "ഒരു പെണ്ണിൻ നോവുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Interlude",
+   "positive_local_styles": [
+    "instrumental only",
+    "flute and veena duet",
+    "sweeping strings",
+    "tabla"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 16000,
+   "lines": []
+  },
+  {
+   "section_name": "Charanam 2",
+   "positive_local_styles": [
+    "voice with flute countermelody",
+    "soft tabla"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "കുഞ്ഞിന്റെ വിശപ്പിനായ്",
+    "പാതിയായ പഠനത്തിനായ്",
+    "തന്ന വാക്കും പോയപ്പോൾ",
+    "തനിയെ ഞാനീ വഴിയിൽ"
+   ]
+  },
+  {
+   "section_name": "Pallavi 2",
+   "positive_local_styles": [
+    "full strings and flute",
+    "mridangam"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ആരും കാണാ മുഖമാണേ",
+    "ആരും കേൾക്കാ കഥയാണേ",
+    "ഓരോ രാവിൻ മറവിലും",
+    "ഒരു പെണ്ണിൻ നോവുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "almost silent",
+    "veena and tanpura only",
+    "fragile voice"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 16000,
+   "lines": [
+    "എൻ നോവു കേൾക്കാൻ",
+    "ഒരാളുണ്ടായിരുന്നെങ്കിൽ",
+    "ഈ രാവിൽ ഞാനിവിടെ",
+    "വരില്ലായിരുന്നല്ലോ"
+   ]
+  },
+  {
+   "section_name": "Final Pallavi",
+   "positive_local_styles": [
+    "key lift",
+    "bright hopeful strings",
+    "temple bell",
+    "voice soaring"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 24000,
+   "lines": [
+    "ഒരുനാൾ ഞാൻ എൻ മുഖം",
+    "ലോകത്തിനു കാട്ടിടും",
+    "മോചനത്തിൻ പുലരിയിൽ",
+    "ഞാനെന്നെ കണ്ടെത്തിടും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "bansuri flute alone",
+    "rain fades"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": []
+  }
+ ]
+}

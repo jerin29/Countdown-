@@ -1,0 +1,140 @@
+{
+ "positive_global_styles": [
+  "Malayalam lullaby (thaarattu) film song, intimate night-time feel, a mother singing her child to sleep",
+  "young female Malayali singer, soft breathy tender voice, every Malayalam word sung slowly and clearly, simple memorable melody",
+  "music box, soft veena, fingerpicked guitar, bansuri flute, warm strings, very light percussion",
+  "bittersweet: tender and sad, ending warm and hopeful",
+  "66 BPM"
+ ],
+ "negative_global_styles": [
+  "English lyrics",
+  "English accent",
+  "Hindi",
+  "Tamil",
+  "Bollywood",
+  "fast",
+  "heavy drums",
+  "EDM",
+  "rap",
+  "male vocal",
+  "horror"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "rain",
+    "music box melody",
+    "soft humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 9000,
+   "lines": [
+    "ം… ം…"
+   ]
+  },
+  {
+   "section_name": "Lullaby 1",
+   "positive_local_styles": [
+    "voice with music box and guitar",
+    "whisper-soft"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "ആരാരോ ആരിരാരോ",
+    "ഉറങ്ങു നീ എൻ പൊന്നേ",
+    "അമ്മയുണ്ട് കൂടെ",
+    "ഒന്നും പേടിക്കേണ്ട"
+   ]
+  },
+  {
+   "section_name": "Bed 1",
+   "positive_local_styles": [
+    "instrumental only",
+    "soft guitar and flute",
+    "quiet, leaves space for speech"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 18000,
+   "lines": []
+  },
+  {
+   "section_name": "Lullaby 2",
+   "positive_local_styles": [
+    "voice with strings",
+    "tender"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "ആരാരോ ആരിരാരോ",
+    "ഉറങ്ങു നീ എൻ പൊന്നേ",
+    "അമ്മയുണ്ട് കൂടെ",
+    "ഒന്നും പേടിക്കേണ്ട"
+   ]
+  },
+  {
+   "section_name": "Bed 2",
+   "positive_local_styles": [
+    "instrumental only",
+    "low strings, a little tense",
+    "quiet, leaves space for speech"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": []
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "humming only",
+    "veena"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "ആ… ആ…"
+   ]
+  },
+  {
+   "section_name": "Bed 3",
+   "positive_local_styles": [
+    "instrumental only",
+    "rising warm strings, hopeful",
+    "quiet, leaves space for speech"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 18000,
+   "lines": []
+  },
+  {
+   "section_name": "Final Lullaby",
+   "positive_local_styles": [
+    "key lift",
+    "full warm strings and flute",
+    "hopeful",
+    "voice fuller"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 24000,
+   "lines": [
+    "ആരാരോ ആരിരാരോ",
+    "ഉറങ്ങു നീ എൻ പൊന്നേ",
+    "ഇനി നല്ല കാലം വരും",
+    "അമ്മ കൂടെയുണ്ടേ"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "music box alone",
+    "rain fades",
+    "humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 9000,
+   "lines": []
+  }
+ ]
+}

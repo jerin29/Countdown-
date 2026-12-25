@@ -1,0 +1,158 @@
+{
+ "positive_global_styles": [
+  "Malayalam film song, bittersweet: sad verses, warm hopeful choruses, ends joyful",
+  "sung entirely in colloquial Kerala Malayalam, natural everyday spoken pronunciation and slang, no English words",
+  "young Malayali female playback singer, warm soft voice, native Kerala accent",
+  "fingerpicked acoustic guitar, bansuri flute hook, soft female humming, light tabla, warm strings",
+  "modern Mollywood melody, intimate, heartfelt, hopeful",
+  "84 BPM"
+ ],
+ "negative_global_styles": [
+  "English lyrics",
+  "English accent",
+  "Hindi",
+  "Tamil",
+  "Bollywood",
+  "formal classical singing",
+  "EDM",
+  "rap",
+  "male vocal",
+  "heavy drums",
+  "horror",
+  "dark"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "flute hook",
+    "soft humming",
+    "guitar"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": [
+    "ഓ… ഓ…"
+   ]
+  },
+  {
+   "section_name": "Verse 1",
+   "positive_local_styles": [
+    "soft guitar and voice",
+    "a little sad"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "രാത്രി ഒമ്പതു മണിയായാൽ",
+    "ഫോണിങ്ങനെ കയ്യിലെടുക്കും",
+    "ചിരിച്ചോണ്ടങ്ങ് മിണ്ടും ഞാൻ",
+    "ഉള്ളിലെന്താന്ന് ആരറിയാൻ"
+   ]
+  },
+  {
+   "section_name": "Pre-Chorus",
+   "positive_local_styles": [
+    "tabla enters",
+    "lifting"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "എന്തിനാ വന്നേന്ന് ചോദിക്കല്ലേ",
+    "പറഞ്ഞാ തീരാത്ത കഥയാണേ"
+   ]
+  },
+  {
+   "section_name": "Chorus",
+   "positive_local_styles": [
+    "warm and hopeful",
+    "full guitar, flute and strings",
+    "catchy sing-along"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ആരും കാണാത്തൊരു മുഖമാണേ",
+    "ആരും കേൾക്കാത്തൊരു കഥയാണേ",
+    "എന്നാലും നാളെ ഞാൻ ചിരിക്കും",
+    "എൻ കുഞ്ഞിൻ ചിരി കാണാൻ വേണ്ടി"
+   ]
+  },
+  {
+   "section_name": "Verse 2",
+   "positive_local_styles": [
+    "soft",
+    "flute answers the voice"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "മോൾടെ ഫീസും വീട്ടുവാടകേം",
+    "ആരോടും ചോദിക്കാൻ വയ്യാഞ്ഞിട്ടാ",
+    "തന്ന വാക്കൊക്കെ പോയപ്പോ",
+    "ഒറ്റയ്ക്കായിപ്പോയി ഞാൻ"
+   ]
+  },
+  {
+   "section_name": "Chorus 2",
+   "positive_local_styles": [
+    "warm and hopeful",
+    "full band"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "ആരും കാണാത്തൊരു മുഖമാണേ",
+    "ആരും കേൾക്കാത്തൊരു കഥയാണേ",
+    "എന്നാലും നാളെ ഞാൻ ചിരിക്കും",
+    "എൻ കുഞ്ഞിൻ ചിരി കാണാൻ വേണ്ടി"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "stripped down",
+    "guitar only",
+    "tender"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 14000,
+   "lines": [
+    "ഒന്നു കേട്ടിരിക്കാൻ ഒരാളുണ്ടാരുന്നേൽ",
+    "ഞാനിവിടെ വരത്തില്ലാരുന്നു"
+   ]
+  },
+  {
+   "section_name": "Final Chorus",
+   "positive_local_styles": [
+    "key lift",
+    "joyful sing-along",
+    "claps",
+    "bright strings",
+    "sunrise"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 26000,
+   "lines": [
+    "ഒരുനാൾ ഞാൻ എന്റെ മുഖം കാട്ടും",
+    "ആരേം പേടിക്കാതെ ചിരിക്കും",
+    "ഇരുട്ടൊക്കെ മാറും, നേരം വെളുക്കും",
+    "എന്റെ വഴി ഞാൻ തന്നെ കണ്ടെത്തും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "flute hook",
+    "humming",
+    "warm ending"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": [
+    "ഓ… ഓ…"
+   ]
+  }
+ ]
+}
