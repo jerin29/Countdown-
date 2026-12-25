@@ -1,7 +1,8 @@
 # ONE SECOND (ഒരു സെക്കൻഡ്) · true story, storyline draft (25 Dec)
 
 Source: the creator's own story (told 25 Dec). Same hero as AGAIN (Aadhi, jersey 23), same flat painted anime look.
-Overlaps AGAIN Ep5 "ഒരു സെക്കൻഡ്" (Army dream, missed by one second). Decide: standalone 3-part series, or fold into AGAIN Ep5.
+DECIDED (25 Dec, creator): ONE SECOND is its own 3-part series. AGAIN Ep5 keeps only a 5–10 s nod (5 AM run + stopwatch, "ആ കഥ വേറെയാണ്… ONE SECOND").
+Cover: `onesecond/cover/ONE_SECOND_cover.jpg` (+ _4x5), builder `tools/one_second_poster.py`. Title song lyrics draft: `onesecond/one-second-lyrics.md`.
 
 ## What really happened (creator's words, summarised)
 - 2021, Covid time, at home. A huge dream: join the Army.
@@ -58,7 +59,7 @@ Overlaps AGAIN Ep5 "ഒരു സെക്കൻഡ്" (Army dream, missed by o
 - Nothing that mocks the weight; the weight is his starting point, not a joke.
 
 ## Open questions for the creator
-1. Standalone 3-part series, or fold into AGAIN Ep5?
+1. ~~Standalone or AGAIN Ep5?~~ Standalone (25 Dec).
 2. Exact detail of the 1 second: which event (the run?), and the time he got.
 3. A real funny or warm memory from the academy (Umesh, the family, the food, the trainer).
 4. OK with the names Unni / Garuda Academy / Shaji chettan / Chechi?
