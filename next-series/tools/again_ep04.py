@@ -18,7 +18,7 @@ W, H, FPS, DUR = 1080, 1920, 24, 85.0
 XF = .35
 font, mlfont = E.font, E.mlfont
 GOLD, CREAM, RED = (246, 196, 92), (250, 244, 232), (214, 40, 52)
-EP_NO, EP_NAME, NEXT_NO, NEXT_NAME = '4', 'കണ്ണാടി', '5', 'ഒരു സെക്കൻഡ്'
+EP_NO, EP_NAME, NEXT_NO, NEXT_NAME = '4', 'കണ്ണാടി', '5', 'പുതിയ സാർ'
 
 SRC = {k: f'{ART}/e4_{k}.jpg' for k in ['yard', 'mirror', 'sink', 'busnight', 'sitout', 'hand', 'homemirror', 'shoes']}
 CLIPS = {'hook': f'{ART}/clip_hook.mp4', 'mirror': f'{ART}/clip_mirror.mp4', 'hand': f'{ART}/clip_hand.mp4', 'shoes': f'{ART}/clip_shoes.mp4'}

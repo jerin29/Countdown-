@@ -114,6 +114,8 @@ New pictures: Pappa yard (back), washroom mirror, sink, night bus, sit-out bench
 
 ---
 
+> **29 Dec: AGAIN is now 6 episodes (creator approved).** The Army story became its own series (ONE SECOND), so the old Ep5 is folded into "പുതിയ സാർ", which is now **Ep5**: college with Kiran, the selection he heard about too late, a 5 s ONE SECOND nod card, then Vinod sir. The finale "Again" is now **Ep6**. Built by `tools/again_ep05.py`.
+
 ## Ep 5 · ഒരു സെക്കൻഡ് (One Second) · ~85 s
 
 | Time | Picture | Voice / sound |
