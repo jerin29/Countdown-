@@ -1,0 +1,165 @@
+{
+ "positive_global_styles": [
+  "contemporary Malayalam film song about a strong woman's quiet resilience, women's empowerment anthem",
+  "tender intimate verses that grow into a soaring hopeful chorus and a bold rhythmic finale",
+  "acoustic guitar, mandolin, bansuri flute, warm live string orchestra, bass, soft cajon and tabla percussion",
+  "young female Malayali playback singer, warm natural voice, native Kerala Malayalam diction, everyday pronunciation, no English words",
+  "female group chorus in the final section",
+  "bittersweet then empowering",
+  "88 BPM"
+ ],
+ "negative_global_styles": [
+  "English lyrics",
+  "English accent",
+  "Hindi",
+  "Tamil",
+  "Bollywood",
+  "heavy classical ornamentation",
+  "EDM",
+  "rap",
+  "male vocal",
+  "horror",
+  "dark"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "mandolin and flute hook",
+    "rain",
+    "soft humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "ഓ… ഓ…"
+   ]
+  },
+  {
+   "section_name": "Verse 1",
+   "positive_local_styles": [
+    "guitar and voice",
+    "tender"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "മഴ തോരാത്ത രാവിൽ",
+    "ഒറ്റയ്ക്കൊരു ജനലരികിൽ",
+    "ആരും കാണാതെ ഞാൻ",
+    "എൻ കണ്ണീരു തുടച്ചു"
+   ]
+  },
+  {
+   "section_name": "Pre-Chorus",
+   "positive_local_styles": [
+    "strings rise",
+    "percussion enters"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "എന്തിനെന്ന് ചോദിക്കല്ലേ",
+    "എൻ കുഞ്ഞിന്റെ ചിരിയാണുത്തരം"
+   ]
+  },
+  {
+   "section_name": "Chorus",
+   "positive_local_styles": [
+    "soaring strings",
+    "full band",
+    "hopeful"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "അണയാത്തൊരു തിരിയാണേ ഞാൻ",
+    "കാറ്റിലും മഴയിലും ഞാൻ",
+    "കാണാത്തൊരു മുഖമാണേലും",
+    "തോൽക്കാത്തൊരു മനസ്സാണേ"
+   ]
+  },
+  {
+   "section_name": "Interlude",
+   "positive_local_styles": [
+    "instrumental",
+    "mandolin and flute duet",
+    "strings"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": []
+  },
+  {
+   "section_name": "Verse 2",
+   "positive_local_styles": [
+    "guitar, flute answers"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "അടുക്കളപ്പുകയിൽ മാഞ്ഞ സ്വപ്നം",
+    "പാതിവഴിയിൽ നിന്ന പഠിപ്പ്",
+    "തന്ന വാക്കൊക്കെ പോയപ്പോഴും",
+    "തളരാതെ നിന്നവൾ ഞാൻ"
+   ]
+  },
+  {
+   "section_name": "Chorus 2",
+   "positive_local_styles": [
+    "soaring strings",
+    "full band"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 22000,
+   "lines": [
+    "അണയാത്തൊരു തിരിയാണേ ഞാൻ",
+    "കാറ്റിലും മഴയിലും ഞാൻ",
+    "കാണാത്തൊരു മുഖമാണേലും",
+    "തോൽക്കാത്തൊരു മനസ്സാണേ"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "almost silent",
+    "solo guitar",
+    "fragile"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "ഒരാളെങ്കിലും ഒന്ന് കേട്ടിരുന്നേൽ…",
+    "ഞാനിവിടെ വരത്തില്ലാരുന്നു"
+   ]
+  },
+  {
+   "section_name": "Finale",
+   "positive_local_styles": [
+    "bold rhythmic drums",
+    "female group chorus",
+    "key lift",
+    "empowering",
+    "claps"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 26000,
+   "lines": [
+    "പെണ്ണാണേ ഞാൻ, തീയാണേ ഞാൻ",
+    "ഇരുട്ടിനെ ഞാൻ വെളിച്ചമാക്കും",
+    "ഒരുനാൾ എൻ മുഖം ഞാൻ കാട്ടും",
+    "എൻ വഴി ഞാൻ തന്നെ തീർക്കും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "flute hook",
+    "warm ending"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 8000,
+   "lines": []
+  }
+ ]
+}

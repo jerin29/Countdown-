@@ -1,0 +1,163 @@
+{
+ "positive_global_styles": [
+  "slow contemporary Malayalam film song about a strong woman's quiet resilience",
+  "very clear lyrics: every Malayalam word sung slowly and clearly, syllable by syllable, voice upfront in the mix, simple melody, minimal ornamentation",
+  "young female Malayali playback singer, warm natural voice, native Kerala Malayalam diction, no English words",
+  "acoustic guitar, mandolin, bansuri flute, soft strings, light percussion, sparse arrangement under the voice",
+  "tender verses, hopeful chorus, bold proud finale with female chorus",
+  "70 BPM"
+ ],
+ "negative_global_styles": [
+  "English lyrics",
+  "English accent",
+  "Hindi",
+  "Tamil",
+  "Bollywood",
+  "fast singing",
+  "heavy ornamentation",
+  "dense arrangement",
+  "EDM",
+  "rap",
+  "male vocal",
+  "horror"
+ ],
+ "sections": [
+  {
+   "section_name": "Intro",
+   "positive_local_styles": [
+    "flute and mandolin",
+    "soft humming"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": [
+    "ഓ… ഓ…"
+   ]
+  },
+  {
+   "section_name": "Verse 1",
+   "positive_local_styles": [
+    "guitar and voice only",
+    "tender",
+    "slow"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "ഈ രാവിൻ മൗനം",
+    "ഞാൻ മാത്രം കൂട്ട്",
+    "ആരും കാണാതെ",
+    "എൻ കണ്ണീർ തൂകി"
+   ]
+  },
+  {
+   "section_name": "Pre-Chorus",
+   "positive_local_styles": [
+    "strings enter"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "എന്തിനെന്നു ചോദിക്കല്ലേ",
+    "എൻ കുഞ്ഞാണ് എൻ ഉത്തരം"
+   ]
+  },
+  {
+   "section_name": "Chorus",
+   "positive_local_styles": [
+    "warm strings",
+    "hopeful",
+    "clear voice"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "അണയാ ദീപം ഞാൻ",
+    "ഉടയാ മനസ്സ് ഞാൻ",
+    "കാണാ മുഖമാണേ",
+    "എന്നും ഞാൻ മുന്നോട്ട്"
+   ]
+  },
+  {
+   "section_name": "Interlude",
+   "positive_local_styles": [
+    "instrumental",
+    "mandolin and flute"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 10000,
+   "lines": []
+  },
+  {
+   "section_name": "Verse 2",
+   "positive_local_styles": [
+    "guitar and flute",
+    "slow"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "പാതിയായ സ്വപ്നം",
+    "പാതിയായ പഠനം",
+    "തന്ന വാക്കും പോയി",
+    "എന്നാലും ഞാൻ നിന്നു"
+   ]
+  },
+  {
+   "section_name": "Chorus 2",
+   "positive_local_styles": [
+    "warm strings",
+    "hopeful"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 20000,
+   "lines": [
+    "അണയാ ദീപം ഞാൻ",
+    "ഉടയാ മനസ്സ് ഞാൻ",
+    "കാണാ മുഖമാണേ",
+    "എന്നും ഞാൻ മുന്നോട്ട്"
+   ]
+  },
+  {
+   "section_name": "Bridge",
+   "positive_local_styles": [
+    "solo guitar",
+    "fragile",
+    "slow"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": [
+    "ആരെങ്കിലും കേട്ടെങ്കിൽ",
+    "ഞാൻ ഇവിടെ വരില്ല"
+   ]
+  },
+  {
+   "section_name": "Finale",
+   "positive_local_styles": [
+    "female group chorus",
+    "drums and claps",
+    "key lift",
+    "proud"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 24000,
+   "lines": [
+    "പെണ്ണാണ് ഞാൻ, തീയാണ് ഞാൻ",
+    "ഇരുട്ട് മാറും",
+    "എൻ മുഖം ഞാൻ കാട്ടും",
+    "എൻ വഴി ഞാൻ തീർക്കും"
+   ]
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "flute",
+    "warm ending"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 8000,
+   "lines": []
+  }
+ ]
+}
