@@ -129,7 +129,8 @@ def mix(out):
     put(buf, load(f'{p1}/heart.mp3'), 27.8, -5, .1, .6)
     put(buf, load(f'{p1}/beep.mp3'), 30.25, -4, .0, .3)                             # the stopwatch stops
     put(buf, thud(.55), 30.3, -4)
-    put(buf, load(SONG, 0.0, 12.5), 35.8, -15, 1.0, 1.5)                            # quiet intro: after
+    put(buf, load(f'{a}/crowd.mp3', 0, 6.0), 31.5, -22, 1.0, 2.0)                  # the ground goes on, far away
+    put(buf, load(SONG, 0.0, 13.5), 34.8, -15, 1.2, 1.5)                            # quiet intro: after
     put(buf, load(f'{a}/rainbus.mp3', 0, 6.4), 42.0, -13, .5, 1.0)
     put(buf, load(f'{a}/dawnbirds.mp3'), 48.0, -14, .6, 1.2)
     put(buf, load(SONG, 128.0, DUR - 52.6), 52.6, -7, 1.0, 2.0)                     # final chorus into the sunrise
